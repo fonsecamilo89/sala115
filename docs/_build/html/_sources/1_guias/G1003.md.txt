@@ -1,4 +1,4 @@
-# Guía 1003: Ideas de proyecto
+# Guía 1003: Anteproyecto
 
 :::{list-table}
 :widths: 35 65
@@ -23,15 +23,15 @@
 {bdg-info}`Estructuración`
 {bdg-warning}`Actividad práctica`
 {bdg-danger}`Transferencia`
-- **Temática**: Búsquedas avanzadas en Google y análisis de ideas de proyecto.
-- **Objetivo de aprendizaje**: Utilizar herramientas de búsqueda avanzada para investigar, evaluar y seleccionar una idea de proyecto tecnológico.
-- **DESEMPEÑO**: Demuestra habilidad para utilizar técnicas de búsqueda avanzada en internet, investigando y seleccionando de manera crítica ideas de proyecto tecnológico pertinentes para su nivel académico.
+- **Temática**: Anteproyecto de grado.
+- **Objetivo de aprendizaje**: Desarrollar las competencias necesarias para plantear un anteproyecto tecnológico, aplicando las normas APA y estructurando correctamente sus componentes metodológicos, con el fin de resolver problemáticas identificadas en el entorno institucional.
+- **DESEMPEÑO:** Identifica y redacta los componentes básicos del anteproyecto de grado, cumpliendo con los estándares de la norma APA y la estructura metodológica requerida para el desarrollo de proyectos en la institución.
 ```
 
 ```{tab-item} Orientaciones curriculares
-- **Componente**: Uso y apropiación de la Tecnología y la Informática.
-- **Competencia**: Genero propuestas innovadoras para el uso y aprovechamiento de productos tecnológicos. 
-- **Evidencia de aprendizaje**: Utilizo adecuadamente herramientas informáticas para la búsqueda, organización, procesamiento, sistematización, comunicación y difusión de ideas.
+- **Componente**: Naturaleza y evolución de la T&I.
+- **Competencia**: Construyo conocimientos y saberes de base tecnológica e informática para la toma de decisiones en el desarrollo de productos tecnológicos. 
+- **Evidencia de aprendizaje**: Ideo a partir de saberes de base tecnológica e informática metodologías de diseño y planeación para la concepción de propuestas contextualizadas en T&I.
 ```
 
 ```{tab-item} Criterios de evaluación
@@ -50,15 +50,20 @@
 ## Mensaje del autor
 
 :::{pull-quote}
-"La presente guía tiene como objetivo principal que los estudiantes utilicen herramientas de búsqueda avanzada para investigar, evaluar y seleccionar una idea de proyecto tecnológico. La evidencia de aprendizaje se centra en la capacidad para aplicar estas técnicas de búsqueda y análisis crítico, garantizando un proceso de selección fundamentado y efectivo. Esta guía está diseñada para apoyar el desarrollo de competencias investigativas y de pensamiento crítico, fundamentales en la formación académica y personal".
+"El desarrollo de un **proyecto de grado** representa una **oportunidad fundamental** para **aplicar** los **conocimientos adquiridos** durante su formación.
+
+Esta guía tiene como propósito **orientar al estudiante** en formular una propuesta de **proyecto de grado** que de **solución** a una  **necesidad o problema** en nuestra institución".
 
 -- Camilo Fonseca
 :::
 
 ---
-## A00: Introducción (5%)
+## A00: Introducción (3%)
 {bdg-light}`Exploración`
 
 1. Transcriba en su cuaderno la **temática**, el **objetivo de aprendizaje** y el **desempeño** de la presente guía.
-2. Lea el **mensaje del autor** y en su cuaderno responda:
-    - ¿Qué utilidad tiene el realizar correctamente búsquedas avanzadas al momento de investigar?
+
+2. En una **hoja de cuaderno** escriba con letra grande:
+
+    - EL {**TEMA DE SU PROYECTO DE GRADO**}.
+    - LA {**IDEA DE SU PROYECTO DE GRADO**}.

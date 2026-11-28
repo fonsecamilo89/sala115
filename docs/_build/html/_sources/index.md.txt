@@ -45,7 +45,6 @@
 1_guias/G1001.md
 1_guias/G1002.md
 1_guias/G1003.md
-1_guias/G1004.md
 1_guias/G1011.md
 1_guias/G1012.md
 1_guias/G1013.md
@@ -303,6 +302,10 @@ Identifique el recurso y PULSE el botón **Descargar**.
 
 ### Proyecto de grado
 
+- RESUMEN OFIMÁTICA.pdf [{bdg-primary}`Descargar`](./recursos/descargas/resumen_OFIMATICA.pdf)
+- RESUMEN PROGRAMACIÓN.pdf [{bdg-primary}`Descargar`](./recursos/descargas/resumen_PROGRAMACIÓN.pdf)
+- RESUMEN REDES.pdf [{bdg-primary}`Descargar`](./recursos/descargas/resumen_REDES.pdf)
+- RESUMEN MANTENIMIENTO.pdf [{bdg-primary}`Descargar`](./recursos/descargas/resumen_MANTENIMIENTO.pdf)
 - Formulario elección TEMA [{bdg-primary}`Descargar`](./recursos/descargas/formularioTema.odt)
 - Plantilla Anteproyecto [{bdg-primary}`Descargar`](./recursos/descargas/ANTEPROYECTO.docx)
 - Plantilla Proyecto [{bdg-primary}`Descargar`](./recursos/descargas/PROYECTO.docx)
