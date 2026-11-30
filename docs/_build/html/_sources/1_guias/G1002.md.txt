@@ -56,9 +56,848 @@
 :::
 
 ---
-## A00: Introducción (5%)
+## A00: Introducción
 {bdg-light}`Exploración`
 
 1. Transcriba en su cuaderno la **temática**, el **objetivo de aprendizaje** y el **desempeño** de la presente guía.
 2. Lea el **mensaje del autor** y en su cuaderno responda:
     - ¿Qué utilidad tiene el realizar correctamente búsquedas avanzadas al momento de investigar?
+
+---
+## A01: Búsquedas avanzadas en Google
+{bdg-info}`Estructuración`
+
+En un entorno digital saturado de información, la capacidad de acceder a datos relevantes de manera rápida y precisa es un factor crítico de productividad. Aunque la interfaz estándar de Google resuelve la mayoría de las consultas cotidianas, la búsqueda avanzada se convierte en una herramienta indispensable para filtrar el ruido masivo de la web, aislar fuentes confiables y estructurar investigaciones de alto nivel.
+
+:::{list-table}
+* - ```{figure} ./recursos/G1002/image01.png
+    :width: 555
+    Búsquedas avanzadas
+    ```
+:::
+
+### Ventajas de las búsquedas avanzadas
+
+:::{admonition} Filtrado de infoxicación
+El algoritmo general de **Google** suele priorizar contenidos optimizados para posicionamiento masivo (SEO). El uso de filtros y operadores avanzados **permite ignorar páginas** irrelevantes o de **baja calidad**, acotando el universo de datos a resultados verdaderamente alineados con la necesidad de información.
+:::
+
+:::{admonition} Ahorro de tiempo y eficiencia
+Al aplicar criterios específicos como **dominios**, **fechas** o **formatos** desde el primer intento, se reduce drásticamente el ciclo de ensayo y error al reformular consultas simples.
+:::
+
+:::{admonition} Localización de recursos técnicos y académicos
+Para estudiantes, educadores, investigadores y profesionales técnicos, encontrar documentos específicos (artículos científicos, manuales en PDF, bases de datos) suele ser complejo mediante palabras clave genéricas. Las búsquedas avanzadas permiten delimitar la consulta por tipo de archivo, dominio institucional o fechas exactas.
+:::
+
+### Formas de ejecutar búsquedas avanzadas
+
+Google ofrece dos vías para aplicar este nivel de precisión:
+
+- El formulario de Búsqueda Avanzada ([google.com/advanced_search](https://google.com/advanced_search)): Una interfaz estructurada con campos desplegables para incluir o excluir palabras, seleccionar idioma, región, fecha de actualización y tipo de archivo.
+- Operadores de búsqueda (Comandos textuales): Símbolos y palabras clave insertadas directamente en la barra de búsqueda.
+
+### Operadores de búsquedas esenciales
+
+:::{csv-table}
+:delim: ;
+:header-rows: 1
+
+Operador ; Función ; Ejemplo práctico
+`" "` ; Busca la cadena de texto exacta. ; `"redes neuronales"`
+`site:` ; Limita los resultados a un sitio web o dominio específico. ; `site:github.com "lua script"`
+`filetype:` ; Filtra exclusivamente por la extensión del archivo. ; `filetype:pdf "sistemas operativos"`
+`-` ; Excluye palabras o términos indeseados de los resultados. ; `python -language`
+`OR` ; Muestra resultados que contengan al menos uno de los términos. ; `Linux OR BSD`
+`intitle:` ; Restringe los resultados a páginas cuyo título contenga el término.; `intitle:"guía de usuario"`
+:::
+
+> Dominar la **búsqueda avanzada** transforma la relación con el motor de búsqueda para convertirse en un entorno de investigación preciso, eficiente y adaptado a requerimientos técnicos o profesionales complejos.
+
+### **Taller**
+
+1. En su cuaderno responda las siguientes preguntas:
+
+   - ¿Qué es una búsqueda avanzada?
+   - ¿Cuáles son las ventajas de usar búsquedas avanzadas?
+   - ¿Cuáles son las dos formas de ejecutar búsquedas avanzadas?
+
+2. Describa los operadores usados al momento de realizar una búsqueda avanzada.
+
+---
+## A02: Tutorial
+{bdg-warning}`Actividad práctica`
+
+Este tutorial explica como realizar una **búsqueda avanzada** usando Google. Siga los siguientes pasos:
+
+1. Entrar a la página: [https://www.google.com](https://www.google.com)
+
+2. Desde el navegador web del PC (o del móvil), en la parte *inferior derecha* de la pantalla, PULSAR la opción de **Configuración** > **Búsqueda avanzada**.
+
+  :::{list-table}
+  * - ```{figure} ./recursos/G1002/image02.png
+      :width: 333
+      Menú
+      ```
+  :::
+
+3. Esto llevará a la página de [Búsquedas avanzadas](https://www.google.com/advanced_search). En esta página tendrá que rellenar los campos que necesite para realizar una búsqueda avanzada.
+
+  :::{list-table}
+  * - ```{figure} ./recursos/G1002/image03.png
+      :width: 333
+      Búsquedas avanzadas
+      ```
+  :::
+
+4. A continuación realizará una búsqueda avanzada relacionada con **Ingeniería de software**. Los datos a buscar son los siguientes:
+   - Mostrar páginas que contengan:
+     - **Todas esta palabras**: Ingeniería de software
+     - **Esta palabra o frase exacta**: desarrollo
+     - **Ninguna de estas palabras**: java
+     - **Sitio o dominio**:
+   - Luego restringe los resultados por:
+     - **Tipo de archivo**: Adobe Acrobat PDF (.pdf) 
+     - **Ultima actualización**: Último año
+     - **Idioma**: Español
+     - **Región**: Colombia
+     - **Derechos de uso:** Páginas cuyo uso no requiera de licencias
+
+5. Cuando ya tenga todos los campos completos, PULSAR el botón {guilabel}`Búsqueda avanzada`.
+
+6. Los resultados de búsqueda se transforman a:
+
+    ```bash
+    Ingeniería de software "desarrollo" -java filetype:pdf
+    ```
+
+7. Identifique los **5 primeros resultados de la búsqueda** y por cada uno, en su cuaderno realice un **resumen corto** (5 líneas).
+
+---
+## A03: Ranking ideas de proyecto
+{bdg-warning}`Actividad práctica`
+
+1. Despliegue el **TEMA DE PROYECTO** elegido y lea las cincos ideas de proyecto de cada contenedor.
+
+    * :::{dropdown} TEMA: OFIMÁTICA (5)
+      :icon: code-review
+      
+      1. ### *Implementación de CMS para información institucional*
+      
+      > Un CMS (**Sistema de Gestión de Contenidos**) es un software que permite crear, administrar y publicar sitios web sin necesidad de programar todo desde cero.
+
+      ```{admonition} ¿Qué toca hacer?
+      
+      Se debe seleccionar, instalar, configurar y personalizar un (CMS) en un servidor local o en la nube.
+      
+      El trabajo implica diseñar la arquitectura de la información, gestionar roles y permisos de usuarios, aplicar identidad visual institucional y configurar copias de seguridad y medidas básicas de seguridad web.
+      
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas sugeridas:
+
+      - Plataformas CMS: **WordPress**, **Joomla** o **Drupal** (para portales generales) / **Moodle** o **Chamilo** (si el enfoque es exclusivamente gestión del aprendizaje).
+      - Entorno de servidor local y pruebas: **XAMPP**, **Laragon**, **Docker** o un servidor Linux con pila **LAMP**.
+      - Edición y diseño: **Visual Studio Code** (para ajustes en hojas de estilo CSS o plantillas), **phpMyAdmin** o **DBeaver** (gestión de bases de datos).
+
+      **¿Para qué sirve?**
+      
+      Resolver la necesidad de centralizar y modernizar la comunicación institucional.
+      
+      - **Página web oficial de la institución**: Alternativa de estudio a la web institucional (probar plantillas en Wordpress).
+      - **Intranet/repositorio de área**: Organizado por grados y asignaturas donde los docentes publiquen noticias, circulares, horarios y material de estudio accesible para padres y alumnos para diferentes areas como: sociales, humanidades, lengua castellana, naturales, básica primaria, etc.
+      - **Portal de bienestar escolar**: Orientado a actividades de orientación escolar como por ejemplo manejo de emociones, orientación vocacional, jornadas de convivencia, etc.
+      - **Intranet de gestión y comunicación interna para docentes y administrativos**: Un portal privado (con inicio de sesión por roles) para publicar actas de reuniones, formatos internos de permisos, cronogramas de turnos de disciplina, reservas de auditorio y avisos urgentes de coordinación.
+
+      **¿Qué se entrega?**
+
+      - Portal web funcional y desplegado (en hosting o servidor institucional).
+      - Un manual de usuario para administradores y editores (docentes o directivos) que les permita actualizar noticias, eventos o documentos de forma autónoma sin depender de conocimientos avanzados de programación.
+      ```
+      
+      2. ### *Uso de software de GRÁFICOS VECTORIALES con fines institucionales*
+      
+      > Un **software de gráficos vectoriales** es un programa que crea y edita imágenes a partir de fórmulas matemáticas, puntos y líneas (vectores) en lugar de píxeles. Esto permite escalar el diseño a cualquier tamaño sin perder nitidez ni calidad. Son muy usados por diseñadores y artistas web.
+
+      ```{admonition} **ADVERTENCIA**
+      :class: error
+      Para esta clase de proyectos, está ***PROHIBIDO EL USO DE INTELIGENCIA ARTIFICIAL***. Se tiene en cuenta la creatividad, recursividad y autonomía del estudiante.
+      ```
+
+      ```{admonition} ¿Qué toca hacer?
+      
+      Aprender los fundamentos del diseño vectorial (trazos, nodos, curvas de Bezier, gestión de color CMYK/RGB) para planificar y producir recursos visuales escalables de alta calidad orientados a resolver necesidades reales de comunicación, señalización o divulgación pedagógica en la institución educativa.
+
+      **¿Cómo se puede trabajar?**
+
+      Herramientas recomendadas:
+
+      - Software de diseño vectorial: **Inkscape** (herramienta libre y de código abierto, ideal para el software de la institución educativa), **Figma** (para diseño colaborativo y de interfaces) o **Vectr**.
+      - Recursos complementarios: Guías de estilo corporativo de la institución (colores oficiales, tipografías), bancos de íconos de código abierto.
+      
+      **¿Para qué sirve?**
+
+      Creación de un kit institucional de señalética, infografías didácticas para aulas o flujogramas de procesos administrativos. Resolver problemas de comunicación visual que la institución suele requerir.
+
+      - **Diseño e ilustración de infografías pedagógicas** impresas para las aulas de primaria o laboratorios.
+        - Mapas conceptuales de ciencias, sociales, matemáticas, etc.
+        - Reglas de convivencia.
+      - **Cartelería de señalética interna** y de seguridad.
+        - **Mapas de evacuación** de área física escolar.
+      - **Diagramas visuales** y amigables de los procesos de **secretaría académica**.
+        - Paso a paso para matrículas.
+        - Constancias o rutas de atención estudiantil.
+      - **Identificación visual, logotipos y plantillas para eventos institucionales**.
+        - Izadas de bandera, día de la Boyacensidad, afrocolombianidad, etc.
+      - **Kits de fichas recortables y recursos gráficos** para educación primaria.
+      - **Credenciales, carnés y tarjetería institucional estandarizada**
+
+      **¿Qué se entrega?**
+
+      - Banco de recursos gráficos vectoriales listos para impresión o divulgación digital (en formatos abiertos SVG, PDF de alta resolución y archivos editables)
+      - Guía de especificaciones técnicas para que la institución pueda replicar, adaptar o imprimir los materiales de manera autónoma.
+      ```
+      
+      3. ### *Edición de FOTOGRAFÍA DIGITAL para procesos institucionales*
+      
+      > La **edición fotográfica** es el proceso de ajustar, corregir o transformar una imagen —generalmente digital— para mejorar su calidad técnica, reforzar su composición o expresar una intención estética y narrativa
+      
+      ```{admonition} **ADVERTENCIA**
+      :class: error
+      Para esta clase de proyectos, está ***PROHIBIDO EL USO DE INTELIGENCIA ARTIFICIAL***. Se tiene en cuenta la creatividad, recursividad y autonomía del estudiante.
+      ```
+      
+      ```{admonition} ¿Qué toca hacer?
+
+      Aplicar técnicas de captura, revelado digital, retoque, corrección de color, recorte y optimización de archivos de imagen (manejo de formatos RAW, JPEG, PNG y WebP) para documentar, preservar y proyectar la imagen institucional de manera profesional.
+
+      **¿Cómo se puede trabajar?**:
+
+      Herramientas recomendadas:
+
+      - Revelado y catalogación: **Darktable** o **RawTherapee** (alternativas libres y profesionales de revelado).
+      - Edición y foto-montaje: **GIMP** o **Krita** (software libre multiplataforma).
+      - Optimización y exportación web: **Squoosh** o herramientas por lotes como **ImageMagick**.
+      
+      **¿Para qué sirve?**
+
+      Creación del banco fotográfico oficial, cobertura de eventos institucionales y modernización de carnés o anuarios estudiantiles. Se resuelve la necesidad de contar con material visual de alta calidad para la memoria histórica y la proyección de la institución.
+
+      - **Banco fotográfico institucional para canales oficiales y memorias**: Proveer a la rectoría, coordinación y comités de comunicaciones de un archivo organizado de imágenes de alta calidad para boletines, redes sociales y la memoria anual de la institución educativa.
+      - **Actualización y estandarización del archivo de carnés estudiantiles y docentes**: Realizar jornadas de retrato institucional controlando la iluminación de fondo, aplicando un recorte estandarizado y un reencuadre simétrico de rostros, con ajustes uniformes de color y la generación de una base de datos fotográfica recortada en formato PNG con fondo transparente lista para la combinación masiva de carnés.
+      - **Restauración digital de archivo fotográfico histórico de la institución educativa**: Recuperar fotografías antiguas, dañadas o descoloridas de los archivos físicos de la institución educativa, y utilizar técnicas avanzadas de retoque digital para eliminar rayones, recuperar texturas perdidas, corregir manchas de humedad, equilibrar tonos sepia o monocromos y preparar las imágenes para una exposición conmemorativa o galería digital permanente.
+      - **Catálogo fotográfico de laboratorios, talleres y espacios institucionales**: Capturar y revelar digitalmente imágenes de alta gama de los talleres, laboratorios de física/química, salas de informática y áreas deportivas, aplicando corrección de perspectiva (enderezamiento de líneas arquitectónicas) y mejora de rangos dinámicos en interiores complejos. De esta forma se puede mostrar la infraestructura real de la institución educativa a visitantes, futuros estudiantes y padres de familia en portales web o folletos informativos.
+      - **Registro macro y microfotográfico para proyectos de ciencias naturales**: Fotografiar especímenes biológicos, muestras vegetales o experimentos de química recolectados por los estudiantes, aplicando técnicas de apilamiento de enfoque (focus stacking) y ajustes de nitidez para ilustrar guías de laboratorio impresas o digitales para los grados inferiores.
+      - **Retoque y preparación de infografías y cartelería institucional**: Aislar sujetos u objetos mediante máscaras de capa precisas (recorte de cabello, siluetas de estudiantes o equipos) para eliminar fondos distractores y unificar la estética visual de campañas institucionales (como normas de bioseguridad, campañas ecológicas o prevención del acoso escolar).
+
+      **¿Qué se entrega?**
+      - Archivo digital organizado y curado (banco fotográfico institucional) en dos versiones:
+        - Alta resolución para archivo/impresión.
+        - Baja resolución optimizada para web.
+      - Guía básica de estándares visuales y flujo de trabajo para que futuros comités de comunicaciones o estudiantes puedan mantener la calidad gráfica de la institución educativa.
+      ```
+      
+      4. ### *Edición de AUDIO o VIDEO con fines institucionales*
+      
+      > La **edición de video** es el proceso de seleccionar, cortar, ordenar y combinar clips, imágenes, textos, efectos y sonido para crear una pieza audiovisual coherente y fluida.
+
+      > La **edición de audio** consiste en manipular y ajustar grabaciones o señales sonoras para limpiar ruidos, recortar partes, equilibrar volúmenes, aplicar efectos o mezclar voces, música y sonidos.
+      
+      ```{admonition} **ADVERTENCIA**
+      :class: error
+      Para esta clase de proyectos, está ***PROHIBIDO EL USO DE INTELIGENCIA ARTIFICIAL***. Se tiene en cuenta la creatividad, recursividad y autonomía del estudiante.
+      ```
+      
+      ```{admonition} ¿Qué toca hacer?
+      Planificar (guionización y storyboard), capturar, editar, mezclar y postproducir piezas audiovisuales o sonoras. El proceso abarca corte de planos, limpieza de ruido, ecualización de voces, inserción de gráficos o subtítulos, corrección básica de color y renderizado en formatos adecuados para distintas plataformas.
+
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas sugeridas:
+
+      - Edición de video: **Kdenlive**, **Shotcut** o **DaVinci Resolve (versión gratuita)**.
+      - Edición y producción de audio: **Audacity** o **Ardour**.
+      - Grabación de pantalla y captura: **OBS Studio**.
+
+      **¿Para qué sirve?**
+      
+      Producción de la emisora escolar (podcast institucional), video-tutoriales de orientación o cápsulas pedagógicas de apoyo.
+      
+      - **Podcast educativo o informativo institucional (Emisora Escolar Digital)**: Producir episodios seriados (con cortinillas musicales, efectos de sonido y voces ecualizadas y limpias de ruido) sobre temas como orientación vocacional, entrevistas a docentes destacados, resúmenes de la semana escolar, tips de salud mental o debates sobre ciencia y tecnología dirigidos por los estudiantes.
+      - **Video-tutoriales de inducción y soporte para herramientas tecnológicas de la institución educativa**: Grabar la pantalla del computador y la voz en off (o cámara web explicativa) detallando paso a paso cómo ingresar al portal de notas, cómo usar el correo institucional, cómo conectarse a la red Wi-Fi o cómo utilizar las herramientas de los laboratorios de informática.
+      - **Cápsulas audiovisuales de civismo, convivencia y prevención escolar**: Producir videos cortos (formato vertical tipo reel/tiktok o horizontal) sobre el respeto a las normas de convivencia, prevención del bullying, protocolos de evacuación ante sismos, o el cuidado de los recursos y zonas verdes de la institución.
+      - **Video institucional de presentación y recorrido virtual (Open House)**: Planificar un video resumen del Proyecto Educativo Institucional (PEI) que combine tomas aéreas o de recorrido por las instalaciones, entrevistas cortas a directivos, profesores y alumnos, y muestras de las actividades en laboratorios, talleres y eventos deportivos.
+      - **Memorias audiovisuales y documentales de eventos emblemáticos:** Editar la memoria en video de la Feria de la Ciencia, los Juegos Intercursos, los grados de bachillerato o el aniversario de la institución, musicalizando adecuadamente las mejores jugadas, experimentos o momentos emotivos para proyectar la en la clausura del año escolar.
+      - **Banco de audios y timbres personalizados para la jornada escolar**: Diseñar un paquete de piezas sonoras limpias para el sistema de sonido de la institución educativa: desde tonos de timbre dinámicos y agradables para el cambio de clases, hasta cortinillas de audio para los actos cívicos o alertas institucionales.
+
+      **¿Qué se entrega?**
+      
+      - Paquete de piezas audiovisuales o sonoras finalizadas (en formatos estándar como MP4 o MP3, listas para difundir en redes sociales, pantallas informativas o la emisora de la institución educativa)
+      - Plantillas de edición y guiones base para que futuros estudiantes o docentes puedan darle continuidad al proyecto.
+
+      ```
+      
+      5. ### *Modelado DIGITAL TRIDIMENSIONAL institucional*
+      
+      > El **modelado tridimensional** (o modelado 3D) es el proceso de crear la representación digital y matemática de un objeto o superficie en un espacio de tres dimensiones (ancho, alto y profundidad) mediante un software especializado.
+      
+      ```{admonition} ¿Qué toca hacer?
+      Diseñar, esculpir, texturizar, iluminar y renderizar objetos, personajes o espacios arquitectónicos en tres dimensiones. El proyecto implica comprender la topología de mallas, la aplicación de materiales (PBR) y la exportación de modelos optimizados tanto para visualización estática (renders) como para entornos interactivos o impresión física.
+
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas recomendadas:
+      
+      - Modelado y renderizado general: **Blender** (estándar libre y completo para modelado 3D).
+      - Modelado paramétrico / CAD (si el enfoque es técnico o de piezas físicas): **FreeCAD** o **Tinkercad**.
+
+      **¿Para qué sirve?**
+
+      Creación de recorridos virtuales del plantel educativo. Esto es útil para mejorar la identidad visual y la señalización de espacios con un acabado estético duradero y profesional. Facilitar la orientación de nuevos estudiantes, visitantes y padres de familia, y servir como herramienta de planificación para futuras obras o señalización.
+
+      - **Recorrido virtual interactivo y plano 3D a escala del campus escolar**: Modelar en tres dimensiones la planta física de la institución (bloques de aulas, laboratorios, zonas deportivas, pasillos y áreas administrativas) aplicando texturas básicas y generando una visualización en formato interactivo (como un visor web .glb o un recorrido renderizado) que muestre los espacios clave y las rutas de evacuación de la institución educativa.
+      - **Maquetas digitales de proyectos arquitectónicos o de urbanismo escolar**: Visualizar propuestas de mejora física (por ejemplo, un nuevo salón, la remodelación del jardín central o una cubierta para la cancha, etc.). Modelar el entorno existente e integrar la nueva propuesta arquitectónica volumétrica con iluminación y texturas fotorrealistas (renders), entregando una presentación visual para ser evaluada por las directivas de la institución educativa. 
+      - **Biblioteca digital de modelos anatómicos, moleculares y mecánicos para ciencias**: Diseñar modelos precisos de estructuras como el sistema óseo o cardiovascular, moléculas químicas complejas (ADN, estructuras cristalinas), cuerpos geométricos en despiece o máquinas simples (poleas, palancas, engranajes) que los estudiantes de grados inferiores puedan examinar desde diferentes ángulos.
+      - **Señalética arquitectónica en alto relieve y placas conmemorativas tridimensionales DIGITALES**: Diseñar letreros volumétricos para la identificación de laboratorios, placas conmemorativas institucionales para aniversarios, escudos de la institución educativa en relieve para eventos o medallas y trofeos 3D diseñados para premiaciones deportivas y académicas a ser mostradas en pantalla.
+
+      **¿Qué se entrega?**
+      
+      - Galería de renders de alta calidad y un repositorio de archivos 3D optimizados (en formatos interoperables como .glb, .obj o .stl).
+      - Guía de visualización (para proyectar en el aula o explorar desde navegadores web).
+      ```
+
+    * :::{dropdown} TEMA: PROGRAMACIÓN (5)
+      :icon: code
+
+      1. ### *Desarrollo de escritorio*
+      > El **desarrollo de escritorio** es el proceso de crear, diseñar, probar e instalar programas de software que se ejecutan directamente en el sistema operativo de una computadora (como Windows, macOS o Linux).
+
+      ```{admonition} ¿Qué toca hacer?
+
+      Diseñar, programar, probar y empaquetar aplicaciones de escritorio nativas o multiplataforma orientadas a resolver necesidades operativas o de gestión. El proceso incluye el diseño de la interfaz de usuario (UI/UX), la conexión con bases de datos locales o remotas, la gestión de eventos y la generación de ejecutables o instaladores listos para su distribución.
+      
+      **¿Cómo se puede trabajar?** 
+      
+      Herramientas recomendadas:
+
+      - Lenguajes y entornos: Python (con librerías como **Tkinter**, **PyQt** o **CustomTkinter**), C# (.NET / **Windows Forms** o **WPF**), o JavaScript/TypeScript (con **Electron** o **Tauri**).
+      - Entorno de desarrollo: Visual Studio Code o Visual Studio.
+      - Gestión de bases de datos locales: **SQLite**.
+      - Control de versiones y edición: **Visual Studio Code**, **Git** y **GitHub**.
+
+      **¿Para qué sirve?**
+      
+      Herramientas de automatización administrativa, control de inventarios o software de gestión para áreas y laboratorios de la institución educativa. Desarrollo soluciones de software eficientes que agilizan las tareas cotidianas del personal docente o administrativo de la institución. Por ejemplo:
+
+      - **Control y préstamo de equipos** en el laboratorio de informática.
+      - **Inventario rápido con lector de códigos de barras** para auditar estado, ubicación y responsable de periféricos mediante etiquetas de barras impresas.
+      - **Monitor de estado de equipos (Dashboard local)** para supervisar estado general de las PCs (espacio disco duro disponible, RAM, versión de OS)
+      - **Generador automatizado de certificados y constancias** para exportar masivamente diplomas de honor, constancias de participación o certificados en formato PDF listos para imprimir o firmar digitalmente.
+      - **Calculadora ponderada y simulador de notas** para que los estudiantes calculen sus notas acumuladas por periodos, ponderaciones y evalúen qué calificación necesitan en su proyecto final para aprobar la asignatura.
+      - **Organizador y generador de horarios de clases o exámenes** para que ayude a la coordinación académica a cruzar la disponibilidad de profesores, salones y asignaturas para armar la malla horaria institucional sin solapamientos.
+      - **Control de asistencia a eventos y formaciones** con ingreso manual o lector para registrar la llegada de estudiantes a eventos masivos, formaciones o actos cívicos, generando reportes de puntualidad por curso.
+      - **Buzón de sugerencias o reportes internos anónimos** para recibir reportes de convivencia, sugerencias de mejora para las instalaciones o peticiones de los estudiantes, estructurada para que la orientación escolar pueda gestionarlos y darles seguimiento confidencial.
+      
+      **¿Qué se entrega?**
+      
+      - Programa ejecutable e instalador funcional.
+      - Código fuente documentado.
+      - Manual de usuario e instalación para que el departamento de tecnología pueda desplegarlo y mantenerlo en los equipos administrativos o de los laboratorios.
+      ```
+      2. ### *Desarrollo móvil*
+      
+      > El **desarrollo móvil** es el proceso de crear software diseñado para ejecutarse en dispositivos móviles, como teléfonos inteligentes, tabletas y relojes inteligentes, principalmente en los sistemas operativos Android e iOS
+      
+      ```{admonition} ¿Qué toca hacer?
+
+      Diseñar, programar, probar y desplegar aplicaciones móviles nativas o multiplataforma. El proceso abarca el diseño de interfaces táctiles adaptativas (UI/UX móvil), la gestión de estados y navegación entre pantallas, el almacenamiento local o sincronización con bases de datos en la nube, y el uso de sensores o características nativas del dispositivo (cámara, GPS, notificaciones push).
+
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas a usar:
+
+      - Desarrollo multiplataforma: **Flutter** (con Dart) o **React Native** (con JavaScript/TypeScript).
+      - Desarrollo nativo (opcional): **Android Studio** (Kotlin) o **Xcode** (Swift).
+      - Entorno de desarrollo y pruebas: **Visual Studio Code**, **emuladores de Android/iOS** o pruebas físicas mediante depuración USB.
+      - Control de versiones y edición: **Visual Studio Code**, **Git** y **GitHub**.
+
+      **¿Para qué sirve?**
+
+      Apps institucionales de comunicación, herramientas de productividad académica o utilidades de campo para la comunidad escolar. Resolver necesidades de movilidad y conectividad dentro del entorno educativo mediante el desarrollo de aplicaciones funcionales para smartphones.
+
+      - **App de comunicación y alertas institucionales (Prensa escolar / Circulares)**: Una aplicación para que los padres de familia y estudiantes reciban notificaciones en tiempo real sobre circulares, avisos urgentes, eventos del cronograma escolar y noticias destacadas de la institución educativa.
+      - **Asistente móvil para el control de asistencia o puntualidad**: Una herramienta que permite a los docentes de guardia o coordinadores registrar la asistencia diaria o la llegada de rutas escolares escaneando códigos QR en los carnés estudiantiles.
+      - **Guía interactiva y mapa de geolocalización del campus**: Una aplicación móvil orientada a visitantes, nuevos alumnos y padres de familia que funcione como un mapa interactivo para ubicar aulas, laboratorios, secretaría, biblioteca y rutas de evacuación del institución educativa.
+      - **App de seguimiento de hábitos de estudio o tareas (Agenda escolar digital)**: Una herramienta para que los estudiantes organicen sus deberes diarios, reciban recordatorios de entregas de proyectos de grado y lleven un control personal de sus calificaciones y metas académicas.
+      - **Plataforma móvil de préstamo de equipos institucionales**: Una app ligera donde los estudiantes puedan consultar el catálogo de equipos institucionales disponibles en la sala de informática, apartar equipos o revisar las fechas límite de devolución.
+      
+      **¿Qué se entrega?**
+      
+      - Archivo instalable de la aplicación (APK para Android) o el paquete listo para compilar.
+      - Código fuente documentado en un repositorio, las instrucciones de despliegue.
+      - Manual de usuario orientativo para la comunidad escolar.
+      ```
+      3. ### *Desarrollo web*
+      
+      > El **desarrollo web** es el proceso de crear, programar y mantener sitios y aplicaciones web que funcionan en internet a través de un navegador. Abarca desde la estructura visual e interactiva hasta la lógica del servidor, las bases de datos y la seguridad.
+      
+      ```{admonition} ¿Qué toca hacer?
+
+      Diseñar, estructurar, estilizar y programar sitios o aplicaciones web completas (front-end y back-end). El proyecto abarca el diseño responsivo (adaptable a celulares, tablets y computadoras), la estructuración de bases de datos, la gestión de solicitudes y respuestas del servidor, y el despliegue del sitio en internet o intranet para que sea accesible públicamente.
+      
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas recomendadas:
+
+      - Estructura y estilos: **HTML5**, **CSS3**, frameworks CSS (**Tailwind CSS** o **Bootstrap**).
+      - Lógica y dinamismo: JavaScript (Vanilla o frameworks como **React** / **Vue** para interfaces modernas).
+      - Entorno de servidor y bases de datos (si aplica): **Node.js**, Python (**Flask/Django**), **PHP**, o bases de datos como **MongoDB**, **MySQL** o **PostgreSQL**.
+      - Control de versiones y despliegue: **Git**, **GitHub**, y plataformas de alojamiento gratuito como **Vercel**, **Netlify** o **GitHub Pages**.
+      
+      **¿Para qué sirve?**
+      Plataformas interactivas, portales de proyectos estudiantiles o herramientas web de apoyo académico. Resolver la necesidad de visibilizar la institución o centralizar procesos académicos a través de la web.
+
+      - **Portal de exposición de proyectos de grado** (Feria de la Ciencia y Tecnología): Una plataforma web interactiva donde se publiquen los proyectos desarrollados por los estudiantes de educación media de años anteriores y actuales, incluyendo descripciones, galerías, videos y enlaces a repositorios para que la comunidad y futuros alumnos puedan consultarlos.
+      - **Sistema web de reservas de espacios institucionales**: Una aplicación web ligera para que los profesores soliciten el auditorio, el proyector multimedia, las salas de informática o los campos deportivos, evitando cruces y manteniendo una agenda transparente.
+      - **Directorio web interactivo de servicios y dependencias escolares**: Una página orientada a padres y estudiantes que centralice los horarios de atención de secretaría, rectoría, orientación escolar, enfermería y enlaces directos a circulares o boletines informativos.
+      - **Repositorio de guías didácticas y recursos educativos abiertos (REA)**: Una plataforma web donde se organicen por grados y asignaturas las guías de aprendizaje y materiales de estudio creados por los docentes, facilitando el acceso remoto a los estudiantes.
+      - **Plataforma web de cuestionarios y autoevaluación interactiva**: Un sitio web dinámico donde los docentes de diferentes áreas puedan subir bancos de preguntas o exámenes de práctica que los estudiantes resuelvan en línea con retroalimentación inmediata.
+      - **Sistema de voto escolar**: Automatiza las elecciones del Personero Estudiantil, el Contralor y los representantes de curso. Elimina el gasto de papel, evita errores en el conteo manual y entrega resultados estadísticos en tiempo real al finalizar la jornada.
+      - **Sistema de gestión de notas y seguimiento académico**: Permite a docentes, estudiantes y padres consultar el rendimiento académico de manera ágil, transparente y centralizada, reduciendo el trabajo operativo de consolidación manual al final de cada periodo.
+
+      **¿Qué se entrega?**
+      - Entrega el sitio web funcional desplegado en línea (con su respectiva URL pública privada local)
+      - Código fuente documentado en un repositorio (GitHub)
+      - Guía técnica de administración y mantenimiento para que el departamento de tecnología de la institución educativa pueda gestionar o actualizar el portal en el futuro.
+      ```
+      4. ### *Desarrollo de videojuegos*
+      
+      > El **desarrollo de videojuegos** es el proceso de crear un videojuego desde una idea inicial hasta un producto jugable y terminado para plataformas como PC, consolas, móviles o realidad virtual. Es una actividad multidisciplinaria que combina tecnología, arte y narrativa para construir sistemas interactivos con reglas, objetivos y respuestas a las acciones del jugador.
+      
+      ```{admonition} ¿Qué toca hacer?
+
+      Diseñar, programar y probar un videojuego en 2D o 3D. El proceso abarca la conceptualización (Documento de Diseño de Juego o GDD), la creación o integración de recursos gráficos y sonoros (assets), la programación de mecánicas, físicas e interfaces de usuario (HUD), y la exportación del juego compilado para computadoras o navegadores web.
+
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas recomendadas:
+
+      - Motores de videojuegos: **Unity** (con C#), **Defold** (con Lua, ligero y excelente para equipos de laboratorio), **Godot Engine** (con GDScript) o **GDevelop** (lógica visual sin código complejo).
+      - Creación de recursos gráficos y audio: **Piskel** o **Aseprite** (arte pixel), **Krita** / **Inkscape** (gráficos 2D), **Blender** (modelos 3D), **Audacity** o **Bfxr** (efectos de sonido).
+      - Control de versiones y edición: **Visual Studio Code**, **Git** y **GitHub**.
+      
+      **¿Para qué sirve?**
+
+      Gamificación del aprendizaje para estudiantes de primaria o simuladores interactivos de prevención y convivencia escolar. Transformar el entretenimiento digital en una herramienta pedagógica diseñada a la medida de las necesidades de los grados inferiores o de la comunidad educativa.
+
+      - **Videojuegos didácticos para educación primaria**: Juegos de plataformas, trivia o aventuras gráficas diseñados para que los niños de primaria refuercen temas específicos como operaciones matemáticas básicas, comprensión lectora, ortografía, inglés básico o ciencias naturales de forma lúdica en el aula de informática.
+      - **Simulador interactivo del Manual de Convivencia y Prevención de Riesgos**: Un videojuego de toma de decisiones (tipo novela visual o exploración en un mapa de la institución educativa) donde los estudiantes nuevos aprenden las normas de convivencia, rutas de evacuación ante sismos o prevención del acoso escolar (bullying) superando situaciones cotidianas.
+      - **Videojuego sobre cultura, historia o medio ambiente local**: Una aventura interactiva ambientada en el entorno geográfico, histórico o ecológico de la región y la institución, fomentando el sentido de pertenencia y el cuidado ambiental en los estudiantes más jóvenes.
+      - **Desafíos de lógica y pensamiento computacional**: Un juego de acertijos (puzzles) diseñado para que los estudiantes de secundaria que inician en el área de informática desarrollen lógica algorítmica antes de pasar a escribir código real.
+
+      **¿Qué se entrega?**
+      
+      - Videojuego compilado y listo para ejecutar (instalado en los equipos del aula de informática o desplegado en versión web HTML5). 
+      - Documento de Diseño de Juego (GDD).
+      - Código fuente documentado.
+      - Guía pedagógica breve para que los docentes de primaria o de otras áreas sepan cómo utilizarlo en sus clases.
+      
+      ```
+      5. ### *Ciencia de datos*
+      
+      > La **ciencia de datos** es una disciplina interdisciplinaria que combina matemáticas, estadística, programación, inteligencia artificial y conocimiento del sector para extraer información útil y tomar decisiones a partir de grandes volúmenes de datos.
+      
+      ```{admonition} ¿Qué toca hacer?
+
+      Recopilar, limpiar, procesar, analizar y visualizar conjuntos de datos estructurados o no estructurados. El proceso abarca la identificación de variables clave, el tratamiento de datos faltantes, la aplicación de técnicas estadísticas o modelos predictivos básicos, y la creación de tableros (dashboards) interactivos para la toma de decisiones informada.
+
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas recomendadas:
+
+      - Lenguajes y librerías: Python (con **Pandas**, **NumPy**, **Scikit-learn**, **Matplotlib** y **Seaborn**) o **R**.
+      - Entornos de trabajo: **Jupyter Notebooks** / **JupyterLab** o **Google Colab**.
+      - Visualización y Business Intelligence: **Power BI Desktop**, **Apache Superset**, o librerías web interactivas (**Plotly** / **Dash**).
+
+      **¿Para qué sirve?**
+
+      Tableros de control (Dashboards) analíticos para la gestión académica, retención estudiantil o optimización de recursos. Se utilizan datos reales y anonimizados de la institución para resolver problemas complejos de gestión y rendimiento.
+      
+      - **Tablero analítico de rendimiento académico y alerta temprana**: Un panel interactivo que procesa las calificaciones históricas y de periodos actuales de los estudiantes para identificar patrones de bajo rendimiento, ausentismo o riesgo de reprobación, permitiendo que la coordinación académica y orientación escolar tomen medidas preventivas a tiempo.
+      - **Análisis y proyección de la deserción o matrícula escolar**: Un modelo predictivo basado en variables socioeconómicas, distancia, género y rendimiento para ayudar a la administración de la institución educativa a entender los factores que influyen en la retención escolar y planificar estrategias de apoyo.
+      - **Optimización del uso de recursos y consumo energético institucional**: Un proyecto para analizar datos de consumo de energía, agua o uso de equipos tecnológicos en los laboratorios a lo largo del año, generando gráficas para determinar costos operativos y promover la sostenibilidad ambiental en la institución educativa.
+      - **Encuesta de clima escolar y satisfacción institucional procesada**: Un sistema automatizado que recopila y analiza mediante procesamiento de lenguaje natural (NLP básico) o análisis estadístico las respuestas de encuestas de satisfacción aplicadas a estudiantes, docentes y padres, entregando un reporte ejecutivo automatizado para el consejo directivo.
+
+      **¿Qué se entrega?**
+      - Tablero interactivo funcional o script de análisis automatizado.
+      - Informe técnico con los hallazgos (insights) clave.
+      - Metodología de limpieza de datos aplicada.
+      - Manual de uso del tablero para que los directivos o docentes puedan actualizar y consultar los datos periódicamente
+      ```
+      
+      :::
+
+    * :::{dropdown} TEMA: REDES (5)
+      :icon: globe
+
+      1. ### *Modelado lógico y físico de la red de la institución*
+      > El **modelado físico y lógico de redes** es la representación estructurada del hardware, los medios de conexión y el flujo de datos que forman una red informática. El modelo físico define cómo se conectan los equipos en el espacio y mediante qué medios, mientras que el modelo lógico define cómo viajan los datos y cómo se organizan las direcciones y reglas de comunicación.
+      
+      ```{admonition} ¿Qué toca hacer?
+      Investigar, auditar y diseñar la arquitectura de la red de comunicaciones de la institución educativa. El proceso abarca la planificación del direccionamiento IP (IPv4/IPv6, subredes, máscaras y puertas de enlace), la segmentación lógica mediante VLANs, el diseño de la topología física (cableado estructurado, ubicación de switches, routers y puntos de acceso Wi-Fi), y la simulación o documentación completa del sistema.
+
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas sugeridas:
+      
+      - Simulación y diseño de redes: **Cisco Packet Tracer**, **GNS3** o **EVE-NG**.
+      - Diagramación de arquitectura: **Draw.io** (diagrams.net), **Lucidchart** o **Microsoft Visio**.
+      - Auditoría y diagnóstico de red (opcional para entornos reales): **Wireshark**, **Nmap** o **herramientas de escaneo IP**.
+      
+      **¿Para qué sirve?**
+
+      Optimización, seguridad y documentación oficial de la infraestructura de red y conectividad del campus escolar. Muchas instituciones educativas crecen con los años de forma orgánica, lo que suele generar redes desordenadas, problemas de saturación del ancho de banda y brechas de seguridad. Se resuelve esta necesidad crítica diseñando una solución profesional y ordenada.
+
+      - **Segmentación de la red por VLANs (Seguridad institucional)**: Diseñar y estructurar la red para separar lógicamente el tráfico de la administración (secretaría y rectoría), el tráfico de los docentes, los equipos de los laboratorios de informática y la red abierta para estudiantes, evitando intrusiones y mejorando el rendimiento general.
+      - **Planificación de cobertura y expansión Wi-Fi del campus**: Modelar la ubicación estratégica de los puntos de acceso inalámbrícos (Access Points) para eliminar las "zonas de sombra" sin señal en áreas clave como la biblioteca, los pasillos principales o las zonas deportivas.
+      - **Creación del plano y documentación técnica oficial de red**: Entregar a la administración de la institución educativa el mapa topológico físico y lógico actualizado, acompañado de una tabla completa de direccionamiento IP, inventario de puertos y políticas de acceso, facilitando enormemente las labores de mantenimiento técnico futuro.
+      - *D*iseño de un esquema de control de acceso y seguridad perimetral**: Planificar la integración de un cortafuegos escolar, reglas de filtrado de contenido web inapropiado y sistemas de asignación dinámica de IPs (DHCP seguro).
+
+      **Productos a entregar**:
+      
+      - Dossier técnico de red que incluye los planos en alta resolución de las topologías física y lógica.
+      - Simulación funcional probada en software (como Cisco Packet Tracer).
+      - Tabla de asignación de subredes.
+      - Manual de recomendaciones de seguridad y mantenimiento para el departamento de sistemas de la institución.
+      ```
+      
+      2. ### *Análisis del espectro electromagnético WIFI o redes móviles en la Institución*
+      
+      >  El **análisis del espectro electromagnético en WiFi o redes móviles** consiste en medir y evaluar las ondas de radiofrecuencia que transportan datos inalámbricos en un entorno específico. Su objetivo principal es identificar interferencias, ruido, saturación de canales y cobertura de señal para mejorar el rendimiento y la estabilidad de la conexión.
+      
+      ```{admonition} ¿Qué toca hacer?
+      
+      Investigar la propagación de ondas de radiofrecuencia en el entorno escolar, realizar escaneos del espectro electromagnético (en bandas de 2.4 GHz, 5 GHz y redes móviles), medir la intensidad de la señal (RSSI), identificar fuentes de interferencia física o electrónica, y mapear la cobertura real de conectividad en el campus.
+
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas sugeridas:
+      
+      - Software de análisis y mapas de calor (Heatmaps): **NetSpot**, **Acrylic Wi-Fi Home/Pro** o **Ekahau** (versiones educativas o de prueba).
+      - Herramientas móviles de diagnóstico: **WiFiman** (de Ubiquiti) o analizadores de Wi-Fi de código abierto.
+      - Captura y análisis de paquetes (para auditoría avanzada): **Wireshark** y **Kismet** (empleando tarjetas de red compatibles con modo monitor).
+      - Diagramación: Planos arquitectónicos de la institución educativa en **Draw.io** o **Lucidchart** para superponer los datos de cobertura.
+      
+      **¿Para qué sirve?**
+      
+      Optimización de la red inalámbrica, eliminación de zonas sin cobertura (puntos ciegos) y mitigación de interferencias de canales. Con el crecimiento institucional, los routers y puntos de acceso (Access Points) suelen instalarse sin una planeación centralizada, lo que genera saturación de canales, baja velocidad y zonas enteras de la institución educativa sin señal. Se debe realizar un levantamiento técnico real del estado electromagnético para resolver estos problemas de conectividad que afectan las clases y la administración.
+      
+      -  **Mapa de calor de cobertura Wi-Fi (Heatmap)**: Identificar visualmente las aulas, pasillos o áreas recreativas donde la señal es débil o inexistente (zonas rojas), permitiendo a la institución decidir dónde ubicar nuevos puntos de acceso de manera estratégica.
+      - **Optimización y reasignación de canales de transmisión**: Detectar si los routers de la institución están colisionando en el mismo canal de radiofrecuencia (por ejemplo, saturación en los canales 1, 6 u 11 de la banda de 2.4 GHz) y proponer una reconfiguración para duplicar la estabilidad y velocidad de la red.
+      - **Auditoría de seguridad y detección de redes no autorizadas**: Identificar la presencia de puntos de acceso apócrifos o interferencias externas que puedan poner en riesgo la seguridad informática de la red institucional.
+      - **Informe técnico de mejora de infraestructura**: Documentar la capacidad real de soporte de usuarios concurrentes en los laboratorios y áreas comunes frente al ancho de banda contratado por la institución.
+      
+      **Productos a entregar**:
+      
+      - Informe técnico de auditoría del espectro electromagnético con diagnostico de saturación de canales. 
+      - Mapas de calor detallados de la institución educativa.
+      - Plan de optimización y re-ubicación de equipos wifi.
+      ```
+
+      3. ### *Implementación de servicios de red en la institución*
+      
+      > La **implementación de servicios de red** es el proceso de planificar, instalar, configurar y poner en marcha aplicaciones y protocolos en servidores o dispositivos de red para que usuarios y sistemas compartan recursos, datos y conectividad de forma segura y eficiente
+      
+      ```{admonition} ¿Qué toca hacer?
+      
+      Diseñar, configurar, desplegar y asegurar servicios de red esenciales para la infraestructura informática de la institución. El proyecto abarca la instalación de sistemas operativos de servidor (como distribuciones basadas en Linux o BSD), la configuración de servicios centrales de red, la asignación de permisos de acceso, y las pruebas de funcionamiento y redundancia.
+      
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas sugeridas:
+      
+      - Sistemas operativos de servidor: **Rocky Linux**, **Ubuntu Server**, **FreeBSD** o **OpenBSD**.
+      - Herramientas de virtualización y contenedores: **Docker**, **Proxmox VE** o **máquinas virtuales locales**.
+      - Herramientas de administración y pruebas: **SSH**, clientes **FTP/SFTP** (FileZilla), herramientas de escaneo de puertos (**Nmap**) y monitoreo básico (**htop**, **ping**).
+      
+      **¿Para qué sirve?**
+      
+      Despliegue de infraestructura centralizada (DNS, DHCP, almacenamiento compartido, servidor web local o directorio de usuarios). Muchas instituciones operan con configuraciones dispersas o dependencias externas innecesarias. Los estudiantes implementan servicios de red robustos y centralizados que resuelven necesidades operativas de la institución educativa, mejorando la seguridad, la velocidad de acceso a los recursos y la organización de la información institucional.
+      
+      - **Servidor de archivos en red institucional (NAS / Samba)**: Configurar un servidor centralizado y seguro dentro de la red local de la institución educativa donde los docentes y departamentos puedan almacenar, respaldar y compartir documentos, guías didácticas y formatos administrativos con control de permisos por roles.
+      - **Servidor de aprovisionamiento DHCP y resolución DNS local** (**Bind9** / **Pi-hole** / **AdGuard Home**): Implementar un servidor que administre la entrega dinámica de direcciones IP en el laboratorio de informática de forma limpia, bloqueando además la publicidad y dominios maliciosos o no aptos para el consumo de los estudiantes durante las clases.
+      - **Servidor de respaldo automatizado (Backup Server)**: Diseñar e implementar un sistema autónomo que realice copias de seguridad programadas (mediante **rsync**, **Cron** o herramientas similares) de los equipos críticos o bases de datos administrativas de la institución hacia un disco o servidor de respaldo dedicado.
+      - **Servidor web o intranet de pruebas educativo**: Levantar un servidor local interno (usando **Nginx** o **Apache**) para alojar recursos educativos offline, simulacros o plataformas locales accesibles para los estudiantes incluso cuando fallen temporalmente los servicios de internet externos.
+      
+      **Productos a entregar**:
+      
+      - Servidor configurado y documentado (o la máquina virtual exportada/dockerizada lista para producción).
+      - Manual técnico de administración y recuperación ante desastres.
+      - Guía rápida para que el departamento de tecnología de la institución educativa pueda mantener y supervisar los servicios en el tiempo.
+      ```
+
+      4. ### *Hacking ético en la institución*
+      
+      > El **hacking ético** es una prueba autorizada y controlada que simula ciberataques para encontrar y corregir fallos de seguridad antes de que los aprovechen atacantes maliciosos.
+      
+      ```{admonition} **ADVERTENCIA**
+      :class: error
+      
+      Toda **práctica de HACKING ÉTICO** debe contar con una **carta de autorización** firmada por la **rectoría** o **coordinación**, realizarse en **clones** o **entornos de prueba aislados** para no afectar la disponibilidad de los servicios reales, y regirse bajo un **acuerdo de confidencialidad**.
+      
+      ***LAS PRÁCTICAS NUNCA SE HACEN SOBRE ENTORNOS, PERSONAS o DISPOSITIVOS REALES***
+      ```
+
+      ```{admonition} ¿Qué toca hacer?
+      Realizar pruebas de penetración controladas (pentesting), análisis de vulnerabilidades y auditorías de seguridad sobre entornos autorizados de la institución educativa (portales web, redes internas o servidores de prueba). El proceso abarca las fases estándar de seguridad ofensiva ética: reconocimiento, escaneo de puertos y servicios, análisis de brechas, explotación controlada en entornos aislados y redacción de informes de mitigación.
+      
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas sugeridas:
+      
+      - Sistemas operativos especializados: **Kali Linux** o **Parrot Security OS** (ejecutados en entornos aislados o máquinas virtuales).
+      - Reconocimiento y escaneo: **Nmap**, **Masscan**, **Nikto** o **Gobuster**.
+      - Análisis web y de vulnerabilidades: **OWASP ZAP**, **Burp Suite** (Community Edition) o **OpenVAS**.
+      - Entornos de práctica y validación segura: **OWASP Juice Shop**, **Metasploitable** o laboratorios virtuales locales (sandboxes).
+
+      **¿Para qué sirve?**
+      Detección preventiva de fallos de seguridad, endurecimiento (hardening) de sistemas y cultura de ciberseguridad escolar. A medida que las instituciones digitalizan sus procesos (notas, páginas web, redes Wi-Fi), aumentan los riesgos de pérdida de datos o intrusiones. Es necesario identificar debilidades o vulnerabilidades antes de que sean explotadas maliciosamente, siempre bajo un marco estrictamente legal y con autorización explícita de las directivas.
+
+      - **Auditoría de vulnerabilidades web en portales institucionales (OWASP Top 10)**: Analizar el sitio web oficial de la institución, el portal de noticias o los sistemas desarrollados por otros grupos de grado para detectar fallos comunes (como **inyección SQL**, **Cross-Site Scripting** - **XSS** o configuraciones inseguras de encabezados) y entregar el parche o recomendación técnica de corrección.
+      - **Evaluación de seguridad de la red inalámbrica (Wi-Fi) y contraseñas**: Auditar los protocolos de cifrado de los puntos de acceso del institución educativa (verificando que no existan redes abiertas o con estándares obsoletos como WEP/WPA1) y evaluar la fortaleza de las políticas de contraseñas en los equipos administrativos o del laboratorio.
+      - **Simulacro controlado de ingeniería social (Phishing educativo)**: Diseñar una campaña interna simulada (autorizada por rectoría) dirigida a docentes y administrativos para medir el nivel de alerta ante correos sospechosos, seguida de talleres de concienciación sobre cómo identificar amenazas digitales.
+      
+      **Productos a entregar**:
+      - Informe Ejecutivo y Técnico de Auditoría de Seguridad que detalla las vulnerabilidades encontradas clasificadas por nivel de riesgo (crítico, alto, medio, bajo).
+      - Evidencias de las pruebas.
+      - Plan de remediación paso a paso para que el área de sistemas fortalezca la infraestructura de la institución educativa.
+      ```
+      5. ### *Gestión de la seguridad de la información en la institución*
+      
+      > La **gestión de la seguridad de la información** en una institución es el conjunto de políticas, procesos, controles, herramientas tecnológicas y acciones humanas orientados a proteger los datos y activos de información de la organización frente a amenazas, fallos o accesos no autorizados. En la práctica, suele estructurarse mediante un Sistema de Gestión de Seguridad de la Información (SGSI), a menudo alineado con marcos como ISO/IEC 27001. 
+      
+      ```{admonition} **ADVERTENCIA**
+      :class: error
+      
+      Toda **práctica de seguridad de la información** nunca debe realizarse con ***información real***. La información a usar en las prácticas debe contener datos inventados, ficticios o imaginarios.
+      ```
+
+      ```{admonition} ¿Qué toca hacer?
+      
+      Diseñar, documentar e implementar políticas, protocolos y controles administrativos y técnicos basados en estándares internacionales (como la familia de normas ISO/IEC 27001) para proteger la **confidencialidad**, **integridad** y **disponibilidad** de los activos de información de la institución. El proyecto abarca el levantamiento de inventario de activos críticos, análisis de riesgos, clasificación de la información y creación de planes de continuidad y respuesta ante incidentes.
+      
+      **¿Cómo se puede trabajar?**
+      
+      Herramientas sugeridas:
+      
+      - Gestión de contraseñas y acceso: **Bitwarden** o **KeePassXC** (gestores de código abierto para administración segura de credenciales).
+      - Cifrado y protección de datos: **VeraCrypt** (cifrado de unidades o contenedores sensibles) o herramientas nativas como **BitLocker** / **LUKS**.
+      - Documentación y diagramación de procesos: **Draw.io** (flujogramas de respuesta a incidentes), **hojas de cálculo** para matrices de riesgo y editores Markdown o procesadores de texto para manuales.
+      - Copias de seguridad y recuperación: **Duplicati**, **BorgBackup** o **scripts automatizados de respaldo** en frío y en la nube.
+      
+      **¿Para qué sirve?**
+      
+      Gobernanza de datos escolares, cumplimiento de protección de datos personales (Habeas Data) y continuidad operativa. Las instituciones educativas manejan información altamente sensible de menores de edad, familias y personal docente (historiales académicos, registros médicos de enfermería, datos socioeconómicos y nóminas). A diferencia del hacking ético (que se enfoca en la prueba técnica ofensiva), este proyecto organiza los procesos y las reglas de juego para evitar fugas de información, secuestro de datos (ransomware) o pérdidas irreparables por fallos humanos o técnicos.
+
+      - **Plan de respaldo y recuperación ante desastres (Backup & Disaster Recovery)**: Diseñar e implementar la regla de respaldo 3-2-1 para la secretaría académica y coordinación, asegurando que las bases de datos de calificaciones, actas de grado y certificados históricos tengan copias automatizadas, cifradas y verificadas fuera de línea.
+      - **Protocolo de protección de datos personales y privacidad escolar**: Realizar una auditoría administrativa de cómo se recolectan, almacenan y comparten las fotos, datos de contacto y registros de los estudiantes (por ejemplo, en formularios web o grupos de mensajería), entregando formatos de autorización informada y políticas de tratamiento de datos ajustadas a la normativa vigente.
+      - **Manual de políticas de uso aceptable y control de accesos**: Establecer normativas claras sobre el uso de los equipos de las salas de informática, la gestión de cuentas de usuario institucionales, el bloqueo automático de pantallas en oficinas administrativas y la entrega formal de credenciales cuando cambia el personal.
+      - **Plan de respuesta ante incidentes informáticos y campaña de cultura digital**: Crear una guía rápida de actuación ("qué hacer y a quién avisar") en caso de infección por virus, pérdida de un equipo institucional o suplantación de identidad en redes sociales de la institución educativa, complementada con infografías educativas para docentes y estudiantes.
+      
+      **Productos a entregar**:
+      - Manual de Políticas y Procedimientos de Seguridad de la Información Institucional
+      - Matriz de riesgos y activos críticos
+      - Formatos de consentimiento y protocolos operativos.
+      - Estrategia implementada de copias de seguridad y gestión de contraseñas para las áreas administrativas.
+      ```
+      :::
+
+    * :::{dropdown} TEMA: MANTENIMIENTO (4)
+      :icon: container
+
+      1. ### *Diseño de planes de mantenimiento escolares (PME)*
+       
+      > Un diseño de **Plan de Mantenimiento Escolar (PME)** consiste en organizar, programar y presupuestar las acciones técnicas y administrativas necesarias para conservar en buen estado, prolongar la vida útil y garantizar la seguridad de la infraestructura, el mobiliario y los equipos de una institución educativa. Como señala el *Ministerio de Educación Nacional*, busca restablecer y mantener condiciones óptimas de operatividad articulando a directivos, comunidad educativa y entidades responsables. 
+      
+      ```{admonition} ¿Qué toca hacer?
+
+      Auditar el estado actual del parque informático y audiovisual de la institución, levantar un inventario técnico detallado (hardware y software), diagnosticar fallas recurrentes, establecer cronogramas de intervención periódica (limpieza física, actualización de software, revisión térmica) y estandarizar los protocolos de soporte técnico y gestión de garantías o bajas.
+
+      **¿Cómo se puede trabajar?**
+
+      Herramientas sugeridas:
+      
+      - Gestión de inventario y activos TI (ITAM): **Snipe-IT**, **GLPI** o **bases de datos estructuradas** en hojas de cálculo (**LibreOffice Calc** / **Google Sheets**).
+      - Diagnóstico y auditoría de hardware: **HWiNFO**, **CrystalDiskInfo** (estado de unidades de almacenamiento), **CPU-Z** o herramientas nativas en Linux (**inxi**, **smartctl**, **lshw**).
+      - Documentación y diagramación de flujos: **Draw.io** (diagramas de atención de fallas o tickets), editores de texto/Markdown para bitácoras y manuales.
+      - Kit físico de mantenimiento: **Sopladoras de aire**, **alcohol isopropílico**, **pasta térmica**, **brochas antiestáticas**, **multímetros** y **manillas antiestáticas**.   
+      
+      **¿Para qué sirve?**
+
+      Prolongación de la vida útil del hardware institucional, reducción de tiempos de inactividad en las aulas y trazabilidad del inventario tecnológico. En muchas instituciones educativas, los equipos se atienden únicamente cuando dejan de funcionar (mantenimiento correctivo de emergencia), lo que interrumpe las clases y acelera el deterioro de las máquinas. Es necesario promover una cultura técnica de prevención que garantiza que los laboratorios, proyectores y equipos administrativos operen de forma continua y segura.
+
+      - **Inventario técnico digitalizado y hojas de vida por equipo**: Crear un sistema de etiquetado (mediante códigos QR o códigos de barras impresos) para cada computador, proyector, impresora o switch de la institución educativa, vinculado a una ficha técnica digital donde se registren sus especificaciones, ubicación, historial de reparaciones y estado actual.
+      - **Plan maestro de mantenimiento preventivo semestral**: Diseñar y ejecutar un cronograma por fases (al inicio y mitad del año escolar) que incluya limpieza interna de polvo, cambio de pasta térmica en procesadores, verificación de discos duros, depuración de archivos temporales y actualización de sistemas operativos y antivirus en todas las salas.
+      - **Protocolo de reporte de fallas y mesa de ayuda escolar (Help Desk)**: Establecer un flujo claro y sencillo (mediante un formulario web local o bitácora física en cada aula) para que los docentes reporten fallos técnicos de forma ordenada, permitiendo priorizar y resolver incidencias sin interrumpir el desarrollo de las clases.
+      - **Guía de buenas prácticas y cuidado de equipos para estudiantes**: Diseñar infografías y normas operativas visibles en las aulas de informática y salones con pantallas/proyectores sobre el encendido/apagado correcto, manejo de periféricos y prevención de daños físicos o eléctricos.
+
+      **¿Qué se entrega?**:
+
+      - Plan Maestro de Mantenimiento Institucional documentado (aporte).
+      - Inventario actualizado con las hojas de vida de los equipos.
+      - Bitácoras de ejecución de una primera jornada piloto de mantenimiento.
+      - Formatos estandarizados de reporte y seguimiento para el departamento de tecnología
+      ```
+      
+      2. ### *Software libre para aumentar la vida útil de dispositivos escolares*
+      
+      > El **software libre** aumenta la vida útil de los dispositivos escolares al permitir instalar sistemas y programas ligeros en equipos antiguos, evitar bloqueos por fin de soporte y reducir el desgaste de hardware limitado
+      
+      ```{admonition} ¿Qué toca hacer?
+      
+      Evaluar el estado del parque informático institucional (computadores de escritorio, portátiles o tabletas con hardware limitado u obsoleto), diagnosticar cuellos de botella de rendimiento y reemplazar sistemas operativos o programas privativos pesados por alternativas de software libre y de código abierto (FOSS) ligeras, seguras y de bajo consumo de recursos. El proceso incluye pruebas comparativas de rendimiento (antes y después), configuración de entornos educativos y estandarización del despliegue.   
+      
+      **¿Cómo se puede trabajar?**
+
+      Herramientas sugeridas:
+      
+      - Sistemas operativos ligeros: **Linux Mint** (edición **XFCE**), Debian con entornos **LXQt** o **XFCE**, **antiX** o **Zorin OS Lite**.
+      - Clonación y despliegue masivo: **Clonezilla** o **Rescuezilla** (para replicar la configuración optimizada en múltiples equipos del laboratorio rápidamente) y Ventoy.
+      - Suite ofimática y educativa libre: **LibreOffice**, **GIMP**, **Inkscape**, **VLC** y navegadores optimizados (como **Firefox** o **Chromium** con bloqueadores de anuncios para reducir consumo de RAM).
+      - Diagnóstico de hardware: **GSmartControl** (estado de discos), **Memtest86+** (memoria RAM) y **htop** / **inxi**.   
+      
+      **¿Para qué sirve?**
+
+      Recuperación de equipos dados de baja, reducción de basura electrónica (e-waste) y ahorro presupuestal en licencias y renovación de hardware. Las instituciones educativas suelen contar con equipos de hace 8 o 10 años que se vuelven extremadamente lentos o inseguros al intentar ejecutar sistemas operativos modernos y pesados. En lugar de desecharlos o dejarlos guardados en bodegas, se pueden rescatar y dejarlos completamente funcionales para tareas académicas, ofimáticas y de navegación.
+
+      - **Recuperación de equipos para estaciones de consulta**: Rescatar computadores antiguos dados de baja en los laboratorios para convertirlos en terminales rápidas y seguras, destinadas exclusivamente a la consulta de enciclopedias digitales offline (como **Kiwix** con Wikipedia), lectura de **PDF** y **búsqueda de catálogos**.
+      - **Creación de un aula móvil o estaciones de trabajo para primaria**: Reacondicionar portátiles antiguos mediante distribuciones educativas ligeras (como **Endless OS** o Debian con paquetes educativos tipo **GCompris**, **Tux Paint** y **Scratch**) para que los niños de primaria tengan acceso a herramientas interactivas sin exigir hardware costoso.
+      - **Estaciones de trabajo administrativas de bajo costo**: Optimizar equipos de secretaría o salas de profesores que solo requieren navegación web, correo electrónico y edición de documentos, eliminando costos de licenciamiento y reduciendo la vulnerabilidad ante virus informáticos tradicionales.
+      - **Taller institucional de mantenimiento preventivo y clonación**: Establecer un banco de imágenes de disco pre-configuradas por modelo de equipo de la institución educativa, permitiendo que cuando un computador falle, pueda ser restaurado a su estado óptimo en menos de 15 minutos.
+      
+      **¿Qué se entrega?**:
+
+      - Muestra de uno o dos equipos escolares recuperados y operativos.
+      - Un informe comparativo de rendimiento (métricas de arranque y consumo de RAM antes y después).
+      - Imágenes maestras de clonación almacenadas en un disco de respaldo.
+      - Manual técnico de despliegue y mantenimiento para el área de tecnología de la institución educativa.
+      
+      ```
+      3. ### *Hardware libre para proyectos escolares de electrónica*
+      
+      > El **hardware libre** (open-source hardware) consiste en dispositivos y componentes electrónicos cuyos planos, diagramas esquemáticos, diseños de placas y códigos de funcionamiento son públicos y accesibles para cualquier persona. En el contexto escolar, permite que estudiantes y docentes puedan estudiar, modificar, replicar y mejorar herramientas tecnológicas sin depender de patentes cerradas ni pagar licencias costosas. (Nota: "libre" no significa necesariamente gratuito en lo físico, sino libertad para acceder a su diseño y adaptarlo)
+      
+      ```{admonition} ¿Qué toca hacer?
+
+      Diseñar, prototipar, programar y ensamblar circuitos electrónicos basados en plataformas de hardware abierto. El proyecto abarca la selección de microcontroladores y sensores, la conexión de actuadores (motores, relés, pantallas, zumbadores), la programación de la lógica de control y la construcción física de un prototipo funcional que resuelva una necesidad del entorno real.
+
+      **¿Cómo se puede trabajar?**
+
+      Herramientas sugeridas:
+      
+      - Microcontroladores y placas: **Arduino** (Uno, Nano, Mega), **ESP32** / **ESP8266** (con conectividad Wi-Fi y Bluetooth), **Raspberry Pi Pico** o **BBC micro:bit**.
+      - Entornos de desarrollo y simulación: **Arduino IDE**, **Thonny** (para MicroPython), **PlatformIO**, **Tinkercad Circuits** o **Wokwi** (para pruebas y simulación en línea).
+      - Diseño de circuitos y esquemáticos: **Fritzing** o **KiCad** (para diseño profesional de placas de circuito impreso o PCB).
+      - Componentes y herramientas de taller: **Protoboards**, **multímetros**, **soldadores de cautín**, **sensores** (temperatura, ultrasonido, luz, gas, humedad) y **actuadores** (servomotores, motores paso a paso, pantallas LCD/OLED).
+      
+      **¿Para qué sirve?**
+
+      Automatización de espacios escolares, sistemas de ahorro energético, estaciones de monitoreo ambiental o ayudas didácticas para laboratorios. El hardware libre permite aplicar la electrónica y la programación para crear soluciones físicas de bajo costo que mejoran la infraestructura o la operación diaria de la institución educativa. Al utilizar componentes accesibles, la institución puede modernizar sus instalaciones sin depender de costosos sistemas comerciales privativos.
+
+      - **Sistema automatizado de timbre escolar y control de luces**: Diseñar un dispositivo programado con reloj de tiempo real (RTC) o conexión NTP (ESP32) para automatizar el timbre de la institución educativa según la jornada académica, evitando fallas humanas y optimizando el encendido/apagado de luces en pasillos comunes para ahorrar energía.
+      
+      - **Estación meteorológica escolar conectada**: Implementar un conjunto de sensores (temperatura, humedad del aire, pluviómetro y sensor de luz) instalados en el patio de la institución educativa para recopilar datos climáticos locales que sirvan de apoyo directo a las clases de ciencias naturales o geografía, visualizándolos en una pequeña pantalla o portal web local.
+      
+      - **Sistema de control de acceso o asistencia con RFID/NFC**: Crear un prototipo donde los estudiantes o docentes registren su ingreso a espacios especiales (como el laboratorio de informática o la biblioteca) mediante tarjetas o llaveros RFID, generando un registro digital local seguro.
+      
+      - **Prototipos didácticos interactivos para el laboratorio de física o química**: Construir maquetas automatizadas y funcionales (como simuladores de sismos, brazos robóticos clasificadores, sistemas de poleas motorizadas o medidores de nivel de líquidos) que los profesores de ciencias puedan usar en las clases prácticas con los estudiantes de grados inferiores.
+      
+      - **Sistema de alerta de temperatura y humedad en el cuarto de servidores**: Un dispositivo autónomo con sensores ambientales y una pequeña alarma visual o notificación web que alerte al departamento de tecnología si la temperatura del rack de servidores o del laboratorio sube a niveles de riesgo.
+
+      **¿Qué se entrega?**:
+
+      - Prototipo físico funcional y ensamblado.
+      - Diagrama esquemático de conexiones.
+      - Código fuente comentado.
+      - Manual técnico de operación, calibración y solución de problemas básicos para que la institución pueda mantener el dispositivo en funcionamiento.
+      ```
+
+      4. ### *Uso de impresora 3D y cortadora laser con fines escolares*
+      
+      > El uso de impresoras 3D y cortadoras láser en las escuelas consiste en integrar la fabricación digital en el aula para que los estudiantes pasen de ser consumidores pasivos a creadores de objetos físicos a partir de diseños digitales. Ambas herramientas impulsan el aprendizaje práctico y las metodologías STEAM (ciencia, tecnología, ingeniería, arte y matemáticas).
+      
+      ```{admonition} ¿Qué toca hacer?
+
+      Diseñar modelos paramétricos en 2D y 3D, optimizar piezas para fabricación aditiva (impresión 3D) o sustractiva (corte y grabado láser), configurar parámetros de manufactura (relleno, soportes, velocidad, potencia de corte), operar la maquinaria bajo protocolos de seguridad y realizar el ensamblaje o acabado final de los objetos fabricados.
+
+      **¿Cómo se puede trabajar?**
+
+      Herramientas sugeridas:
+         
+      - Diseño 3D y CAD paramétrico: **FreeCAD**, **Fusion 360** (licencia educativa), **Tinkercad** o **Blender**.
+      - Laminado para impresión 3D (Slicers): **UltiMaker Cura**, **PrusaSlicer** o **OrcaSlicer**.
+      - Diseño vectorial 2D para corte láser: **Inkscape**, **LibreCAD** o **LightBurn** (control y preparación de corte).
+      - Materiales comunes: Filamento **PLA** o **PETG** (para impresión 3D); **madera MDF**, **acrílico** o **cartón industrial** (para corte láser).
+
+      **¿Para qué sirve?**
+
+      Fabricación de material didáctico inclusivo, repuestos para equipos de la institución educativa, señalética institucional y trofeos o reconocimientos. La fabricación digital transforma el aula de informática en un laboratorio de prototipado rápido (FabLab escolar). Los estudiantes resuelven necesidades físicas reales de distintas asignaturas y áreas administrativas de la institución, fabricando piezas personalizadas a una fracción del costo comercial.
+
+      - **Material didáctico tangible e inclusivo para primaria y ciencias**: Fabricar en 3D modelos anatómicos desmontables, moléculas químicas encajables, cuerpos geométricos, mapas en relieve o material educativo en sistema Braille y alto relieve para apoyar la inclusión de estudiantes con discapacidad visual.
+      - **Repuestos y soportes personalizados para el inventario tecnológico**: Diseñar e imprimir piezas de repuesto que suelen romperse o perderse en la institución educativa, como patas de teclados, soportes de pared para proyectores o routers, organizadores de cables para las mesas del laboratorio o carcasas protectoras para placas Arduino y ESP32.
+      - **Señalética institucional y placas de identificación en corte láser**: Cortar y grabar en MDF o acrílico las placas de identificación de todas las aulas, laboratorios, oficinas administrativas, señalización de rutas de evacuación y llaveros numerados para el control de llaves de la institución educativa.
+      - **Trofeos, medallas y reconocimientos para eventos escolares**: Diseñar y fabricar piezas conmemorativas personalizadas (combinando bases cortadas a láser con figuras impresas en 3D) para premiar los juegos intercursos, la feria de la ciencia, concursos de ortografía o menciones de honor institucionales.
+      - **Kits de robótica y mecánica básica para grados inferiores**: Cortar en láser engranajes, chasis de vehículos, puentes estructurales o mecanismos de poleas que los estudiantes de primaria y secundaria puedan ensamblar en clases de tecnología para comprender principios físicos y mecánicos.
+
+      **¿Qué se entrega?**:
+
+      - Lote de piezas físicas fabricadas y ensambladas.
+      - Repositorio digital organizado con los archivos fuente editables y listos para fabricar (formatos **.stl**, **.step**, **.svg**, **.dxf**).
+      - Ficha técnica de parámetros de máquina utilizados (temperaturas, tiempos, potencia/velocidad).
+      - Guía de mantenimiento o replicación para proyectos futuros.  
+      ```
+  
+2. Por cada **idea de proyecto**, desarrolle las siguientes tareas:
+
+    * En **INTERNET**, consulte información de la **idea de proyecto** ([búsquedas simples](https://www.google.com), [búsquedas avanzadas](https://www.google.com/advanced_search), [YouTube](https://www.youtube.com)).
+
+      :::{admonition} TENGA EN CUENTA...
+      :class: warning
+      Los documentos como **PDFs** que encuentre cuando realice **búsquedas avanzadas**, alojarlos en la **carpeta de evidencias** del periodo actual.
+      :::
+
+    * En una **hoja de cuaderno**(2 páginas), realice un **resumen** o **esquema** o **bosquejo** o un **mapa mental** de la **idea de proyecto** consultada.
+
+    * En la **parte superior** de la **hoja**, asigne un puntaje a la **idea de proyecto** consultada así:
+
+      :::{admonition} PUNTAJES (de menor a mayor)
+      * ★: *"Nunca haría esta **idea de proyecto**"*.
+      * ★★: *"No me llama la atención esta **idea de proyecto**"*.
+      * ★★★: *"Me llama la atención la **idea de proyecto** pero **no me motiva a investigarla a fondo**. Solo deseo conocer superficialmente"*.
+      * ★★★★: *"La **idea de proyecto** me parece interesante y estoy **dispuesto(a) a profundizar en ello**, aunque sinceramente **me entusiasma poco**"*.
+      * ★★★★★: *"La **idea de proyecto** me parece muy interesante, me entusiasma y me motiva, deseo conocer más detalles y me siento comprometido(a) a realizarla"*. 
+      :::
+
+3. De las **5 ideas de proyecto analizadas**, eliga una de las ideas que más puntaje obtuvo y en su cuaderno con letra grande en una página escriba:
+
+   - ELIGO ESTA IDEA DE PROYECTO: "Título de la idea elegida"  
+
+---
+## A04: Envío de correo
+{bdg-danger}`Transferencia`
+
+1. Escanear las *hojas de su cuaderno* con el contenido de la **actividad A03: Análisis ideas de proyecto** y crear un archivo PDF con el nombre **ideas_Analizadas.pdf**
+
+2. Ingrese al **correo electrónico** de su *cuenta institucional* y envíe un correo electrónico al siguiente remitente:
+   
+    > **Correo:** proyectos.grado@jfkennedy.edu.co
+    >
+    > **Asunto:** IDEA DE PROYECTO: {nombre de la idea de proyecto seleccionada}
+
+3. En el **contenido del correo** responda la siguiente pregunta: 
+
+    - ***¿Por qué finalmente eligió esta idea de proyecto?***.
+
+4. Adjunte el archivo **ideas_Analizadas.pdf**
+
+5. Enviar el **correo electrónico**. 

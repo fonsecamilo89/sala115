@@ -240,7 +240,7 @@ En su cuaderno desarrolle los siguientes puntos:
       > - El **valor de la variable** es $10$ que representa ***10Kg de Carne***
       > :::{list-table}
       > * - ```{figure} ./recursos/G823/image03.png
-      >     :width: 345
+      >     :width: 300
       >     Nevera contenedora de carne
       >     ```
       > :::
