@@ -23,8 +23,8 @@
 {bdg-info}`Estructuración`
 {bdg-warning}`Actividad práctica`
 {bdg-danger}`Transferencia`
-- **Temática**: Anteproyecto de grado.
-- **Objetivo de aprendizaje**: Desarrollar las competencias necesarias para plantear un anteproyecto tecnológico, aplicando las normas APA y estructurando correctamente sus componentes metodológicos, con el fin de resolver problemáticas identificadas en el entorno institucional.
+- **Temática**: Propuesta de proyecto.
+- **Objetivo de aprendizaje**: Desarrollar las competencias necesarias para proponer un anteproyecto tecnológico, aplicando las normas APA y estructurando correctamente sus componentes metodológicos, con el fin de resolver problemáticas identificadas en el entorno institucional.
 - **DESEMPEÑO:** Identifica y redacta los componentes básicos del anteproyecto de grado, cumpliendo con los estándares de la norma APA y la estructura metodológica requerida para el desarrollo de proyectos en la institución.
 ```
 
@@ -610,17 +610,11 @@ Desarrolle los siguientes puntos en su cuaderno:
 6. Guarde los cambios y cierre el software LibreOffice Writer.
 
 ---
-## A11: Repositorio de proyectos
+## A11: Envío de la propuesta
 {bdg-danger}`Transferencia`
 
 1. Abra el documento: **ANTEPROYECTO.odt** y exporte a PDF con el nombre: **ANTEPROYECTO.pdf**
 
-2. Crear un correo electrónico y en este adjuntar el archivo: **ANTEPROYECTO.pdf**. Luego enviar dicho correo a: **proyectos.grado@jfkennedy.edu.co**
+2. Enviar un correo electrónico con el archivo adjunto: **ANTEPROYECTO.pdf** a: **proyectos.grado@jfkennedy.edu.co**
 
-3. Un **código de proyecto** (P20XXYY) es asignado al estudiante para la identificación del **proyecto de grado**.
-
-4. El estudiante recibe un **acceso** a una **carpeta compartida en la nube** para que suba:
-    - El archivo **ANTEPROYECTO.pdf** con las correcciones.
-    - El archivo **ANTEPROYECTO.docx**
-
-5. El **estudiante** y su **proyecto** son registrados en el [repositorio de proyectos](https://www.jfkennedy.edu.co/estudiantes/proyectos-de-grado/) de la institución educativa.
+3. El estudiante recibe un correo de respuesta que incluye un archivo adjunto con las **correcciones y sugerencias** para aplicar en el documento.

@@ -45,6 +45,7 @@
 1_guias/G1001.md
 1_guias/G1002.md
 1_guias/G1003.md
+1_guias/G1004.md
 1_guias/G1011.md
 1_guias/G1012.md
 1_guias/G1013.md
