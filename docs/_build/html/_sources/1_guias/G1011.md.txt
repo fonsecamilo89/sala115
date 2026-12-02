@@ -56,7 +56,7 @@
 :::
 
 ---
-## A00: Introducción (5%)
+## A00: Introducción
 {bdg-light}`Exploración`
 1. Transcriba en su cuaderno la **temática**, el **objetivo de aprendizaje** y el **desempeño** de la presente guía.
 
