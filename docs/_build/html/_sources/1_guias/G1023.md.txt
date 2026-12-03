@@ -1,3 +1,5 @@
+:orphan:
+
 # Guía 1023: PYTHON
 
 :::{list-table}

@@ -39,21 +39,9 @@
 :caption: Guías
 
 1_guias/G821.md
-1_guias/G822.md
-1_guias/G823.md
-1_guias/G824.md
 1_guias/G1001.md
-1_guias/G1002.md
-1_guias/G1003.md
-1_guias/G1004.md
 1_guias/G1011.md
-1_guias/G1012.md
-1_guias/G1013.md
-1_guias/G1014.md
 1_guias/G1021.md
-1_guias/G1022.md
-1_guias/G1023.md
-1_guias/G1024.md
 1_guias/G1111.md
 1_guias/G1112.md
 1_guias/G1113.md
@@ -97,7 +85,7 @@
 
 :REGLA 07: La sala de informática es exclusivamente para **realizar trabajos académicos** (que necesiten de un computador). Los trabajos deben estar relacionados con la Institución Educativa John F. Kennedy. Está prohibido hacer trabajos de cualquier otro tipo o institución ajenos.
 
-:REGLA 08: Si el estudiante es identificado **realizando cualquier actividad ajena a lo establecido por el docente** o incumpliendo cualquiera de las presentes reglas, su equipo será bloqueado.
+:REGLA 08: Si el estudiante es identificado **realizando cualquier actividad ajena de la clase** o incumpliendo cualquiera de las presentes reglas, su equipo será bloqueado.
 
 ### PR&Oslash;HIBICIONES 
 

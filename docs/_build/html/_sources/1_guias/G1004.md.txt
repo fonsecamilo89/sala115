@@ -1,3 +1,5 @@
+:orphan:
+
 # Guía 1004: Anteproyecto
 
 :::{list-table}

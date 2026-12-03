@@ -205,21 +205,9 @@
   <p class="caption" role="heading"><span class="caption-text">Guías</span></p>
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="G821.html">Guía 821: Lógica computacional</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G822.html">Guía 822: Jerarquía de datos</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G823.html">Guía 823: Variables</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G824.html">Guía 824: Álgebra de Boole</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1001.html">Guía 1001: Tema de proyecto</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1002.html">Guía 1002: Ideas de proyecto</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1003.html">Guía 1003: Propuesta</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1004.html">Guía 1004: Anteproyecto</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1011.html">Guía 1011: OFIMÁTICA</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1012.html">Guía 1012: LibreOffice Writer</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1013.html">Guía 1013: Formato en Writer</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1014.html">Guía 1014: Contenidos</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1021.html">Guía 1021: PROGRAMACIÓN</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1022.html">Guía 1022: Algoritmos</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1023.html">Guía 1023: PYTHON</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1024.html">Guía 1024: Variables en Python</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1111.html">Guía 1111: LibreOffice Calc</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1112.html">Guía 1112: Formato en Calc</a></li>
 <li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Guía 1113: Formulación</a></li>
@@ -365,8 +353,8 @@ Recursos (10)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-cont
 </div></blockquote>
 </section>
 <hr class="docutils" />
-<section id="a00-introduccion-5">
-<span id="a00-introducción-5"></span><h2>A00: Introducción (5%)<a class="headerlink" href="#a00-introduccion-5" title="Link to this heading">¶</a></h2>
+<section id="a00-introduccion">
+<span id="a00-introducción"></span><h2>A00: Introducción<a class="headerlink" href="#a00-introduccion" title="Link to this heading">¶</a></h2>
 <p><span class="sd-sphinx-override sd-badge sd-bg-light sd-bg-text-light">Exploración</span></p>
 <ol class="arabic simple">
 <li><p>Transcriba en su cuaderno la <strong>temática</strong>, el <strong>objetivo de aprendizaje</strong> y el <strong>desempeño</strong> de la presente guía.</p></li>
@@ -377,6 +365,763 @@ Recursos (10)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-cont
 </ul>
 </li>
 </ol>
+</section>
+<hr class="docutils" />
+<section id="a01-que-son-las-formulas">
+<span id="a01-qué-son-las-formulas"></span><h2>A01: ¿Qué son las formulas?<a class="headerlink" href="#a01-que-son-las-formulas" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-info sd-bg-text-info">Estructuración</span></p>
+<p>Las <strong>fórmulas</strong> son el <strong>principal recurso</strong> en una <strong>hoja de cálculo</strong>.</p>
+<p>Una fórmula es una expresión que relaciona mediante operadores uno o más valores, que pueden ser valores constantes, celdas, rangos de celdas, o funciones, y devuelve un resultado que aparecerá directamente en la celda que la contiene.</p>
+<p>Una fórmula está compuesta por un signo <strong>=</strong> seguido de la <strong>expresión</strong> que indica la operación a realizar.</p>
+<p>Por ejemplo:</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[=A5+B5/C2\]</div>
+</div>
+<section id="tipos-de-formulas-en-calc">
+<h3>Tipos de formulas en Calc<a class="headerlink" href="#tipos-de-formulas-en-calc" title="Link to this heading">¶</a></h3>
+<p>Las fórmulas en <strong>LibreOffice Calc</strong> se pueden clasificar en tres tipos:</p>
+<ol class="arabic simple">
+<li><p><strong>Fórmulas simples</strong>: Realizan operaciones simples con valores constantes. <strong>Por ejemplo:</strong></p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[=(10*15)/2\]</div>
+</div>
+<ol class="arabic simple" start="2">
+<li><p><strong>Fórmulas con referencias</strong>: Realizan operaciones simples con referencias a otras celdas y opcionalmente con valores constantes. La referencia se indica introduciendo el nombre de la celda. Por ejemplo:</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[=(A1+B19)*89\]</div>
+</div>
+<ol class="arabic simple" start="3">
+<li><p><strong>Fórmulas con funciones</strong>: Realizan operaciones simples con referencias a otras celdas, opcionalmente con valores constantes y con otro tipo de expresiones llamadas funciones. Por ejemplo:</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[=SUMA(A1:A35)/LOG(H10;25)\]</div>
+</div>
+</section>
+<section id="operadores-aritmeticos-y-precedencia">
+<span id="operadores-aritméticos-y-precedencia"></span><h3>Operadores aritméticos y precedencia<a class="headerlink" href="#operadores-aritmeticos-y-precedencia" title="Link to this heading">¶</a></h3>
+<p>Un <strong>operador</strong> es un símbolo matemático el cual indica que una operación debe llevarse a cabo sobre un número de operandos.</p>
+<p>Los operandos pueden ser:</p>
+<ul class="simple">
+<li><p>Números</p></li>
+<li><p>Celdas</p></li>
+<li><p>Funciones</p></li>
+</ul>
+<p>Los operadores aritméticos son:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>OPERADOR</p></th>
+<th class="head"><p>SÍMBOLO</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Suma</p></td>
+<td><p><strong>+</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>Resta</p></td>
+<td><p><strong>-</strong></p></td>
+</tr>
+<tr class="row-even"><td><p>Multiplicación</p></td>
+<td><p><span class="math notranslate nohighlight">\(*\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>División</p></td>
+<td><p><strong>/</strong></p></td>
+</tr>
+<tr class="row-even"><td><p>Porcentaje</p></td>
+<td><p><strong>%</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>Potencia</p></td>
+<td><p><strong>^</strong></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>La <strong>prioridad de los operadores</strong> (también conocida como <strong>precedencia</strong>), son unas reglas que determinan en una operación, que operadores se resuelven primero. El orden de operación es el siguiente:</p>
+<ul class="simple">
+<li><p>Primero se opera el contenido dentro de los paréntesis.</p></li>
+<li><p>Luego se opera el contenido de las multiplicaciones y divisiones.</p></li>
+<li><p>Finalmente se opera el contenido de las sumas y restas.</p></li>
+</ul>
+</section>
+<section id="referencias">
+<h3>Referencias<a class="headerlink" href="#referencias" title="Link to this heading">¶</a></h3>
+<p>Una referencia en <strong>LibreOffice Calc</strong> es una dirección que identifica una celda, un grupo de celdas o una hoja para usar sus datos en una fórmula. Sus tipos principales son relativas y absolutas.</p>
+<section id="referencias-relativas">
+<h4>Referencias relativas<a class="headerlink" href="#referencias-relativas" title="Link to this heading">¶</a></h4>
+<p>Una <strong>referencia relativa</strong> es una celda cualquiera que se agrega en una fórmula cuyo valor <strong>VARIA</strong> si se aplica un relleno de celdas. Por ejemplo :</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[=A1+B1\]</div>
+</div>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"></th>
+<th class="head"><p>A</p></th>
+<th class="head"><p>B</p></th>
+<th class="head"><p>C</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>1</strong></p></td>
+<td><p>10</p></td>
+<td><p>100</p></td>
+<td><p><span class="math notranslate nohighlight">\(=A1+B1\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>2</strong></p></td>
+<td><p>11</p></td>
+<td><p>101</p></td>
+<td><p><span class="math notranslate nohighlight">\(=A2+B2\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>3</strong></p></td>
+<td><p>12</p></td>
+<td><p>102</p></td>
+<td><p><span class="math notranslate nohighlight">\(=A3+B3\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="referencias-absolutas">
+<h4>Referencias absolutas<a class="headerlink" href="#referencias-absolutas" title="Link to this heading">¶</a></h4>
+<p>Una <strong>referencia absoluta</strong> es una celda cualquiera que se agrega en una fórmula cuyo valor <strong>NO VARIA</strong> si se aplica un relleno de celdas. Para ello es necesario agregar el carácter $ a la fila y a la columna.  Por ejemplo:</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[=A1+\$B\$1\]</div>
+</div>
+<p>La celda <strong>B1</strong>, al aplicar un relleno de celdas vertical en la <strong>columna C</strong>, el valor de dicha celda NO AUMENTA:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"></th>
+<th class="head"><p>A</p></th>
+<th class="head"><p>B</p></th>
+<th class="head"><p>C</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>1</strong></p></td>
+<td><p>10</p></td>
+<td><p>100</p></td>
+<td><p><span class="math notranslate nohighlight">\(=A1+\$B\$1\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>2</strong></p></td>
+<td><p>11</p></td>
+<td><p>101</p></td>
+<td><p><span class="math notranslate nohighlight">\(=A2+\$B\$1\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>3</strong></p></td>
+<td><p>12</p></td>
+<td><p>102</p></td>
+<td><p><span class="math notranslate nohighlight">\(=A3+\$B\$1\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+<section id="taller">
+<h3><strong>Taller</strong><a class="headerlink" href="#taller" title="Link to this heading">¶</a></h3>
+<ol class="arabic simple">
+<li><p>Responda las siguientes preguntas en su cuaderno:</p>
+<ul class="simple">
+<li><p>¿Qué es una fórmula y por qué es importante su uso en un software de hoja de cálculo como LibreOffice Calc?</p></li>
+<li><p>¿Cuáles son los tres tipos de fórmulas y en que se diferencian cada una?</p></li>
+<li><p>Cree tres ejemplos por cada tipo de fórmula. En los ejemplos de fórmulas tipo función, utilice: <strong>ABS( )</strong>, <strong>BUSCAR( )</strong> y <strong>PROMEDIO( )</strong>.</p></li>
+<li><p>¿Qué es un <strong>operador</strong>?</p></li>
+<li><p>¿Cuáles son los tres tipos de operandos?</p></li>
+<li><p>¿Qué operadores aritméticos maneja <strong>LibreOffice Calc</strong> y cuáles son sus símbolos?</p></li>
+<li><p>¿A que se le conoce como <strong>precedencia</strong> y que reglas contiene?</p></li>
+</ul>
+</li>
+</ol>
+</section>
+</section>
+<hr class="docutils" />
+<section id="a02-ordenacion-y-filtrado-238">
+<span id="a02-ordenación-y-filtrado-"></span><h2>A02: Ordenación y filtrado <kbd class="kbd docutils literal notranslate">238</kbd><a class="headerlink" href="#a02-ordenacion-y-filtrado-238" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>DESCARGUE los siguientes archivos y GUÁRDELOS en la carpeta de evidencias del periodo actual:</p>
+<ul class="simple">
+<li><p>G1113A02-ventas-alimentacion-completo.ods <a class="reference download internal" download="" href="../_downloads/96ac522c7e3e899a830706b8cc2a5f5a/G1113A02-ventas-alimentacion-completo.ods"><span class="xref download myst"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Descargar</span></span></a></p></li>
+<li><p>G1113A02-ventas-alimentacion-completo-2.ods <a class="reference download internal" download="" href="../_downloads/21bf801cc1a6b175122f59b9af41b0bb/G1113A02-ventas-alimentacion-completo-2.ods"><span class="xref download myst"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Descargar</span></span></a></p></li>
+</ul>
+</li>
+<li><p>ABRA el archivo <strong>G1113A02-ventas-alimentacion-completo.ods</strong> y UBIQUE el cursor en la celda <strong>A2 (Fecha)</strong> y en la <strong>barra de herramientas estándar</strong>, PULSAR el botón <span class="guilabel">Orden descendente</span>.</p>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿Qué pasó con las fechas?</p></li>
+<li><p>La información de las otras celdas ¿también cambió de lugar?</p></li>
+</ul>
+</div>
+</li>
+<li><p>UBIQUE el cursor en la celda <strong>B2 (Producto)</strong> y en la <strong>barra de herramientas estándar</strong>, PULSAR el botón <span class="guilabel">Orden descendente</span>.</p></li>
+<li><p>UBIQUE el cursor en la celda <strong>E2 (Ventas)</strong> y en la <strong>barra de herramientas estándar</strong>, PULSAR el botón <span class="guilabel">Orden ascendente</span> y luego el botón <span class="guilabel">Orden descendente</span>.</p>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Escriba los valores menor y mayor en ventas.</p>
+</div>
+</li>
+<li><p>UBIQUE el cursor en la celda <strong>C2 (Vendedor)</strong> y en la <strong>barra de herramientas estándar</strong>, PULSAR el botón <span class="guilabel">Ordenar</span></p>
+<ul class="simple">
+<li><p>En la ventana: <strong>Ordenar</strong>, configurar lo siguiente:</p>
+<ul>
+<li><p><strong>Pestaña Criterios de ordenamiento</strong></p>
+<ul>
+<li><p><strong>Clave de ordenamiento 1</strong></p>
+<ul>
+<li><p>Columna: Vendedor - Ascendente</p></li>
+</ul>
+</li>
+<li><p><strong>Clave de ordenamiento 2</strong></p>
+<ul>
+<li><p>Columna: Fecha - Ascendente</p></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p>PULSAR el botón <span class="guilabel">Aceptar</span></p></li>
+</ul>
+</li>
+<li><p>Siguiendo los pasos del punto anterior (<strong>Usar el botón Ordenar</strong>), configure las siguientes opciones de ordenamiento:</p>
+<ul class="simple">
+<li><p>Ordenar por Vendedor ascendente y Región ascendente. (captura de pantalla: <strong>A113A02-captura01.png</strong>)</p></li>
+<li><p>Ordenar por Vendedor ascendente, Producto ascendente y Ventas descendente. (captura de pantalla: <strong>A113A02-captura02.png</strong>)</p></li>
+<li><p>Ordenar por Producto ascendente y Ventas descendente. (captura de pantalla: <strong>A113A02-captura03.png</strong>)</p></li>
+</ul>
+</li>
+<li><p>Guarde los cambios y cierre el software LibreOffice Calc.</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[---\]</div>
+</div>
+<ol class="arabic" start="8">
+<li><p>ABRA el archivo <strong>G1113A02-ventas-alimentacion-completo-2.ods</strong> y UBIQUE el cursor en la celda <strong>A1 (Fecha)</strong>. Luego en la <strong>barra de herramientas estándar</strong>, PULSAR el botón: <span class="guilabel">Filtro automático</span></p></li>
+<li><p>PULSAR el cuadro con punta de flecha hacia abajo <strong>(▾)</strong> para abrir el menú de <strong>configuración de filtro de celda</strong> y marcar la opción de <strong>Frutas</strong>. Luego PULSAR el botón <span class="guilabel">Aceptar</span></p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image0119.png"><img alt="../_images/image0119.png" src="../_images/image0119.png" width="222" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p>Con el filtro anterior activado, volver a configurar otro filtro pero el Vendedor debe ser <strong>Fernandez</strong>. La tabla debería quedar así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image0216.png"><img alt="../_images/image0216.png" src="../_images/image0216.png" width="444" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p>LIMPIE los <strong>filtros anteriores</strong> y con el menú de filtro de celda de <strong>Producto</strong>, SELECCIONAR Filtro por <span class="guilabel">condición</span> &gt; <span class="guilabel">Filtro estándar</span></p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image0315.png"><img alt="../_images/image0315.png" src="../_images/image0315.png" width="333" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p>En la ventana <strong>Filtro estándar</strong> configurar lo siguiente:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image0413.png"><img alt="../_images/image0413.png" src="../_images/image0413.png" width="444" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="warning admonition">
+<p class="admonition-title">Advertencia</p>
+<p>En la sección <strong>Opciones</strong>, siempre marcar la opción: <strong>Expresiones regulares</strong></p>
+</div>
+<blockquote>
+<div><p>Cuando se desea aplicar un <strong>filtro complejo,</strong> SE APLICA un <strong>filtro estándar</strong>. En este caso, SE APLICA un <strong>filtro estándar</strong> para filtrar por el <strong>producto: Cerdo</strong> y al mismo tiempo se cumpla que: <strong>los valores de venta para el producto cerdo, sean mayores a</strong> $<span class="math notranslate nohighlight">\(10,000\)</span>. El resultado es el siguiente:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image0511.png"><img alt="../_images/image0511.png" src="../_images/image0511.png" width="444" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div></blockquote>
+</li>
+<li><p>REALICE las siguientes configuraciones de filtros estándar:</p>
+<ul>
+<li><p>Ventas de <strong>Cerdo</strong> superiores a <strong>$11.000</strong>. El resultado debe quedar así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image0511.png"><img alt="../_images/image0511.png" src="../_images/image0511.png" width="444" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Transcriba los criterios de filtrado de cada filtro estándar (configuración de la ventana de filtro estándar).</p>
+</div>
+</li>
+<li><p>Ventas de <strong>Hortalizas</strong> del año <strong>2007</strong>, ordenadas por <strong>Ventas descendente</strong>. El resultado debe quedar así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image0610.png"><img alt="../_images/image0610.png" src="../_images/image0610.png" width="444" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Transcriba los criterios de filtrado de cada filtro estándar (configuración de la ventana de filtro estándar).</p>
+</div>
+</li>
+<li><p>Ventas del año <strong>2009</strong> superiores a <strong>$10.000</strong> ordenadas por <strong>Vendedor</strong>. El resultado debe quedar así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image0710.png"><img alt="../_images/image0710.png" src="../_images/image0710.png" width="444" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Transcriba los criterios de filtrado de cada filtro estándar (configuración de la ventana de filtro estándar).</p>
+</div>
+</li>
+<li><p>Ventas de <strong>productos</strong> que terminan en “<strong>as</strong>” del año <strong>2005</strong>. El resultado debe quedar así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image089.png"><img alt="../_images/image089.png" src="../_images/image089.png" width="444" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Transcriba los criterios de filtrado de cada filtro estándar (configuración de la ventana de filtro estándar).</p>
+</div>
+</li>
+<li><p>Ventas de <strong>Frutas</strong>, <em>Verduras y Hortalizas</em> de <strong>López</strong> durante el año <strong>2008</strong>, ordenadas por Ventas descendente. El resultado debe quedar así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image099.png"><img alt="../_images/image099.png" src="../_images/image099.png" width="444" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Transcriba los criterios de filtrado de cada filtro estándar (configuración de la ventana de filtro estándar).</p>
+</div>
+</li>
+<li><p>Ventas de <strong>Pollo</strong>, <strong>Cerdo</strong>, <strong>Cordero</strong> y <strong>Vacuno</strong> de <strong>Fernández</strong>, superiores a <strong>$10.000</strong>. El resultado debe quedar así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image109.png"><img alt="../_images/image109.png" src="../_images/image109.png" width="444" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Transcriba los criterios de filtrado de cada filtro estándar (configuración de la ventana de filtro estándar).</p>
+</div>
+</li>
+</ul>
+</li>
+<li><p>GUARDE los cambios y CIERRE el software LibreOffice Calc.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a03-formulacion-referencias-absolutas-relativas-y-funciones-basicas-609">
+<span id="a03-formulación-referencias-absolutas-relativas-y-funciones-básicas-"></span><h2>A03: Formulación, referencias absolutas, relativas y funciones básicas <kbd class="kbd docutils literal notranslate">609</kbd><a class="headerlink" href="#a03-formulacion-referencias-absolutas-relativas-y-funciones-basicas-609" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic simple">
+<li><p>DESCARGUE los siguientes archivos y GUÁRDELOS en la carpeta de evidencias del periodo actual:</p>
+<ul class="simple">
+<li><p>G1113A03-ventas-semestre.ods <a class="reference download internal" download="" href="../_downloads/47d9b080e4e0ae78262b99b0647f6b2e/G1113A03-ventas-semestre.ods"><span class="xref download myst"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Descargar</span></span></a></p></li>
+<li><p>G1113A03-cuenta-explotacion.ods <a class="reference download internal" download="" href="../_downloads/784caf61f06ace20fd9ed59d76e4acd4/G1113A03-cuenta-explotacion.ods"><span class="xref download myst"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Descargar</span></span></a></p></li>
+<li><p>G1113A03-antiguedad-saldos.ods <a class="reference download internal" download="" href="../_downloads/aa74f919613929dca0feb9d916e425d3/G1113A03-antiguedad-saldos.ods"><span class="xref download myst"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Descargar</span></span></a></p></li>
+<li><p>G1113A03-calculo-precios.ods <a class="reference download internal" download="" href="../_downloads/2ba94521bc1f2f92d9f5aa988008a0d6/G1113A03-calculo-precios.ods"><span class="xref download myst"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Descargar</span></span></a></p></li>
+<li><p>G1113A03-complementos.ods <a class="reference download internal" download="" href="../_downloads/e1382f4b22e0f7c6f3e99182490e4aa6/G1113A03-complementos.ods"><span class="xref download myst"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Descargar</span></span></a></p></li>
+<li><p>G1113A03-perfect-system.ods <a class="reference download internal" download="" href="../_downloads/7a3cc721bdd9d8441c71ef170d6d82d0/G1113A03-perfect-system.ods"><span class="xref download myst"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Descargar</span></span></a></p></li>
+</ul>
+</li>
+<li><p>ABRA el archivo <strong>G1113A03-ventas-semestre.ods</strong>, observe su contenido y SELECCIONE la celda <strong>D4</strong>, luego en dicha celda escriba la siguiente fórmula:</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[=SUMA(B4:C4)\]</div>
+</div>
+<div class="tip admonition">
+<p class="admonition-title">Explicación de la formula</p>
+<p>El <strong>TOTAL</strong> de ventas para el mes de <strong>ENERO</strong>, es la suma del <strong>PRODUCTO 1</strong> y el <strong>PRODUCTO 2</strong>. En este caso se usa la función <strong>SUMA( )</strong>.</p>
+</div>
+<ol class="arabic" start="3">
+<li><p>Al rango de celdas <strong>B4:D9</strong>, aplique un formato de moneda en <strong>COP $ Español (Colombia)</strong> con dos decimales. De momento debería quedar así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image119.png"><img alt="../_images/image119.png" src="../_images/image119.png" width="444" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p>CALCULE el <strong>TOTAL</strong> para los demás meses de <strong>FEBRERO</strong> a <strong>JUNIO</strong>.</p></li>
+<li><p>GUARDE los cambios y CIERRE el software LibreOffice Calc.</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[---\]</div>
+</div>
+<ol class="arabic" start="6">
+<li><p>ABRA el archivo <strong>G1113A03-cuenta-exploracion.ods</strong> y REALICE los siguientes cálculos con fórmulas de LibreOffice Calc:</p>
+<ul class="simple">
+<li><p>En las celdas <strong>B6</strong> y <strong>C6</strong>, las <strong>3. VENTAS NETAS (1-2)</strong> para cada <strong>producto A</strong> y <strong>B</strong>, es el resultado de las <strong>1. Ventas</strong> menos las <strong>2. Devoluciones.</strong></p></li>
+<li><p>En las celdas <strong>B9</strong> y <strong>C9</strong>, el <strong>6. MARGEN BRUTO (3-4-5)</strong> para cada <strong>producto A</strong> y <strong>B</strong>, es el resultado de las <strong>VENTAS NETAS (1-2)</strong> menos las <strong>4. Amortizaciones</strong> y menos los <strong>5. Costes de producción</strong>.</p></li>
+<li><p>En las celdas B10 y C10, las <strong>% S/VENTAS NETAS(6/3)</strong> para cada <strong>producto A</strong> y <strong>B</strong>, es el resultado de dividir el <strong>6. MARGEN BRUTO (3-4-5)</strong> entre <strong>3. VENTAS NETAS (1-2)</strong>.</p></li>
+</ul>
+</li>
+<li><p>Para el rango de celdas de <strong>B10:D10</strong>, APLICAR el <strong>formato de porcentaje(%)</strong> de la <strong>barra de herramientas de formato</strong>. CONFIGURAR para que muestre solo un decimal.</p></li>
+<li><p>Para el rango de celdas de <strong>B4:D9</strong>, APLICAR el <strong>formato de moneda en COP $ Español (Colombia)</strong>.</p></li>
+<li><p>IDENTIFIQUE el rango de celdas <strong>D4:D10</strong> y REALICE los siguientes cálculos con fórmulas:</p>
+<ul class="simple">
+<li><p>Las celdas sin sombreado (<strong>D4</strong>, <strong>D5</strong>, <strong>D7</strong> y <strong>D8</strong>) muestran la suma de los valores correspondientes de <strong>PROD. A</strong> y <strong>PROD. B</strong></p></li>
+<li><p>Las celdas sombreadas (<strong>D6</strong>, <strong>D9</strong> y <strong>D10</strong>), RELLENAR cada celda con la celda horizontal anterior.</p></li>
+</ul>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image129.png"><img alt="../_images/image129.png" src="../_images/image129.png" width="222" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p>De momento el archivo debería tener la siguiente apariencia:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image139.png"><img alt="../_images/image139.png" src="../_images/image139.png" width="555" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>ANALICE los resultados de las <strong>ventas netas</strong> en las celdas <strong>B10</strong> y <strong>C10</strong>. COMPARE los dos resultados y describa la razón de estos valores.</p>
+<div class="admonition-tenga-en-cuenta admonition">
+<p class="admonition-title">Tenga en cuenta…</p>
+<p><em>Tenga en cuenta que a las ganancias iniciales, se les debe restar el valor que se invirtió. De esta manera se tienen unas ganancias reales</em>.</p>
+</div>
+</div>
+</li>
+<li><p>GUARDE los cambios y CIERRE el software LibreOffice Calc.</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[---\]</div>
+</div>
+<ol class="arabic" start="12">
+<li><div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿Qué es una <strong>referencia</strong>?</p></li>
+<li><p>¿Qué es un <strong>relleno de celdas</strong>?</p></li>
+</ul>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Diga si es <span class="guilabel">falso</span> o <strong>verdadero</strong> y <strong>por qué</strong> a las siguientes frases:</p>
+<ul class="simple">
+<li><p>Si en una fórmula una referencia es <strong>relativa</strong>, al momento de aplicar un relleno de celdas, el valor de dicha referencia <strong>NO CAMBIA</strong>. ___</p></li>
+<li><p>Si en una fórmula una referencia es <strong>absoluta</strong>, al momento de aplicar un relleno de celdas, el valor de dicha referencia <strong>NO CAMBIA</strong>. ___</p></li>
+<li><p>Si en una fórmula una referencia es <strong>relativa</strong>,  al momento de aplicar un relleno de celdas, el valor de dicha referencia <strong>CAMBIA</strong>. ___</p></li>
+<li><p>Si en una fórmula una referencia es <strong>absoluta</strong>, al momento de aplicar un relleno de celdas, el valor de dicha referencia <strong>CAMBIA</strong>. ___</p></li>
+</ul>
+</div>
+</li>
+<li><p>ABRA el archivo <strong>G1113A03-antiguedad-saldos.ods</strong> y al rango de celdas <strong>C4:C11</strong>, APLICAR el formato <strong>moneda COP $ Español (Colombia)</strong>.</p></li>
+<li><p>En la celda <strong>E1</strong>, escribir la fecha: <strong>1/7/2024</strong></p></li>
+<li><p>En la celda <strong>E4</strong>, CALCULAR la diferencia en días entre la fecha <strong>1/7/2024</strong> de la celda <strong>E1</strong> y la fecha de vencimiento <strong>14/06/2024</strong> de la celda <strong>D4</strong>. (La fórmula debe tener una <strong>referencia absoluta</strong>. En este caso, la referencia absoluta es la celda <strong>E1</strong> ya que esta fecha no varía).</p></li>
+<li><p>REALIZAR el cálculo de la <strong>diferencia en días</strong> para el rango <strong>E5:E11</strong></p>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿Qué cliente tiene más días de retraso?</p></li>
+<li><p>¿Qué cliente tiene menos días de retraso?</p></li>
+</ul>
+</div>
+</li>
+<li><p>Guarde los cambios y cierre el software LibreOffice Calc.</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[---\]</div>
+</div>
+<ol class="arabic simple" start="18">
+<li><p>ABRA el archivo <strong>G1113A03-calculo-precios.ods</strong> y a la celda <strong>C12</strong> y al rango de celdas <strong>C4:F8</strong>, APLICAR el formato <strong>moneda COP $ Español (Colombia)</strong>.</p></li>
+<li><p>En la celda <strong>C4</strong>, APLICAR la siguiente fórmula:</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}=Precio\_sin\_descuento+(Precio\_sin\_descuento*Recargo)-
+\\(Precio\_sin\_descuento*Descuento)\end{split}\]</div>
+</div>
+<ol class="arabic" start="20">
+<li><p>Para la celda <strong>C4</strong>, se tienen entonces los siguientes valores:</p>
+<ul class="simple">
+<li><p>El <em><strong>Precio_sin_descuento</strong></em> es la celda <strong>C12</strong> es decir: <strong>$2,000.00</strong></p></li>
+<li><p>El <em><strong>Recargo</strong></em> es la celda <strong>C10</strong> es decir: <strong>-5%</strong></p></li>
+<li><p>El <em><strong>Descuento</strong></em> es la celda <strong>B4</strong> es decir: <strong>0%</strong></p></li>
+<li><p>Si la fórmula está bien escrita, el resultado en la celda C4 es: $1.900,00</p></li>
+</ul>
+</li>
+<li><p>APLIQUE la fórmula del punto anterior para el rango de celdas: <strong>C4:F8</strong> (<em>SI VA A RELLENAR CELDAS, VERIFIQUE que las celdas queden con las referencias correctas!!!</em>). Si las <strong>fórmulas</strong> y sus <strong>referencias</strong> quedan de forma correcta, el archivo debería quedar así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image148.png"><img alt="../_images/image148.png" src="../_images/image148.png" width="555" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Analice los resultados del <strong>Cálculo de precio unitario según Descuento y Recargo</strong> y responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿Cuánto queda el precio pagando de contado una cantidad de 1000 artículos, con un descuento del 0% y un recargo del -5%?</p></li>
+<li><p>Si el precio por haber pagado 10000 artículos fue de $2.000,00, ¿Qué porcentaje fue el recargo y a cuantos días pactó?</p></li>
+</ul>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>En las siguientes frases responda si es <strong>Falso</strong> o <strong>Verdadero</strong> y <strong>por qué</strong>:</p>
+<ul class="simple">
+<li><p>Entre más cantidad de artículos comprados, menos descuento recibe la compra. ___</p></li>
+<li><p>Entre más días se tengan para hacer la compra, más porcentaje de recargo se recibe. ___</p></li>
+</ul>
+</div>
+</li>
+<li><p>GUARDE los cambios y CIERRE el software LibreOffice Calc.</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[---\]</div>
+</div>
+<ol class="arabic" start="23">
+<li><p>ABRA el archivo <strong>G1113A03-complementos.ods</strong> y APLIQUE un formato de <strong>moneda en COP $ Español (Colombia)</strong> al rango de celdas <strong>D2:H9</strong> y también al rango de celdas: <strong>B12:B18</strong></p></li>
+<li><p>Teniendo presente la cantidad de unidades para cada artículo (<strong>rango C2:C8</strong>) y los precios correspondientes (<strong>B12:B18</strong>), REALICE los siguientes cálculos:</p>
+<ul class="simple">
+<li><p><span class="math notranslate nohighlight">\(Bruto = Unidades * Precio\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(Dto.Base = Bruto * \%descuento\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(Neto = Bruto – Dto.Base\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(IVA = Neto * \%IVA\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(Total = Neto + IVA\)</span></p></li>
+</ul>
+</li>
+<li><p>Con la función <span class="math notranslate nohighlight">\(=SUMA( )\)</span> totalizar el rango de celdas: <strong>C9:H9</strong>. Por ejemplo, la fórmula para la celda <strong>C9</strong> es <span class="math notranslate nohighlight">\(=SUMA(C2:C8)\)</span></p></li>
+<li><p>Si las fórmulas y sus referencias quedan de forma correcta, el archivo debería quedar así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image158.png"><img alt="../_images/image158.png" src="../_images/image158.png" width="555" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Analice los resultados de la tabla y responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿Cuál fue artículo más vendido y por qué?</p></li>
+<li><p>¿Cuál fue artículo menos vendido y por qué?</p></li>
+</ul>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Organice de menor a mayor los artículos mejor vendidos.</p>
+</div>
+</li>
+<li><p>Guarde los cambios y cierre el software LibreOffice Calc.</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[---\]</div>
+</div>
+<ol class="arabic simple" start="28">
+<li><p>ABRA el archivo <strong>G1113A03-perfect-system.ods</strong> y APLIQUE un formato de moneda en <strong>COP $ Español (Colombia)</strong> al rango de celdas <strong>C4:G17</strong> y también al rango de celdas: <strong>C24:G26</strong></p></li>
+<li><p>REALICE los siguientes cálculos para las columnas D a G:</p>
+<ul class="simple">
+<li><p><span class="math notranslate nohighlight">\(TOTAL = UNIDADES * PRECIO\_UN.\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(DTO. = TOTAL * \%DTO\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(CUOTA\_IVA = (TOTAL – DTO.) * \%IVA\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(IMPORTE\_TOTAL = (TOTAL – DTO.) + CUOTA\_IVA.\)</span></p></li>
+</ul>
+</li>
+<li><p>Con la función <span class="math notranslate nohighlight">\(=SUMA( )\)</span> totalizar el rango de celdas <strong>B4:G16</strong> (Fila 17). Por ejemplo, la fórmula para la celda <strong>B17</strong> es:</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[= SUMA(B4:B16)\]</div>
+</div>
+<ol class="arabic simple" start="31">
+<li><p>Eliminar el contenido de la celda <strong>C17</strong>.</p></li>
+<li><p>Con la función <span class="math notranslate nohighlight">\(= PROMEDIO( )\)</span> identificar los valores promedios para cada columna en el rango de celdas <strong>B4:G16</strong> (Fila 24). Por ejemplo, la fórmula para la celda <strong>B24</strong> es:</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[ = PROMEDIO(B4:B16)\]</div>
+</div>
+<ol class="arabic simple" start="33">
+<li><p>Con la función <span class="math notranslate nohighlight">\(= MAX( )\)</span> identificar los valores máximos para cada columna en el rango de celdas <strong>B4:G16</strong> (Fila 25). Por ejemplo, la fórmula para la celda <strong>B25</strong> es:</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[ = MAX(B4:B16)\]</div>
+</div>
+<ol class="arabic simple" start="34">
+<li><p>Con la función <span class="math notranslate nohighlight">\(= MIN( )\)</span> identificar los valores mínimos para cada columna en el rango de celdas <strong>B4:G16</strong> (Fila 26). Por ejemplo, la fórmula para la celda <strong>B26</strong> es:</p></li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[= MIN(B4:B16)\]</div>
+</div>
+<ol class="arabic" start="35">
+<li><p>Si las fórmulas y sus referencias quedan de forma correcta, el archivo debería quedar así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default">
+<a class="reference internal image-reference" href="../_images/image168.png"><img alt="../_images/image168.png" src="../_images/image168.png" width="555" />
+</a>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿Cuál es el modelo del dispositivo cuyo valor del IMPORTE TOTAL es el máximo?</p></li>
+<li><p>¿Cuál es el modelo del dispositivo cuyo valor del IMPORTE TOTAL es el mínimo?</p></li>
+<li><p>¿Por qué no hay necesidad de calcula el total del <strong>precio unitario</strong>(columna C)?</p></li>
+<li><p>¿Por qué es útil identificar los valores máximo, mínimo y promedio en una tabla de datos?</p></li>
+</ul>
+</div>
+</li>
+<li><p>GUARDE los cambios y CIERRE el software LibreOffice Calc.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a04-presentacion-de-evidencias">
+<span id="a04-presentación-de-evidencias"></span><h2>A04: Presentación de evidencias<a class="headerlink" href="#a04-presentacion-de-evidencias" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-danger sd-bg-text-danger">Transferencia</span></p>
+<div class="admonition-como-se-evalua admonition">
+<p class="admonition-title">¿Cómo se evalúa?</p>
+<ol class="arabic simple">
+<li><p>Los estudiantes presentan lo siguiente:</p>
+<ul class="simple">
+<li><p>Carpeta de evidencias con todos los archivos editados en la presente guía. (Los archivos deben estar abiertos).</p></li>
+<li><p>Cuaderno con las actividades desarrolladas.</p></li>
+</ul>
+</li>
+<li><p>El docente realiza unas preguntas para verificación de conocimientos.</p></li>
+<li><p>El estudiante debe demostrar de forma práctica sus conocimientos en el uso de <strong>LibreOffice Calc</strong>.</p></li>
+</ol>
+</div>
 </section>
 </section>
 
@@ -437,7 +1182,21 @@ Recursos (10)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-cont
             <ul>
 <li><a class="reference internal" href="#">Guía 1113: Formulación</a><ul>
 <li><a class="reference internal" href="#mensaje-del-autor">Mensaje del autor</a></li>
-<li><a class="reference internal" href="#a00-introduccion-5">A00: Introducción (5%)</a></li>
+<li><a class="reference internal" href="#a00-introduccion">A00: Introducción</a></li>
+<li><a class="reference internal" href="#a01-que-son-las-formulas">A01: ¿Qué son las formulas?</a><ul>
+<li><a class="reference internal" href="#tipos-de-formulas-en-calc">Tipos de formulas en Calc</a></li>
+<li><a class="reference internal" href="#operadores-aritmeticos-y-precedencia">Operadores aritméticos y precedencia</a></li>
+<li><a class="reference internal" href="#referencias">Referencias</a><ul>
+<li><a class="reference internal" href="#referencias-relativas">Referencias relativas</a></li>
+<li><a class="reference internal" href="#referencias-absolutas">Referencias absolutas</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#taller"><strong>Taller</strong></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#a02-ordenacion-y-filtrado-238">A02: Ordenación y filtrado <kbd class="kbd docutils literal notranslate">238</kbd></a></li>
+<li><a class="reference internal" href="#a03-formulacion-referencias-absolutas-relativas-y-funciones-basicas-609">A03: Formulación, referencias absolutas, relativas y funciones básicas <kbd class="kbd docutils literal notranslate">609</kbd></a></li>
+<li><a class="reference internal" href="#a04-presentacion-de-evidencias">A04: Presentación de evidencias</a></li>
 </ul>
 </li>
 </ul>
@@ -455,5 +1214,7 @@ Recursos (10)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-cont
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../_static/translations.js?v=f85f4cfb"></script>
     <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax322/es5/tex-mml-chtml.js?v=cadf963e"></script>
     </body>
 </html>

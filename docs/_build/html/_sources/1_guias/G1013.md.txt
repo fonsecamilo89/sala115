@@ -1,3 +1,5 @@
+:orphan:
+
 # Guía 1013: Formato en Writer
 
 :::{list-table}

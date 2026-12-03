@@ -1,3 +1,5 @@
+:orphan:
+
 # Guía 1003: Propuesta
 
 :::{list-table}
