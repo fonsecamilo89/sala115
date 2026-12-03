@@ -3,7 +3,7 @@
   <head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Índice" href="../genindex.html"><link rel="search" title="Búsqueda" href="../search.html"><link rel="next" title="Guía 1123: Control de flujo" href="G1123.html"><link rel="prev" title="Guía 1121: IDE" href="G1121.html">
+<link rel="index" title="Índice" href="../genindex.html"><link rel="search" title="Búsqueda" href="../search.html">
         <link rel="prefetch" href="../_static/logo_light.png" as="image">
         <link rel="prefetch" href="../_static/logo_dark.png" as="image">
 
@@ -203,19 +203,13 @@
 </form>
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
   <p class="caption" role="heading"><span class="caption-text">Guías</span></p>
-<ul class="current">
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="G821.html">Guía 821: Lógica computacional</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1001.html">Guía 1001: Tema de proyecto</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1011.html">Guía 1011: OFIMÁTICA</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1021.html">Guía 1021: PROGRAMACIÓN</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1111.html">Guía 1111: LibreOffice Calc</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1112.html">Guía 1112: Formato en Calc</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1113.html">Guía 1113: Formulación</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1114.html">Guía 1114: Diagramas</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1121.html">Guía 1121: IDE</a></li>
-<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Guía 1122: Interacción</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1123.html">Guía 1123: Control de flujo</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1124.html">Guía 1124: Bucles</a></li>
 </ul>
 
 </div>
@@ -346,8 +340,8 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
 </div></blockquote>
 </section>
 <hr class="docutils" />
-<section id="a00-introduccion-5">
-<span id="a00-introducción-5"></span><h2>A00: Introducción (5%)<a class="headerlink" href="#a00-introduccion-5" title="Link to this heading">¶</a></h2>
+<section id="a00-introduccion">
+<span id="a00-introducción"></span><h2>A00: Introducción<a class="headerlink" href="#a00-introduccion" title="Link to this heading">¶</a></h2>
 <p><span class="sd-sphinx-override sd-badge sd-bg-light sd-bg-text-light">Exploración</span></p>
 <ol class="arabic">
 <li><p>Transcriba en su cuaderno la <strong>temática</strong>, el <strong>objetivo de aprendizaje</strong> y el <strong>desempeño</strong> de la presente guía.</p></li>
@@ -358,6 +352,300 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
 </li>
 </ol>
 </section>
+<hr class="docutils" />
+<section id="a01-funcion-input">
+<span id="a01-función-input"></span><h2>A01: Función input()<a class="headerlink" href="#a01-funcion-input" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-info sd-bg-text-info">Estructuración</span></p>
+<p>La función <code class="docutils literal notranslate"><span class="pre">input()</span></code> espera a que el usuario escriba algún texto en el teclado y PULSE la tecla <kbd class="kbd docutils literal notranslate">ENTER</kbd>.</p>
+<p>El siguiente es un ejemplo de código en PYTHON en el que la consola espera a que el usuario teclee un nombre y luego lo muestra en pantalla.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="nb">print</span><span class="p">(</span><span class="s2">"Digite su nombre: "</span><span class="p">)</span>
+<span class="linenos">2</span><span class="n">nombre</span> <span class="o">=</span> <span class="nb">input</span><span class="p">()</span> 
+<span class="linenos">3</span>
+<span class="linenos">4</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Hola </span><span class="si">{</span><span class="n">nombre</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Al ejecutar el código, la consola mostrará lo siguiente:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Digite</span> <span class="n">su</span> <span class="n">nombre</span><span class="p">:</span> 
+<span class="n">julian</span>
+<span class="n">Hola</span> <span class="n">julian</span>
+</pre></div>
+</div>
+<section id="funciones-int-y-float">
+<h3>Funciones int() y float()<a class="headerlink" href="#funciones-int-y-float" title="Link to this heading">¶</a></h3>
+<p>La función <code class="docutils literal notranslate"><span class="pre">int()</span></code> recibe una variable numérica tipo <strong>STRING</strong> y la CONVIERTE en tipo <strong>ENTERO</strong>. Por ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">numero</span> <span class="o">=</span> <span class="s2">"1"</span>
+<span class="linenos">2</span><span class="n">numeroEntero</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">numero01</span><span class="p">)</span>
+<span class="linenos">3</span><span class="nb">print</span><span class="p">(</span><span class="n">numeroEntero</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Al ejecutar el código, la consola mostrará el siguiente resultado:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="mi">1</span>
+</pre></div>
+</div>
+<p>La función <code class="docutils literal notranslate"><span class="pre">float()</span></code> recibe una variable numérica tipo <strong>STRING</strong> y la CONVIERTE en tipo <strong>FLOAT</strong>. Por ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">numero</span> <span class="o">=</span> <span class="s2">"0.99"</span>
+<span class="linenos">2</span><span class="n">numeroFloat</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">numero</span><span class="p">)</span>
+<span class="linenos">3</span><span class="nb">print</span><span class="p">(</span><span class="n">numeroFloat</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Al ejecutar el código, la consola mostrará el siguiente resultado:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="mf">0.99</span>
+</pre></div>
+</div>
+</section>
+<section id="funcion-len">
+<span id="función-len"></span><h3>Función len()<a class="headerlink" href="#funcion-len" title="Link to this heading">¶</a></h3>
+<p>La función <code class="docutils literal notranslate"><span class="pre">len()</span></code> recibe una variable de tipo string, y luego de salida genera el número de caracteres que tiene dicha variable. Por ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">nombre</span> <span class="o">=</span> <span class="s2">"julian"</span>
+<span class="linenos">2</span><span class="n">numeroCaracteres</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">nombre</span><span class="p">)</span>
+<span class="linenos">3</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"el número de caracteres es: </span><span class="si">{</span><span class="n">numeroCaracteres</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>El resultado es:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">el</span> <span class="n">número</span> <span class="n">de</span> <span class="n">caracteres</span> <span class="n">es</span><span class="p">:</span> <span class="mi">6</span>
+</pre></div>
+</div>
+</section>
+<section id="taller">
+<h3><strong>Taller</strong><a class="headerlink" href="#taller" title="Link to this heading">¶</a></h3>
+<ol class="arabic simple">
+<li><p>Responda las siguientes preguntas en su cuaderno:</p>
+<ul class="simple">
+<li><p>¿Qué permite hacer la función <code class="docutils literal notranslate"><span class="pre">input()</span></code> en una consola?</p></li>
+<li><p>¿Qué diferencia hay entre la función <code class="docutils literal notranslate"><span class="pre">input()</span></code> y la función <code class="docutils literal notranslate"><span class="pre">print()</span></code>?</p></li>
+<li><p>¿Qué utilidad tienen las funciones <code class="docutils literal notranslate"><span class="pre">int()</span></code>, <code class="docutils literal notranslate"><span class="pre">float()</span></code> y <code class="docutils literal notranslate"><span class="pre">len()</span></code>?</p></li>
+<li><p>¿Las operaciones entre variables tipo <strong>STRING</strong> y tipo <strong>ENTERO</strong> darán los mismos resultados?</p></li>
+</ul>
+</li>
+</ol>
+</section>
+</section>
+<hr class="docutils" />
+<section id="a02-tipos-de-entrada">
+<h2>A02: Tipos de entrada<a class="headerlink" href="#a02-tipos-de-entrada" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>CREE dos archivos en THONNY con los siguientes nombres y GUÁRDELOS en la carpeta de evidencias del periodo actual:</p>
+<ul class="simple">
+<li><p>G1122A02-input1.py</p></li>
+<li><p>G1122A02-input2.py</p></li>
+</ul>
+</li>
+<li><p>En el archivo <strong>G1122A02-input1.py</strong> agregar los comentarios de identificación (PROGRAMA, AUTOR y FECHA) y ESCRIBIR el siguiente código:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="nb">print</span><span class="p">(</span><span class="s2">"Digite su nombre: "</span><span class="p">)</span>
+<span class="linenos">2</span><span class="n">nombre</span> <span class="o">=</span> <span class="nb">input</span><span class="p">()</span>
+<span class="linenos">3</span>
+<span class="linenos">4</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Hola </span><span class="si">{</span><span class="n">nombre</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</li>
+<li><p>En el archivo <strong>G1122A02-input2.py</strong> agregar los comentarios de identificación (PROGRAMA, AUTOR y FECHA) y ESCRIBIR el siguiente código:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">nombre</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Digite su nombre: "</span><span class="p">)</span>
+<span class="linenos">2</span>
+<span class="linenos">3</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Hola </span><span class="si">{</span><span class="n">nombre</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span> 
+</pre></div>
+</div>
+</li>
+<li><p>Ejecute los archivos: <strong>G1122A02-input1.py</strong> y <strong>G1122A02-input2.py</strong> y observe los resultados en consola.</p>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Describa la diferencia de los resultados de ejecución entre el primer y el segundo código.</p>
+</div>
+</li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a03-datos-entrada-del-usuario">
+<h2>A03: Datos entrada del usuario<a class="headerlink" href="#a03-datos-entrada-del-usuario" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>CREE una programa de nombre: <strong>G1122A03-datosUsuario.py</strong> que solicite unos datos personales al usuario y luego los muestre en pantalla. El programa debe tener las siguientes características:</p>
+<ul class="simple">
+<li><p>Comentarios iniciales de identificación.</p></li>
+<li><p>Solicitar los siguientes datos al usuario (input()).</p>
+<ul>
+<li><p>nombre</p></li>
+<li><p>apellido</p></li>
+<li><p>fecha de nacimiento (dia/mes/año)</p></li>
+<li><p>Institución Educativa</p></li>
+<li><p>Materia favorita</p></li>
+<li><p>Hobby</p></li>
+<li><p>Música favorita</p></li>
+<li><p>Deporte que practica</p></li>
+<li><p>Actividad como egresado</p></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p>Después de pedir los datos al usuario, el programa debe mostrar con mensajes cada uno de los datos que el usuario registró. Por ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">Hola</span><span class="p">,</span> <span class="n">su</span> <span class="n">nombre</span> <span class="n">es</span><span class="p">:</span> <span class="n">Julian</span> <span class="n">Fonseca</span>
+<span class="linenos">2</span><span class="n">Su</span> <span class="n">edad</span> <span class="n">en</span> <span class="n">años</span> <span class="n">es</span><span class="p">:</span> <span class="mi">16</span>
+<span class="linenos">3</span><span class="n">Institución</span> <span class="n">educativa</span><span class="p">:</span> <span class="n">John</span> <span class="n">F</span> <span class="n">Kennedy</span>
+</pre></div>
+</div>
+</li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a04-funciones-int-y-float">
+<h2>A04: Funciones int() y float()<a class="headerlink" href="#a04-funciones-int-y-float" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>Cree un archivo de nombre: <strong>G1122A04-sumaNumeros.py</strong> y escriba el siguiente código (NO OLVIDE agregar los comentarios iniciales):</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="nb">print</span><span class="p">(</span><span class="s2">"SUMA DE DOS NUMEROS (entero y string)"</span><span class="p">)</span>
+<span class="linenos"> 2</span>
+<span class="linenos"> 3</span><span class="n">numero1</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"digite el primer numero: "</span><span class="p">)</span>
+<span class="linenos"> 4</span><span class="n">numero2</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"digite el segundo numero: "</span><span class="p">)</span>
+<span class="linenos"> 5</span>
+<span class="linenos"> 6</span><span class="n">suma_tipo_string</span> <span class="o">=</span> <span class="n">numero1</span> <span class="o">+</span> <span class="n">numero2</span>
+<span class="linenos"> 7</span>
+<span class="linenos"> 8</span><span class="n">numero_entero1</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">numero1</span><span class="p">)</span> <span class="c1">#Conversión de variable string a entero</span>
+<span class="linenos"> 9</span><span class="n">numero_entero2</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">numero2</span><span class="p">)</span> <span class="c1">#Conversión de variable string a entero</span>
+<span class="linenos">10</span>
+<span class="linenos">11</span><span class="n">suma_tipo_entero</span> <span class="o">=</span> <span class="n">numero_entero1</span> <span class="o">+</span> <span class="n">numero_entero2</span>
+<span class="linenos">12</span>
+<span class="linenos">13</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"LA SUMA TIPO STRING ES: </span><span class="si">{</span><span class="n">suma_Tipo_String</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="linenos">14</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"LA SUMA TIPO ENTERO ES: </span><span class="si">{</span><span class="n">suma_Tipo_Entero</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</li>
+<li><p>EJECUTE el <strong>código</strong> y cuando le pida el primer numero, escribir: <code class="docutils literal notranslate"><span class="pre">1</span></code> luego PULSE la tecla <kbd class="kbd docutils literal notranslate">ENTER</kbd></p>
+<ul class="simple">
+<li><p>Posteriormente cuando le pida el segundo número, escribir nuevamente: <code class="docutils literal notranslate"><span class="pre">1</span></code> luego PULSE la tecla  <kbd class="kbd docutils literal notranslate">ENTER</kbd></p></li>
+</ul>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Analice los resultados y en su cuaderno responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿Por qué el primer resultado es: 11?</p></li>
+<li><p>¿Por qué el segundo resultado es: 2?</p></li>
+</ul>
+</div>
+</li>
+<li><p>EJECUTE el <strong>código</strong> y cuando le pida el primer numero, escribir: <code class="docutils literal notranslate"><span class="pre">0.1</span></code> luego PULSE la tecla <kbd class="kbd docutils literal notranslate">ENTER</kbd></p>
+<ul class="simple">
+<li><p>Posteriormente cuando le pida el segundo número, escribir : <code class="docutils literal notranslate"><span class="pre">0.9</span></code> luego PULSE la tecla <kbd class="kbd docutils literal notranslate">ENTER</kbd></p></li>
+</ul>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Analice los resultados, transcriba el error que aparece en la consola y tradúzcalo.</p>
+</div>
+</li>
+<li><p>MODIFIQUE el archivo <strong>G1122A04-sumaNumeros.py</strong> con las siguientes características:</p>
+<ul>
+<li><p>COMENTAR (agregar <code class="docutils literal notranslate"><span class="pre">#</span></code> al inicio de la línea de código) las siguientes líneas:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">numero_entero1</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">numero1</span><span class="p">)</span>
+<span class="linenos">2</span><span class="n">numero_entero2</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">numero2</span><span class="p">)</span>
+<span class="linenos">3</span><span class="n">suma_tipo_entero</span> <span class="o">=</span> <span class="n">numero_entero1</span> <span class="o">+</span> <span class="n">numero_entero2</span>
+</pre></div>
+</div>
+</li>
+<li><p>Agregar unas variables para la conversión de tipo <strong>STRING</strong> a tipo <strong>FLOAT</strong>. Para este caso la función es <code class="docutils literal notranslate"><span class="pre">float()</span></code>. La suma también es de tipo float. Por ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">numero_float1</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">numero1</span><span class="p">)</span>
+<span class="linenos">2</span><span class="n">numero_float2</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">numero2</span><span class="p">)</span>
+<span class="linenos">3</span><span class="n">suma_tipo_float</span> <span class="o">=</span> <span class="n">numero_float1</span> <span class="o">+</span> <span class="n">numero_float2</span>
+</pre></div>
+</div>
+</li>
+<li><blockquote>
+<div><p>NO OLVIDE QUE AL MOMENTO DE EJECUTAR EL PROGRAMA E INGRESAR LOS NÚMEROS EN PANTALLA, ESTOS DEBEN SER NÚMEROS DECIMALES CON PUNTO DECIMAL (Por ejemplo: 1.2, 1.999, 0.0011199)</p>
+</div></blockquote>
+</li>
+<li><p>REALICE las sumas con los siguientes números aumentando sus cifras progresivamente:</p>
+<ul class="simple">
+<li><p>1000</p></li>
+<li><p>100000</p></li>
+<li><p>10000000</p></li>
+<li><p>1000000000</p></li>
+<li><p>100000000000</p></li>
+<li><p>10000000000000</p></li>
+<li><p>1000000000000000</p></li>
+<li><p>100000000000000000</p></li>
+<li><p>10000000000000000000</p></li>
+<li><p>1000000000000000000000</p></li>
+</ul>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda la siguiente pregunta:</p>
+<ul class="simple">
+<li><p>¿Con cuantas cifras los resultados comienzan a salir en consola tipo: <code class="docutils literal notranslate"><span class="pre">2e+18</span></code>?</p></li>
+<li><p>¿Qué es la notación científica?</p></li>
+</ul>
+</div>
+</li>
+</ul>
+</li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a05-uso-de-la-funcion-len">
+<span id="a05-uso-de-la-función-len"></span><h2>A05: Uso de la función len()<a class="headerlink" href="#a05-uso-de-la-funcion-len" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>CREE un archivo de nombre <strong>G1122A05-len.py</strong>. En este archivo escriba el siguiente código (No olvide escribir los comentarios iniciales):</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">nombre</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Digite su nombre: "</span><span class="p">)</span>
+<span class="linenos">2</span><span class="n">numeroCaracteres</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">nombre</span><span class="p">)</span>
+<span class="linenos">3</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"el número de caracteres de su nombre es: </span><span class="si">{</span><span class="n">numeroCaracteres</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</li>
+<li><p>EJECUTE el código e identifique el número de caracteres generados para los siguientes nombres:</p>
+<ul class="simple">
+<li><p>Frederick</p></li>
+<li><p>Frpieedrichert</p></li>
+<li><p>Alpfeksandrpññlord</p></li>
+<li><p>Stlwanislavpuliierddcv</p></li>
+<li><p>Msihajlovichñopasumizwetchi</p></li>
+<li><p>Bhgorisovnaioppqwertcuiixxzaesd</p></li>
+</ul>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Transcriba los nombres y el número de caracteres de cada uno.</p>
+</div>
+</li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a06-calculadora-simple">
+<h2>A06: Calculadora simple<a class="headerlink" href="#a06-calculadora-simple" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-danger sd-bg-text-danger">Transferencia</span></p>
+<div class="admonition-evaluacion admonition">
+<p class="admonition-title">Evaluación</p>
+<ol class="arabic simple">
+<li><p>CREE un programa de nombre: <strong>G1122A06-calculadoraFloat-01.py</strong> que solicite al usuario dos números para realizar operaciones. El programa debe tener las siguientes características:</p>
+<ul class="simple">
+<li><p>Comentarios iniciales de identificación.</p></li>
+<li><p>El programa debe pedir dos números al usuario. Estos números deben ser convertidos de tipo STRING a tipo FLOAT. Posteriormente estos números se deben:</p>
+<ul>
+<li><p>SUMAR (ejemplo: <span class="math notranslate nohighlight">\(22 + 8 = 30\)</span>)</p></li>
+<li><p>RESTAR (ejemplo: <span class="math notranslate nohighlight">\(22 - 8 = 14\)</span>)</p></li>
+<li><p>MULTIPLICAR (ejemplo: <span class="math notranslate nohighlight">\(22 * 8 = 176\)</span>)</p></li>
+<li><p>DIVIDIR (ejemplo: <span class="math notranslate nohighlight">\(22 / 8 = 2.75\)</span>)</p></li>
+</ul>
+</li>
+<li><p>Los resultados deben aparecer en pantalla.</p></li>
+</ul>
+</li>
+<li><p>CREE un programa de nombre: <strong>G1122A06-calculadoraFloat-02.py</strong> que solicite al usuario dos números para realizar operaciones. El programa debe tener las siguientes características:</p>
+<ul class="simple">
+<li><p>Comentarios iniciales de identificación.</p></li>
+<li><p>El programa debe pedir dos números al usuario. Estos números deben ser convertidos de tipo STRING a tipo FLOAT. Posteriormente estos números se deben:</p>
+<ul>
+<li><p>DIVISION ENTERA (ejemplo: <span class="math notranslate nohighlight">\(22 // 8 = 2\)</span>)</p></li>
+<li><p>DIVISION RESIDUO (ejemplo: <span class="math notranslate nohighlight">\(22 \% 8 = 6\)</span>)</p></li>
+<li><p>EXPONENTE (ejemplo: <span class="math notranslate nohighlight">\(22 ** 8 = 54,875,873,536\)</span>)</p></li>
+</ul>
+</li>
+<li><p>Los resultados deben aparecer en pantalla.</p></li>
+</ul>
+</li>
+</ol>
+</div>
+</section>
 </section>
 
         </article>
@@ -365,26 +653,8 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="G1123.html">
-              <div class="page-info">
-                <div class="context">
-                  <span>Next</span>
-                </div>
-                <div class="title">Guía 1123: Control de flujo</div>
-              </div>
-              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
-            </a>
-          <a class="prev-page" href="G1121.html">
-              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
-              <div class="page-info">
-                <div class="context">
-                  <span>Previous</span>
-                </div>
-                
-                <div class="title">Guía 1121: IDE</div>
-                
-              </div>
-            </a>
+          
+          
         </div>
         <div class="bottom-of-page">
           <div class="left-details">
@@ -417,7 +687,18 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
             <ul>
 <li><a class="reference internal" href="#">Guía 1122: Interacción</a><ul>
 <li><a class="reference internal" href="#mensaje-del-autor">Mensaje del autor</a></li>
-<li><a class="reference internal" href="#a00-introduccion-5">A00: Introducción (5%)</a></li>
+<li><a class="reference internal" href="#a00-introduccion">A00: Introducción</a></li>
+<li><a class="reference internal" href="#a01-funcion-input">A01: Función input()</a><ul>
+<li><a class="reference internal" href="#funciones-int-y-float">Funciones int() y float()</a></li>
+<li><a class="reference internal" href="#funcion-len">Función len()</a></li>
+<li><a class="reference internal" href="#taller"><strong>Taller</strong></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#a02-tipos-de-entrada">A02: Tipos de entrada</a></li>
+<li><a class="reference internal" href="#a03-datos-entrada-del-usuario">A03: Datos entrada del usuario</a></li>
+<li><a class="reference internal" href="#a04-funciones-int-y-float">A04: Funciones int() y float()</a></li>
+<li><a class="reference internal" href="#a05-uso-de-la-funcion-len">A05: Uso de la función len()</a></li>
+<li><a class="reference internal" href="#a06-calculadora-simple">A06: Calculadora simple</a></li>
 </ul>
 </li>
 </ul>
@@ -435,5 +716,7 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../_static/translations.js?v=f85f4cfb"></script>
     <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax322/es5/tex-mml-chtml.js?v=cadf963e"></script>
     </body>
 </html>

@@ -3,7 +3,7 @@
   <head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Índice" href="../genindex.html"><link rel="search" title="Búsqueda" href="../search.html"><link rel="next" title="Guía 1124: Bucles" href="G1124.html"><link rel="prev" title="Guía 1122: Interacción" href="G1122.html">
+<link rel="index" title="Índice" href="../genindex.html"><link rel="search" title="Búsqueda" href="../search.html">
         <link rel="prefetch" href="../_static/logo_light.png" as="image">
         <link rel="prefetch" href="../_static/logo_dark.png" as="image">
 
@@ -203,19 +203,13 @@
 </form>
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
   <p class="caption" role="heading"><span class="caption-text">Guías</span></p>
-<ul class="current">
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="G821.html">Guía 821: Lógica computacional</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1001.html">Guía 1001: Tema de proyecto</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1011.html">Guía 1011: OFIMÁTICA</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1021.html">Guía 1021: PROGRAMACIÓN</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1111.html">Guía 1111: LibreOffice Calc</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1112.html">Guía 1112: Formato en Calc</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1113.html">Guía 1113: Formulación</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1114.html">Guía 1114: Diagramas</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1121.html">Guía 1121: IDE</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1122.html">Guía 1122: Interacción</a></li>
-<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Guía 1123: Control de flujo</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1124.html">Guía 1124: Bucles</a></li>
 </ul>
 
 </div>
@@ -346,14 +340,595 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
 </div></blockquote>
 </section>
 <hr class="docutils" />
-<section id="a00-introduccion-5">
-<span id="a00-introducción-5"></span><h2>A00: Introducción (5%)<a class="headerlink" href="#a00-introduccion-5" title="Link to this heading">¶</a></h2>
+<section id="a00-introduccion">
+<span id="a00-introducción"></span><h2>A00: Introducción<a class="headerlink" href="#a00-introduccion" title="Link to this heading">¶</a></h2>
 <p><span class="sd-sphinx-override sd-badge sd-bg-light sd-bg-text-light">Exploración</span></p>
 <ol class="arabic simple">
 <li><p>En su cuaderno transcriba la <strong>temática</strong>, el <strong>objetivo de aprendizaje</strong> y el <strong>desempeño</strong> de la presente guía.</p></li>
 <li><p>Lea el mensaje del autor y en su cuaderno responda:</p>
 <ul class="simple">
 <li><p>¿Qué significa superar la ejecución lineal en el desarrollo de algoritmos?</p></li>
+</ul>
+</li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a01-que-es-el-control-de-flujo">
+<span id="a01-qué-es-el-control-de-flujo"></span><h2>A01: ¿Qué es el control de flujo?<a class="headerlink" href="#a01-que-es-el-control-de-flujo" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-info sd-bg-text-info">Estructuración</span></p>
+<p>Un programa no solo es la ejecución lineal de instrucciones paso a paso. Basado en como ciertas expresiones se evalúan, un programa puede decidir que instrucciones seguir, repetir o seleccionar alguna de varias.</p>
+<p>El siguiente gráfico muestra un <strong>control de flujo</strong> para determinar que se debe hacer, en caso de llover.</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><figure class="align-default" id="id1">
+<a class="reference internal image-reference" href="../_images/image0116.png"><img alt="../_images/image0116.png" src="../_images/image0116.png" width="333" />
+</a>
+<figcaption>
+<p><span class="caption-text">Diagrama de flujo</span><a class="headerlink" href="#id1" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A diferencia de los valores enteros, float (reales) y strings (cadena) los cuales pueden tener un número ilimitado de posibles valores, los valores booleanos solo tienen 2 posibles valores y estos son: <strong>True</strong> y <strong>False</strong>. Los valores booleanos también se almacenan en variables. Por ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">valorPositivo</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="linenos">2</span><span class="n">valorNegativo</span> <span class="o">=</span> <span class="kc">False</span>
+</pre></div>
+</div>
+<section id="operadores-de-comparacion">
+<span id="operadores-de-comparación"></span><h3>Operadores de comparación<a class="headerlink" href="#operadores-de-comparacion" title="Link to this heading">¶</a></h3>
+<p>Los operadores de comparación comparan dos valores y su evaluación resulta en un valor True o False. A continuación se muestran los operadores que se trabajan en Python:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Operador</p></th>
+<th class="head"><p>Significado</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">==</span></code></p></td>
+<td><p>Igual a</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">!=</span></code></p></td>
+<td><p>No igual a</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">&gt;</span></code></p></td>
+<td><p>Mayor que</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">&lt;</span></code></p></td>
+<td><p>Menor que</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">&gt;=</span></code></p></td>
+<td><p>Mayor o igual que</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">&lt;=</span></code></p></td>
+<td><p>Menor o igual que</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">==</span></code> (igual a) se evalúa como Verdadero cuando los valores en ambos lados son iguales.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">!=</span></code> (no igual a) se evalúa como Verdadero cuando los dos valores son diferentes.</p></li>
+<li><p>Los operadores <code class="docutils literal notranslate"><span class="pre">==</span></code> y <code class="docutils literal notranslate"><span class="pre">!=</span></code> pueden trabajar con valores de cualquier tipo de datos.</p></li>
+<li><p>Los operadores <code class="docutils literal notranslate"><span class="pre">&lt;</span></code>, <code class="docutils literal notranslate"><span class="pre">&gt;</span></code>, <code class="docutils literal notranslate"><span class="pre">&lt;=</span></code> y <code class="docutils literal notranslate"><span class="pre">&gt;=</span></code>, funcionan correctamente sólo con valores enteros y de coma flotante.</p></li>
+</ul>
+<blockquote>
+<div><p><strong>NO CONFUNDIR el operador (==) con el operador (=)</strong></p>
+<p>El operador == (igual a) tiene dos signos iguales, mientras que el operador = (asignación) tiene solo un signo igual.</p>
+</div></blockquote>
+</section>
+<section id="operadores-booleanos">
+<h3>Operadores booleanos<a class="headerlink" href="#operadores-booleanos" title="Link to this heading">¶</a></h3>
+<p>Los operadores booleanos se utilizan para comparar operaciones booleanas. Estos operadores son: and, or y not. Los operadores and y or siempre toman dos valores para evaluar. El operador not, solo toma un valor para evaluar.</p>
+<p>A continuación se muestran las tablas de la verdad para cada operador:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Operador AND</p></th>
+<th class="head"><p>Resultado</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>True and True</p></td>
+<td><p>True</p></td>
+</tr>
+<tr class="row-odd"><td><p>True and False</p></td>
+<td><p>False</p></td>
+</tr>
+<tr class="row-even"><td><p>False and True</p></td>
+<td><p>False</p></td>
+</tr>
+<tr class="row-odd"><td><p>False and False</p></td>
+<td><p>False</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Operador OR</p></th>
+<th class="head"><p>Resultado</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>True or True</p></td>
+<td><p>True</p></td>
+</tr>
+<tr class="row-odd"><td><p>True or False</p></td>
+<td><p>True</p></td>
+</tr>
+<tr class="row-even"><td><p>False or True</p></td>
+<td><p>True</p></td>
+</tr>
+<tr class="row-odd"><td><p>False or False</p></td>
+<td><p>False</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Operador Not</p></th>
+<th class="head"><p>Resultado</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Not True</p></td>
+<td><p>False</p></td>
+</tr>
+<tr class="row-odd"><td><p>Not False</p></td>
+<td><p>True</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Dado que los operadores de comparación evalúan valores booleanos, se puede utilizar en expresiones con operadores booleanos. Los operadores <strong>and</strong>, <strong>or</strong> y <strong>not</strong> se denominan operadores booleanos porque siempre operan con los valores booleanos <strong>True</strong> y <strong>False</strong>.</p>
+<p>El orden de operación con valores booleanos es el siguiente: Primero se evalúan los operadores matemáticos y de comparación, luego Python evalúa primero los operadores not, luego los operadores and y por último los operadores or.</p>
+</section>
+<section id="declaracion-if">
+<span id="declaración-if"></span><h3>Declaración if()<a class="headerlink" href="#declaracion-if" title="Link to this heading">¶</a></h3>
+<p>La declaración if() en PYTHON es una declaración condicional que permite ejecutar un bloque de código siempre y cuando una condición sea verdadera. Si la condición es falsa, entonces el bloque de código se omite.</p>
+<p>En Python, una declaración if() consta de lo siguiente:</p>
+<ul class="simple">
+<li><p>La palabra reservada if.</p></li>
+<li><p>Una condición (es decir, una expresión que se evalúa como Verdadero o Falso).</p></li>
+<li><p>Dos puntos (:)</p></li>
+<li><p>La siguiente línea de código debe empezar con un bloque con sangría.</p></li>
+</ul>
+<p>Ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">nombre</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Digite su nombre: "</span><span class="p">)</span>
+<span class="linenos">2</span><span class="k">if</span><span class="p">(</span><span class="n">nombre</span><span class="o">==</span><span class="s2">"camilo"</span><span class="p">):</span>
+<span class="linenos">3</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"Usted se llama Camilo"</span><span class="p">)</span>
+<span class="linenos">4</span>
+<span class="linenos">5</span><span class="nb">print</span><span class="p">(</span><span class="s2">"adios"</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="declaracion-else">
+<span id="declaración-else"></span><h3>Declaración else()<a class="headerlink" href="#declaracion-else" title="Link to this heading">¶</a></h3>
+<p>Una cláusula if puede ir seguida de una declaración else. La cláusula se ejecuta solo cuando la condición de la declaración if es Falsa. Una declaración else podría leerse como:</p>
+<blockquote>
+<div><p>“Si esta condición es verdadera, ejecute este código. SI NO, ejecute este otro código”.</p>
+</div></blockquote>
+<p>Una declaración else no tiene una condición, y en el código, una declaración else siempre consta de lo siguiente:</p>
+<ul class="simple">
+<li><p>La palabra reservada else.</p></li>
+<li><p>Dos puntos (:)</p></li>
+<li><p>Comenzando en la siguiente línea, un bloque de código con sangría.</p></li>
+</ul>
+<p>Ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">nombre</span> <span class="o">=</span> <span class="s2">"julian"</span>
+<span class="linenos">2</span>
+<span class="linenos">3</span><span class="k">if</span><span class="p">(</span><span class="n">nombre</span> <span class="o">==</span> <span class="s2">"camilo"</span><span class="p">):</span>
+<span class="linenos">4</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"hola "</span> <span class="o">+</span> <span class="n">nombre</span><span class="p">)</span>
+<span class="linenos">5</span><span class="k">else</span><span class="p">:</span>
+<span class="linenos">6</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"usted no es camilo"</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="declaracion-elif">
+<span id="declaración-elif"></span><h3>Declaración elif()<a class="headerlink" href="#declaracion-elif" title="Link to this heading">¶</a></h3>
+<p>La declaración <strong>elif()</strong> siempre sigue a una declaración <strong>if()</strong> u otra declaración <strong>elif()</strong>. Se proporciona otra condición que se verifica sólo si todas las condiciones anteriores eran falsas. En código, una declaración elif() siempre consta de lo siguiente:</p>
+<ul class="simple">
+<li><p>La palabra clave elif.</p></li>
+<li><p>Una condición (es decir, una expresión que se evalúa como Verdadero o Falso)</p></li>
+<li><p>Dos puntos (:)</p></li>
+<li><p>La siguiente línea comienza con un bloque de código con sangría.</p></li>
+</ul>
+<p>Ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="n">calificacion</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Ingrese la calificación (1-5): "</span><span class="p">)</span>
+<span class="linenos"> 2</span>
+<span class="linenos"> 3</span><span class="n">calificacionFloat</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">calificacion</span><span class="p">)</span>
+<span class="linenos"> 4</span>
+<span class="linenos"> 5</span><span class="k">if</span><span class="p">(</span><span class="n">calificacionFloat</span> <span class="o">&gt;</span> <span class="mf">0.0</span> <span class="ow">and</span> <span class="n">calificacionFloat</span> <span class="o">&lt;=</span> <span class="mf">2.9</span><span class="p">):</span>
+<span class="linenos"> 6</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"PERDIO"</span><span class="p">)</span>
+<span class="linenos"> 7</span><span class="k">elif</span><span class="p">(</span><span class="n">calificacionFloat</span><span class="o">==</span><span class="mi">3</span><span class="p">):</span>
+<span class="linenos"> 8</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"PASO RASPANDO"</span><span class="p">)</span>
+<span class="linenos"> 9</span><span class="k">elif</span><span class="p">(</span><span class="n">calificacionFloat</span> <span class="o">&gt;=</span> <span class="mi">3</span> <span class="ow">and</span> <span class="n">calificacionFloat</span> <span class="o">&lt;=</span> <span class="mi">5</span><span class="p">):</span>
+<span class="linenos">10</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"APROBO"</span><span class="p">)</span>
+<span class="linenos">11</span><span class="k">else</span><span class="p">:</span>
+<span class="linenos">12</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"FUERA DE RANGO"</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="taller">
+<h3><strong>Taller</strong><a class="headerlink" href="#taller" title="Link to this heading">¶</a></h3>
+<p>En su cuaderno desarrolle los siguientes puntos:</p>
+<ol class="arabic simple">
+<li><p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿Para que sirve tener un control de flujo en un programa?</p></li>
+<li><p>¿Por qué los valores booleanos se usan para tomar decisiones?</p></li>
+<li><p>¿En que se diferencian los valores booleanos de los valores enteros, flotantes y de cadena o strings?</p></li>
+<li><p>¿Cuáles son los operadores de comparación?</p></li>
+<li><p>¿Cuál es la diferencia entre los operadores matemáticos, operadores de comparación y los operadores booleanos?</p></li>
+<li><p>Al momento de realizar operaciones booleanas, ¿Cuál es el orden de operación de valores booleanos?</p></li>
+<li><p>¿Para que sirven las declaraciones if() en PYTHON?</p></li>
+<li><p>¿De qué se compone un declaración if()?</p></li>
+<li><p>¿Para que sirven la declaración else en PYTHON?</p></li>
+<li><p>¿De qué se compone una declaración else?</p></li>
+<li><p>¿Puede una declaración else funcionar sin una declaración if()?</p></li>
+<li><p>Para que sirve la declaración elif()?</p></li>
+<li><p>¿De qué se compone la declaración elif()?</p></li>
+<li><p>¿Existe un límite para la cantidad de declaraciones elif() en un código?</p></li>
+</ul>
+</li>
+<li><p>Complete las siguientes frases:</p>
+<ul class="simple">
+<li><p>Cuando los valores SON IGUALES, <code class="docutils literal notranslate"><span class="pre">==</span></code> se evalúa como Verdadero. Por tanto cuando los valores NO SON IGUALES, <code class="docutils literal notranslate"><span class="pre">==</span></code> se evalúa como: ___</p></li>
+<li><p>Cuando los valores SON IGUALES, <code class="docutils literal notranslate"><span class="pre">=!</span></code> se evalúa como Falso. Por tanto cuando los valores NO SON IGUALES, <code class="docutils literal notranslate"><span class="pre">=!</span></code> se evalúa como: ___</p></li>
+<li><p>Si se quieren evaluar valores de cualquier tipo de datos, se usan los operadores: ___ y ___</p></li>
+<li><p>Los operadores <code class="docutils literal notranslate"><span class="pre">&lt;</span></code>, <code class="docutils literal notranslate"><span class="pre">&gt;</span></code>, <code class="docutils literal notranslate"><span class="pre">&lt;=</span></code> y <code class="docutils literal notranslate"><span class="pre">&gt;=</span></code>, solo funcionan correctamente con variables de tipo: ___</p></li>
+</ul>
+</li>
+<li><p>Escriba las <strong>tablas de la verdad</strong> de cada <strong>operador booleano</strong>.</p></li>
+</ol>
+</section>
+</section>
+<hr class="docutils" />
+<section id="a02-consola-interactiva">
+<h2>A02: Consola interactiva<a class="headerlink" href="#a02-consola-interactiva" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>En una consola interactiva de PYTHON evaluar las siguientes operaciones.</p>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Escriba el resultado de cada operación.</p>
+</div>
+<ul class="simple">
+<li><p>42 == 42</p></li>
+<li><p>42 == 99</p></li>
+<li><p>2 != 3</p></li>
+<li><p>2 != 2</p></li>
+<li><p>“hello” == “hello”</p></li>
+<li><p>“hello” == “Hello”</p></li>
+<li><p>“dog” != “cat”</p></li>
+<li><p>True == True</p></li>
+<li><p>True != False</p></li>
+<li><p>42 == 42.0</p></li>
+<li><p>42 &lt; 100</p></li>
+<li><p>42 &gt; 100</p></li>
+<li><p>42 &lt; 42</p></li>
+</ul>
+</li>
+<li><p>En una consola interactiva de PYTHON evaluar las siguientes operaciones booleanas.</p>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Escriba el resultado de cada operación.</p>
+</div>
+<ul class="simple">
+<li><p>(4 &lt; 5) and (5 &lt; 6)</p></li>
+<li><p>(4 &lt; 5) and ⁡(9 &lt; 6)</p></li>
+<li><p>(1 == 2)⁢ or (2 == 2)</p></li>
+<li><p>(2 + 2 == 4) and not ⁡(2 + 2 == 5 ) and ⁡(2 * 2 == 2 + 2)</p></li>
+<li><p>(2 + 99 &lt;= 4)⁢ or ⁡(2 + 2 == 5)⁢ or ⁡(2 / 7 == 9 − 1)</p></li>
+</ul>
+</li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a03-uso-de-if">
+<h2>A03: Uso de if()<a class="headerlink" href="#a03-uso-de-if" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>Cree un archivo de nombre: <strong>G1123A03-nombresCortos.py</strong>, luego escriba y ejecute el siguiente código (no olvide escribir los comentarios iniciales):</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="n">nombre</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Digite su nombre: "</span><span class="p">)</span>
+<span class="linenos"> 2</span>
+<span class="linenos"> 3</span><span class="n">nombre_numeroCaracteres</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">nombre</span><span class="p">)</span>
+<span class="linenos"> 4</span>
+<span class="linenos"> 5</span><span class="k">if</span><span class="p">(</span><span class="n">nombre_numeroCaracteres</span> <span class="o">&lt;</span> <span class="mi">6</span><span class="p">):</span>
+<span class="linenos"> 6</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"su nombre es corto"</span><span class="p">)</span>
+<span class="linenos"> 7</span>
+<span class="linenos"> 8</span><span class="k">if</span><span class="p">(</span><span class="n">nombre_numeroCaracteres</span> <span class="o">==</span> <span class="mi">6</span><span class="p">):</span>
+<span class="linenos"> 9</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"su nombre tiene 6 caracteres"</span><span class="p">)</span>
+<span class="linenos">10</span>
+<span class="linenos">11</span><span class="k">if</span><span class="p">(</span><span class="n">nombre_numeroCaracteres</span> <span class="o">&gt;</span> <span class="mi">6</span><span class="p">):</span>
+<span class="linenos">12</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"su nombre es largo"</span><span class="p">)</span>
+<span class="linenos">13</span>
+<span class="linenos">14</span><span class="nb">print</span><span class="p">(</span><span class="s2">"adios"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿De qué trata el código?</p></li>
+<li><p>¿Qué pasa en la consola si ingresa un nombre menor a 6 caracteres?</p></li>
+<li><p>¿Qué pasa en la consola si ingresa un nombre mayor a 6 caracteres?</p></li>
+</ul>
+</div>
+</li>
+<li><p>MODIFIQUE el código <strong>G1123A02-nombresCortos.py</strong> de tal forma que el número de caracteres no sea 6. El usuario debe ingresar el número de caracteres.</p></li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a04-adivinar-el-nombre">
+<h2>A04: Adivinar el nombre<a class="headerlink" href="#a04-adivinar-el-nombre" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic simple">
+<li><p>CREE una programa de nombre: <strong>G1123A04-adivinarNombre.py</strong> que adivine el nombre de una persona previamente establecido. El programa debe tener las siguientes características:</p>
+<ul class="simple">
+<li><p>Comentarios iniciales de identificación.</p></li>
+<li><p>Crear una variable de tipo String con el nombre del usuario a adivinar.</p></li>
+<li><p>El programa debe solicitar el nombre del usuario.</p></li>
+<li><p>El usuario tiene <strong>3 intentos</strong> para adivinar el nombre.</p></li>
+<li><p>Contar el número de veces que el usuario intenta adivinar el nombre.</p></li>
+<li><p>Si el usuario adivina el nombre, entonces mostrar un mensaje que diga: ADIVINÓ EL NOMBRE DESPUÉS DE {número de intentos}!!!</p></li>
+</ul>
+</li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a05-mayor-de-edad">
+<h2>A05: Mayor de edad<a class="headerlink" href="#a05-mayor-de-edad" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>Cree un archivo de nombre: <strong>G1123A05-mayorEdad.py</strong>, luego escriba y ejecute el siguiente código (no olvide escribir los comentarios iniciales):</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">edadUsuario</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Digite su edad: "</span><span class="p">)</span>
+<span class="linenos">2</span><span class="n">edadUsuarioEntero</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">edadUsuario</span><span class="p">)</span>
+<span class="linenos">3</span>
+<span class="linenos">4</span><span class="k">if</span><span class="p">(</span><span class="n">edadUsuarioEntero</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">edadUsuarioEntero</span> <span class="o">&lt;</span> <span class="mi">18</span><span class="p">):</span>
+<span class="linenos">5</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"Usted es menor de edad"</span><span class="p">)</span>
+<span class="linenos">6</span><span class="k">else</span><span class="p">:</span>
+<span class="linenos">7</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"Usted es mayor de edad"</span><span class="p">)</span>
+<span class="linenos">8</span>
+<span class="linenos">9</span><span class="nb">print</span><span class="p">(</span><span class="s2">"ADIOS"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿De qué trata el código?</p></li>
+<li><p>¿Qué pasa en la consola si ingresa una edad menor a 18 años?</p></li>
+<li><p>¿Qué pasa en la consola si ingresa una edad mayor a 18 años?</p></li>
+</ul>
+</div>
+</li>
+<li><p>Modifique el código de <strong>G1123A05-mayorEdad.py</strong> de tal forma que identifique si un bachiller puede ingresar o no a la policía.</p>
+<blockquote>
+<div><p>La edad de un bachiller para poder ingresar a la policía está entre los 17 y 26 años de edad.</p>
+</div></blockquote>
+</li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a06-aprobar-reprobar">
+<span id="a06-aprobar---reprobar"></span><h2>A06: Aprobar - Reprobar<a class="headerlink" href="#a06-aprobar-reprobar" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>CREE una programa de nombre: <strong>G1123A06-apruebaReprueba.py</strong> el cual solicite al usuario una calificación entre 1.0 y 5.0.
+Luego el programa determine si con esa calificación, el estudiante aprueba o reprueba. Dependiendo del resultado de la nota, el programa debe mostrar su desempeño. El programa debe tener las siguientes características:</p>
+<ul>
+<li><p>Comentarios iniciales de identificación.</p></li>
+<li><p>Solicitar al usuario la calificación (un número decimal entre 1.0 y 5.0).</p></li>
+<li><p>Convertir el dato suministrado por el usuario de tipo string a tipo float (usar la función float()).</p></li>
+<li><p>Con las sentencias <strong>if-else</strong>, determine si el estudiante aprueba o reprueba.</p></li>
+<li><p>Mostrar un mensaje que diga si el estudiante aprobó o reprobó.</p></li>
+<li><p>Mostrar un mensaje del desempeño del estudiante.</p>
+<ul>
+<li><div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>NOTA</p></th>
+<th class="head"><p>Desempeño</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1.0-2.9</p></td>
+<td><p>Desempeño bajo</p></td>
+</tr>
+<tr class="row-odd"><td><p>3.0-3.9</p></td>
+<td><p>Desempeño básico</p></td>
+</tr>
+<tr class="row-even"><td><p>4.0-4.5</p></td>
+<td><p>Desempeño alto</p></td>
+</tr>
+<tr class="row-odd"><td><p>4.6-5.0</p></td>
+<td><p>Desempeño superior</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p>GUARDE los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a07-rango-de-edades">
+<h2>A07: Rango de edades<a class="headerlink" href="#a07-rango-de-edades" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>Cree un archivo de nombre: <strong>G1123A07-rangoEdad.py</strong>, luego escriba y ejecute el siguiente código (no olvide escribir los comentarios iniciales):</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="n">edad</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Ingrese su edad: "</span><span class="p">)</span>
+<span class="linenos"> 2</span>
+<span class="linenos"> 3</span><span class="n">edadInt</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">edad</span><span class="p">)</span>
+<span class="linenos"> 4</span>
+<span class="linenos"> 5</span><span class="k">if</span><span class="p">(</span><span class="n">edadInt</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">edadInt</span> <span class="o">&lt;=</span> <span class="mi">5</span><span class="p">):</span>
+<span class="linenos"> 6</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"Usted está en la PRIMERA INFANCIA"</span><span class="p">)</span>
+<span class="linenos"> 7</span><span class="k">elif</span><span class="p">(</span><span class="n">edadInt</span> <span class="o">&gt;=</span> <span class="mi">6</span> <span class="ow">and</span> <span class="n">edadInt</span> <span class="o">&lt;=</span> <span class="mi">11</span><span class="p">):</span>
+<span class="linenos"> 8</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"Usted está en la INFANCIA"</span><span class="p">)</span>
+<span class="linenos"> 9</span><span class="k">elif</span><span class="p">(</span><span class="n">edadInt</span> <span class="o">&gt;=</span> <span class="mi">12</span> <span class="ow">and</span> <span class="n">edadInt</span> <span class="o">&lt;=</span> <span class="mi">18</span><span class="p">):</span>
+<span class="linenos">10</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"Usted está en la ADOLESCENCIA"</span><span class="p">)</span>
+<span class="linenos">11</span><span class="k">elif</span><span class="p">(</span><span class="n">edadInt</span> <span class="o">&gt;=</span> <span class="mi">19</span> <span class="ow">and</span> <span class="n">edadInt</span> <span class="o">&lt;=</span> <span class="mi">35</span><span class="p">):</span>
+<span class="linenos">12</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"Usted está en la JUVENTUD"</span><span class="p">)</span>
+<span class="linenos">13</span><span class="k">elif</span><span class="p">(</span><span class="n">edadInt</span> <span class="o">&gt;=</span> <span class="mi">36</span> <span class="ow">and</span> <span class="n">edadInt</span> <span class="o">&lt;=</span> <span class="mi">60</span><span class="p">):</span>
+<span class="linenos">14</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"Usted está en la ADULTEZ"</span><span class="p">)</span>
+<span class="linenos">15</span><span class="k">elif</span><span class="p">(</span><span class="n">edadInt</span> <span class="o">&gt;=</span> <span class="mi">61</span> <span class="ow">and</span> <span class="n">edadInt</span> <span class="o">&lt;=</span> <span class="mi">127</span><span class="p">):</span>
+<span class="linenos">16</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"Usted está en la VEJEZ"</span><span class="p">)</span>
+<span class="linenos">17</span><span class="k">else</span><span class="p">:</span>
+<span class="linenos">18</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"FUERA DE RANGO"</span><span class="p">)</span>
+<span class="linenos">19</span>
+<span class="linenos">20</span><span class="nb">print</span><span class="p">(</span><span class="s2">"adios"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿De qué trata el código?</p></li>
+<li><p>¿Qué pasa en la consola si ingresa las siguientes edades?:</p>
+<ul>
+<li><p>0</p></li>
+<li><p>1</p></li>
+<li><p>6</p></li>
+<li><p>17</p></li>
+<li><p>22</p></li>
+<li><p>45</p></li>
+<li><p>63</p></li>
+<li><p>-12</p></li>
+<li><p>120</p></li>
+<li><p>1000</p></li>
+</ul>
+</li>
+</ul>
+</div>
+</li>
+<li><p>MODIFIQUE el código <strong>G1123A07-rangoEdad.py</strong> de tal forma que si el usuario ingresa un número negativo, entonces mostrar un mensaje que diga: “NO INGRESAR NÚMEROS NEGATIVOS”</p></li>
+<li><p>MODIFIQUE el código <strong>G1123A07-rangoEdad.py</strong> de tal forma que si el usuario tiene más de 100 años, mostrar el mensaje: “HA VIVIDO SUFICIENTE!!!”</p></li>
+<li><p>GUARDE los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a08-indices">
+<span id="a08-índices"></span><h2>A08: Índices<a class="headerlink" href="#a08-indices" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-danger sd-bg-text-danger">Transferencia</span></p>
+<ol class="arabic">
+<li><p>CREE un programa de nombre: <strong>G1123A08-IMC.py</strong> que calcule el índice de masa corporal de una persona. El programa debe tener las siguientes características:</p>
+<ul>
+<li><p>Comentarios de identificación.</p></li>
+<li><p>Solicitar al usuario su peso en kilogramos y estatura en metros (ejemplo 1.75 es un metro con 75 cm).</p></li>
+<li><p>El peso debe estar en 1Kg y 700Kg. La estatura debe estar entre 0.24 y 2.80. Valores diferentes mostrar un mensaje de ERROR.</p></li>
+<li><p>Convertir los datos suministrados por el usuario de tipo string a tipo float (usar la función float())</p></li>
+<li><p>Calcule el IMC con la siguiente formula:</p>
+<ul>
+<li><div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[ IMC = {{peso(kg)} \over {altura (metros)^2}} \]</div>
+</div>
+</li>
+</ul>
+</li>
+<li><p>Muestre el IMC en pantalla.</p></li>
+<li><p>Con sentencias <strong>if-elif-else</strong>, muestre en pantalla los siguientes mensajes de clasificación según sea el valor de su IMC:</p>
+<ul>
+<li><div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>IMC</p></th>
+<th class="head"><p>Clasificación</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Menor a 18.49</p></td>
+<td><p>PESO BAJO</p></td>
+</tr>
+<tr class="row-odd"><td><p>18.50 a 24.99</p></td>
+<td><p>PESO NORMAL</p></td>
+</tr>
+<tr class="row-even"><td><p>25 a 29.99</p></td>
+<td><p>SOBRE PESO</p></td>
+</tr>
+<tr class="row-odd"><td><p>30 a 34.99</p></td>
+<td><p>OBESIDAD LEVE</p></td>
+</tr>
+<tr class="row-even"><td><p>35 a 39.99</p></td>
+<td><p>OBESIDAD MEDIA</p></td>
+</tr>
+<tr class="row-odd"><td><p>Mayor a 40</p></td>
+<td><p>OBESIDAD MÓRBIDA</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[---\]</div>
+</div>
+<ol class="arabic" start="2">
+<li><p>CREE un programa de nombre: <strong>G1123A09-IC.py</strong> que calcule el índice de calor. El programa debe tener las siguientes características:</p>
+<ul>
+<li><p>Comentarios de identificación.</p></li>
+<li><p>Solicitar al usuario la temperatura actual en grados centígrados y el porcentaje de humedad del ambiente (valor entre <span class="math notranslate nohighlight">\(0.00\)</span> y <span class="math notranslate nohighlight">\(1.00\)</span>)(ejemplo: si es 64% entonces valor es 0.64).</p></li>
+<li><p>Temperatura debe estar en 1°C y 60°C. % de humedad debe estar entre <span class="math notranslate nohighlight">\(0.00\)</span> y <span class="math notranslate nohighlight">\(1.00\)</span>. Valores diferentes mostrar un mensaje de ERROR.</p></li>
+<li><p>Convertir los datos suministrados por el usuario de tipo string a tipo float (usar la función float())</p></li>
+<li><p>Calcule el IC con la siguiente formula:</p>
+<ul>
+<li><div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[ IC = temperatura(°C) + ({{5}\over{9}}) * (humedad(\%)-10)  \]</div>
+</div>
+</li>
+</ul>
+</li>
+<li><p>Mostrar el IC en pantalla.</p></li>
+<li><p>Con sentencias <strong>if-elif-else</strong>, muestre en pantalla los siguientes mensajes de riesgo según sea el valor del IC:</p>
+<ul>
+<li><div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>IC</p></th>
+<th class="head"><p>Riesgo</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Menos de 27°</p></td>
+<td><p>No hay riesgo para la salud en actividades normales</p></td>
+</tr>
+<tr class="row-odd"><td><p>27° a 32°</p></td>
+<td><p>Fatiga posible con actividad física prolongada o exposición al sol</p></td>
+</tr>
+<tr class="row-even"><td><p>33° a 40°</p></td>
+<td><p>Posibles calambres por calor, agotamiento y riesgo de insolación</p></td>
+</tr>
+<tr class="row-odd"><td><p>Mayor a 41°</p></td>
+<td><p>Insolación o golpe de calor muy probables si hay exposición continua</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</li>
 </ul>
 </li>
 </ol>
@@ -365,26 +940,8 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="G1124.html">
-              <div class="page-info">
-                <div class="context">
-                  <span>Next</span>
-                </div>
-                <div class="title">Guía 1124: Bucles</div>
-              </div>
-              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
-            </a>
-          <a class="prev-page" href="G1122.html">
-              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
-              <div class="page-info">
-                <div class="context">
-                  <span>Previous</span>
-                </div>
-                
-                <div class="title">Guía 1122: Interacción</div>
-                
-              </div>
-            </a>
+          
+          
         </div>
         <div class="bottom-of-page">
           <div class="left-details">
@@ -417,7 +974,23 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
             <ul>
 <li><a class="reference internal" href="#">Guía 1123: Control de flujo</a><ul>
 <li><a class="reference internal" href="#mensaje-del-autor">Mensaje del autor</a></li>
-<li><a class="reference internal" href="#a00-introduccion-5">A00: Introducción (5%)</a></li>
+<li><a class="reference internal" href="#a00-introduccion">A00: Introducción</a></li>
+<li><a class="reference internal" href="#a01-que-es-el-control-de-flujo">A01: ¿Qué es el control de flujo?</a><ul>
+<li><a class="reference internal" href="#operadores-de-comparacion">Operadores de comparación</a></li>
+<li><a class="reference internal" href="#operadores-booleanos">Operadores booleanos</a></li>
+<li><a class="reference internal" href="#declaracion-if">Declaración if()</a></li>
+<li><a class="reference internal" href="#declaracion-else">Declaración else()</a></li>
+<li><a class="reference internal" href="#declaracion-elif">Declaración elif()</a></li>
+<li><a class="reference internal" href="#taller"><strong>Taller</strong></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#a02-consola-interactiva">A02: Consola interactiva</a></li>
+<li><a class="reference internal" href="#a03-uso-de-if">A03: Uso de if()</a></li>
+<li><a class="reference internal" href="#a04-adivinar-el-nombre">A04: Adivinar el nombre</a></li>
+<li><a class="reference internal" href="#a05-mayor-de-edad">A05: Mayor de edad</a></li>
+<li><a class="reference internal" href="#a06-aprobar-reprobar">A06: Aprobar - Reprobar</a></li>
+<li><a class="reference internal" href="#a07-rango-de-edades">A07: Rango de edades</a></li>
+<li><a class="reference internal" href="#a08-indices">A08: Índices</a></li>
 </ul>
 </li>
 </ul>
@@ -435,5 +1008,7 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../_static/translations.js?v=f85f4cfb"></script>
     <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="../_static/mathjax322/es5/tex-mml-chtml.js?v=cadf963e"></script>
     </body>
 </html>

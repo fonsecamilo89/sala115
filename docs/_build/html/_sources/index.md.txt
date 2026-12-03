@@ -43,13 +43,7 @@
 1_guias/G1011.md
 1_guias/G1021.md
 1_guias/G1111.md
-1_guias/G1112.md
-1_guias/G1113.md
-1_guias/G1114.md
 1_guias/G1121.md
-1_guias/G1122.md
-1_guias/G1123.md
-1_guias/G1124.md
 :::
 
 ---

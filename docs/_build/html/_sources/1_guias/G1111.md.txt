@@ -190,14 +190,15 @@ A continuación se muestra una **tabla comparativa** de características entre L
 :::{csv-table}
 :delim: ;
 :header-rows: 1
+:widths: 20 40 40
 
-ID ; Característica ; LibreOffice Calc ; Microsoft Excel 
-0 ; **Precio** ; Software libre y de código abierto ; Producto comercial
-1 ; **Sistemas operativos** ; Windows, macOS, Linux ; Windows, macOS, iOS, Android 
-2 ; **Formatos de archivo** ; ODF, Excel, CSV, TXT y muchos más ; Excel, CSV, TXT y muchos más
-3 ; **Características** ; Conjunto completo de funciones de hoja de cálculo, que incluye funciones, fórmulas, gráficos y herramientas de análisis de datos. ; Conjunto completo de funciones de hoja de cálculo, que incluye funciones, fórmulas, gráficos, herramientas de análisis de datos y funciones más avanzadas como minería de datos y macros integradas.
-4 ; **Compatibilidad** ; Compatible con una amplia gama de formatos de archivo, incluidos los formatos ODF y Excel ; El programa de hoja de cálculo más utilizado en el mundo empresarial, por lo que puede resultar más fácil compartir archivos de Excel con otros. 
-5 ; **Experiencia de uso** ; LibreOffice Calc es una buena opción para principiantes, ya que es fácil de usar y tiene una interfaz intuitiva. También es una buena opción para quienes necesitan un potente programa de hojas de cálculo sin tener que pagar por un producto comercial. Sin embargo, Calc podría no ser adecuado para quienes necesiten usar funciones más avanzadas o compartir archivos con usuarios que solo usan Excel. ; Excel es una buena opción para quienes necesitan un potente programa de hojas de cálculo con una amplia gama de funciones. También es una buena opción para quienes necesitan compartir archivos con otros usuarios de Excel. Sin embargo, Excel es un producto comercial y puede resultar demasiado caro para algunos usuarios.
+Característica ; LibreOffice Calc ; Microsoft Excel 
+**Precio** ; Software libre y de código abierto ; Producto comercial
+**Sistemas operativos** ; Windows, macOS, Linux ; Windows, macOS, iOS, Android 
+**Formatos de archivo** ; ODF, Excel, CSV, TXT y muchos más ; Excel, CSV, TXT y muchos más
+**Características** ; Conjunto completo de funciones de hoja de cálculo, que incluye funciones, fórmulas, gráficos y herramientas de análisis de datos. ; Conjunto completo de funciones de hoja de cálculo, que incluye funciones, fórmulas, gráficos, herramientas de análisis de datos y funciones más avanzadas como minería de datos y macros integradas.
+**Compatibilidad** ; Compatible con una amplia gama de formatos de archivo, incluidos los formatos ODF y Excel ; El programa de hoja de cálculo más utilizado en el mundo empresarial, por lo que puede resultar más fácil compartir archivos de Excel con otros. 
+**Experiencia de uso** ; LibreOffice Calc es una buena opción para principiantes, ya que es fácil de usar y tiene una interfaz intuitiva. También es una buena opción para quienes necesitan un potente programa de hojas de cálculo sin tener que pagar por un producto comercial. Sin embargo, Calc podría no ser adecuado para quienes necesiten usar funciones más avanzadas o compartir archivos con usuarios que solo usan Excel. ; Excel es una buena opción para quienes necesitan un potente programa de hojas de cálculo con una amplia gama de funciones. También es una buena opción para quienes necesitan compartir archivos con otros usuarios de Excel. Sin embargo, Excel es un producto comercial y puede resultar demasiado caro para algunos usuarios.
 :::
 
 :::{admonition} ¿En que casos usar LibreOffice Calc o Microsoft Excel?

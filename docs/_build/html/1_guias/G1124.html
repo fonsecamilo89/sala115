@@ -3,7 +3,7 @@
   <head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Índice" href="../genindex.html"><link rel="search" title="Búsqueda" href="../search.html"><link rel="prev" title="Guía 1123: Control de flujo" href="G1123.html">
+<link rel="index" title="Índice" href="../genindex.html"><link rel="search" title="Búsqueda" href="../search.html">
         <link rel="prefetch" href="../_static/logo_light.png" as="image">
         <link rel="prefetch" href="../_static/logo_dark.png" as="image">
 
@@ -203,19 +203,13 @@
 </form>
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
   <p class="caption" role="heading"><span class="caption-text">Guías</span></p>
-<ul class="current">
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="G821.html">Guía 821: Lógica computacional</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1001.html">Guía 1001: Tema de proyecto</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1011.html">Guía 1011: OFIMÁTICA</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1021.html">Guía 1021: PROGRAMACIÓN</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1111.html">Guía 1111: LibreOffice Calc</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1112.html">Guía 1112: Formato en Calc</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1113.html">Guía 1113: Formulación</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1114.html">Guía 1114: Diagramas</a></li>
 <li class="toctree-l1"><a class="reference internal" href="G1121.html">Guía 1121: IDE</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1122.html">Guía 1122: Interacción</a></li>
-<li class="toctree-l1"><a class="reference internal" href="G1123.html">Guía 1123: Control de flujo</a></li>
-<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Guía 1124: Bucles</a></li>
 </ul>
 
 </div>
@@ -346,8 +340,8 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
 </div></blockquote>
 </section>
 <hr class="docutils" />
-<section id="a00-introduccion-5">
-<span id="a00-introducción-5"></span><h2>A00: Introducción (5%)<a class="headerlink" href="#a00-introduccion-5" title="Link to this heading">¶</a></h2>
+<section id="a00-introduccion">
+<span id="a00-introducción"></span><h2>A00: Introducción<a class="headerlink" href="#a00-introduccion" title="Link to this heading">¶</a></h2>
 <p><span class="sd-sphinx-override sd-badge sd-bg-light sd-bg-text-light">Exploración</span></p>
 <ol class="arabic simple">
 <li><p>Transcriba en su cuaderno la <strong>temática</strong>, el <strong>objetivo de aprendizaje</strong> y el <strong>desempeño</strong> de la presente guía.</p></li>
@@ -358,6 +352,524 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
 </li>
 </ol>
 </section>
+<hr class="docutils" />
+<section id="a01-que-son-los-bucles">
+<h2>A01: ¿Que son los bucles?<a class="headerlink" href="#a01-que-son-los-bucles" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-info sd-bg-text-info">Estructuración</span></p>
+<p>Los bucles permiten repetir un bloque de código <em>varias veces</em>, ya sea mientras <strong>se cumpla una condición</strong> o un <strong>número determinado de veces</strong>.</p>
+<section id="bucle-while">
+<h3>Bucle while()<a class="headerlink" href="#bucle-while" title="Link to this heading">¶</a></h3>
+<p>Un bloque de código se puede ejecutar repetidamente usando una sentencia while. El código de una cláusula while se ejecutará siempre que la condición de la sentencia while sea verdadera.</p>
+<p>Una sentencia while siempre consta de lo siguiente:</p>
+<ul class="simple">
+<li><p>La palabra clave while.</p></li>
+<li><p>Una condición (es decir, una expresión que evalúa como verdadera o falsa).</p></li>
+<li><p>Dos puntos (:)</p></li>
+<li><p>A partir de la siguiente línea, un bloque de código con sangría (denominado cláusula while).</p></li>
+</ul>
+<p>Ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="n">cantidadManzanas</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos"> 2</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"cantidad de Manzanas en canasta = </span><span class="si">{</span><span class="n">cantidadManzanas</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="linenos"> 3</span>
+<span class="linenos"> 4</span><span class="k">while</span><span class="p">(</span><span class="n">cantidadManzanas</span> <span class="o">&lt;</span> <span class="mi">12</span><span class="p">):</span>
+<span class="linenos"> 5</span>    <span class="nb">print</span><span class="p">(</span><span class="s2">"depositando una Manzana a la canasta..."</span><span class="p">)</span>
+<span class="linenos"> 6</span>    <span class="n">cantidadManzanas</span> <span class="o">=</span> <span class="n">cantidadManzanas</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="linenos"> 7</span>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"cantidad de Manzanas en canasta = </span><span class="si">{</span><span class="n">cantidadManzanas</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="linenos"> 8</span>
+<span class="linenos"> 9</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Ahora tiene en su canasta </span><span class="si">{</span><span class="n">cantidadManzanas</span><span class="si">}</span><span class="s2"> manzanas"</span><span class="p">)</span>
+<span class="linenos">10</span>
+</pre></div>
+</div>
+<section id="break-y-continue">
+<h4>Break y continue<a class="headerlink" href="#break-y-continue" title="Link to this heading">¶</a></h4>
+<ul class="simple">
+<li><p><strong>break</strong> es un atajo para lograr que la ejecución del programa salga de un bucle while antes de tiempo. Si la ejecución llega a una sentencia break, sale inmediatamente de la cláusula del bucle while.</p></li>
+<li><p><strong>continue</strong> se utiliza dentro de bucles. Cuando la ejecución del programa llega a una sentencia continue, regresa inmediatamente al inicio del bucle y re-evalúa su condición. (Esto también ocurre cuando la ejecución llega al final del bucle).</p></li>
+</ul>
+<p>Ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="n">contador01</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos"> 2</span><span class="n">contador02</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos"> 3</span>
+<span class="linenos"> 4</span><span class="nb">print</span><span class="p">(</span><span class="s2">"-------------------------"</span><span class="p">)</span>
+<span class="linenos"> 5</span><span class="nb">print</span><span class="p">(</span><span class="s2">"CONTADOR 01 con break"</span><span class="p">)</span>
+<span class="linenos"> 6</span>
+<span class="linenos"> 7</span><span class="k">while</span><span class="p">(</span><span class="n">contador01</span> <span class="o">&lt;</span> <span class="mi">10</span><span class="p">):</span>
+<span class="linenos"> 8</span>    <span class="n">contador01</span> <span class="o">=</span> <span class="n">contador01</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="linenos"> 9</span>    <span class="k">if</span><span class="p">(</span><span class="n">contador01</span> <span class="o">==</span> <span class="mi">5</span><span class="p">):</span>
+<span class="linenos">10</span>        <span class="k">break</span>
+<span class="linenos">11</span>    <span class="nb">print</span><span class="p">(</span><span class="n">contador01</span><span class="p">)</span>
+<span class="linenos">12</span>
+<span class="linenos">13</span><span class="nb">print</span><span class="p">(</span><span class="s2">"-------------------------"</span><span class="p">)</span>
+<span class="linenos">14</span><span class="nb">print</span><span class="p">(</span><span class="s2">"CONTADOR 02 con continue"</span><span class="p">)</span>
+<span class="linenos">15</span>
+<span class="linenos">16</span><span class="k">while</span><span class="p">(</span><span class="n">contador02</span> <span class="o">&lt;</span> <span class="mi">10</span><span class="p">):</span>
+<span class="linenos">17</span>    <span class="n">contador02</span> <span class="o">=</span> <span class="n">contador02</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="linenos">18</span>    <span class="k">if</span><span class="p">(</span><span class="n">contador02</span> <span class="o">==</span> <span class="mi">5</span><span class="p">):</span>
+<span class="linenos">19</span>        <span class="k">continue</span>
+<span class="linenos">20</span>    <span class="nb">print</span><span class="p">(</span><span class="n">contador02</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="bucle-for">
+<h3>Bucle for<a class="headerlink" href="#bucle-for" title="Link to this heading">¶</a></h3>
+<p>Para ejecutar un bloque de código solo un número determinado de veces, se usa un bucle <strong>for</strong> y la función <strong>range()</strong>. En código, una sentencia <strong>for</strong> es así:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>
+</pre></div>
+</div>
+<p>El bucle for se compone de lo siguiente:</p>
+<ul class="simple">
+<li><p>La palabra clave for.</p></li>
+<li><p>Un nombre de variable.</p></li>
+<li><p>La palabra clave in.</p></li>
+<li><p>Una llamada a la función range() con hasta tres enteros pasados.</p></li>
+<li><p>Dos puntos (:)</p></li>
+<li><p>A partir de la siguiente línea, un bloque de código con sangría (llamado cláusula for).</p></li>
+</ul>
+<p>La función <strong>range()</strong> puede tener uno, dos y tres parámetros así:</p>
+<div class="table-wrapper docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Ejemplo</p></th>
+<th class="head"><p>Significado</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">for</span> <span class="pre">i</span> <span class="pre">in</span> <span class="pre">range(10):</span></code></p></td>
+<td><p>Cuenta de uno en uno hasta diez.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">for</span> <span class="pre">i</span> <span class="pre">in</span> <span class="pre">range(1,10):</span></code></p></td>
+<td><p>Comienza en uno y cuenta de uno en uno hasta diez.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">for</span> <span class="pre">i</span> <span class="pre">in</span> <span class="pre">range(1,10,2):</span></code></p></td>
+<td><p>Comienza en uno y cuenta hasta diez pero de dos en dos.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span> <span class="p">(</span><span class="mi">10</span><span class="p">):</span>
+<span class="linenos"> 2</span><span class="nb">print</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+<span class="linenos"> 3</span>
+<span class="linenos"> 4</span><span class="nb">print</span><span class="p">(</span><span class="s2">"--------------------"</span><span class="p">)</span>
+<span class="linenos"> 5</span>
+<span class="linenos"> 6</span><span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">10</span><span class="o">+</span><span class="mi">1</span><span class="p">):</span>
+<span class="linenos"> 7</span>    <span class="nb">print</span><span class="p">(</span><span class="n">j</span><span class="p">)</span>
+<span class="linenos"> 8</span>
+<span class="linenos"> 9</span><span class="nb">print</span><span class="p">(</span><span class="s2">"--------------------"</span><span class="p">)</span>
+<span class="linenos">10</span>
+<span class="linenos">11</span><span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">10</span><span class="o">+</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">):</span>
+<span class="linenos">12</span>    <span class="nb">print</span><span class="p">(</span><span class="n">k</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="importando-modulos">
+<span id="importando-módulos"></span><h3>Importando módulos<a class="headerlink" href="#importando-modulos" title="Link to this heading">¶</a></h3>
+<p>Python incluye un conjunto de módulos llamado biblioteca estándar. Cada módulo es un programa Python que contiene un grupo relacionado de funciones que pueden integrarse en sus programas. Por ejemplo:</p>
+<ul class="simple">
+<li><p>El módulo <strong>math</strong> tiene funciones relacionadas con las matemáticas.</p></li>
+<li><p>El módulo <strong>random</strong> tiene funciones relacionadas con los números aleatorios, etc.</p></li>
+</ul>
+<p>Antes de poder usar las funciones de un módulo, se debe importar con una sentencia import. En código, una sentencia import consta de lo siguiente:</p>
+<ul class="simple">
+<li><p>La palabra clave import.</p></li>
+<li><p>El nombre del módulo.</p></li>
+<li><p>Opcionalmente, más nombres de módulos, siempre que estén separados por comas.</p></li>
+</ul>
+<p>Una vez que se importa un módulo, se pueden usar todas sus funciones.</p>
+<p>Ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+<span class="linenos">2</span>
+<span class="linenos">3</span><span class="n">numeroAleatorio</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">100</span><span class="p">)</span> <span class="c1"># uso de random para generar un numero entre 1 y 100</span>
+<span class="linenos">4</span>
+<span class="linenos">5</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Numero aleatorio (1,100): </span><span class="si">{</span><span class="n">numeroAleatorio</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="taller">
+<h3><strong>Taller</strong><a class="headerlink" href="#taller" title="Link to this heading">¶</a></h3>
+<p>En su cuaderno desarrolle los siguientes puntos:</p>
+<ol class="arabic">
+<li><p>Responda las siguientes preguntas en su cuaderno:</p>
+<ul class="simple">
+<li><p>¿Para qué sirve la declaración while?</p></li>
+<li><p>¿De qué se compone la declaración while?</p></li>
+<li><p>Una declaración while que se ejecute infinitamente, ¿Puede ser vista como un error en el código?</p></li>
+<li><p>¿Para qué sirve la declaración break?</p></li>
+<li><p>¿Para qué sirve la declaración continue?</p></li>
+<li><p>¿En qué se diferencian las declaraciones break y continue?</p></li>
+<li><p>¿Para que sirve el bucle for?</p></li>
+<li><p>¿Qué diferencia hay entre el bucle for y el bucle while?</p></li>
+<li><p>¿De qué se compone el bucle for?</p></li>
+<li><p>¿Cuáles son las diferencias entre la función range () cuando tiene uno, dos y tres parámetros?</p></li>
+<li><p>¿Para qué sirven los importar módulos en Python?</p></li>
+<li><p>¿Qué es la biblioteca estándar de Python?</p></li>
+<li><p>¿Cuál es y cómo se usa la sentencia para importar módulos en PYTHON?</p></li>
+<li><p>¿De qué se compone una sentencia import?</p></li>
+</ul>
+</li>
+<li><p>INVESTIGUE en INTERNET los módulos de la biblioteca estándar de PYTHON para las siguientes categorías y realice una descripción corta por cada módulo:</p>
+<div class="tip admonition">
+<p class="admonition-title">AYUDA</p>
+<p>Use el siguiente enlace:
+<a class="reference external" href="https://docs.python.org/es/3/library/index.html" rel="noreferrer noopener" target="_blank">https://docs.python.org/es/3/library/index.html</a></p>
+</div>
+<ul class="simple">
+<li><p>Módulos numéricos y matemáticos (7 módulos)</p></li>
+<li><p>Módulos de programación funcional (3 módulos)</p></li>
+<li><p>Acceso a archivos y directorios (9 módulos)</p></li>
+<li><p>Persistencia de datos (6 módulos)</p></li>
+<li><p>Compresión de datos y archivado (6 módulos)</p></li>
+<li><p>Formatos de archivo (5 módulos)</p></li>
+<li><p>Servicios criptográficos (3 módulos)</p></li>
+<li><p>Servicios genéricos del sistema operativo (7 módulos)</p></li>
+<li><p>Librería de la interfaz de línea de comando (6 módulos)</p></li>
+<li><p>Ejecución concurrente (8 módulos)</p></li>
+<li><p>Comunicación en redes y entre procesos (7 módulos)</p></li>
+<li><p>Manejo de datos de internet (7 módulos)</p></li>
+<li><p>Servicios Multimedia (2 módulos)</p></li>
+<li><p>Internacionalización (2 módulos)</p></li>
+<li><p>Interfaces gráficas de usuario con TKINTER (3 módulos)</p></li>
+<li><p>Depuración y perfilado (6 módulos)</p></li>
+<li><p>Empaquetado y distribución de software (3 módulos)</p></li>
+</ul>
+</li>
+</ol>
+</section>
+</section>
+<hr class="docutils" />
+<section id="a02-password">
+<h2>A02: Password<a class="headerlink" href="#a02-password" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>Cree un archivo de nombre: <strong>G1124A02-password.py</strong>, luego escriba y ejecute el siguiente código (no olvide escribir los comentarios iniciales):</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="n">passwordSistema</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Cree una contraseña de Sistema: "</span><span class="p">)</span>
+<span class="linenos"> 2</span><span class="n">contadorIntentos</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos"> 3</span><span class="n">passwordUsuario</span> <span class="o">=</span> <span class="s2">""</span>
+<span class="linenos"> 4</span>
+<span class="linenos"> 5</span><span class="k">while</span><span class="p">(</span><span class="n">passwordSistema</span> <span class="o">!=</span> <span class="n">passwordUsuario</span><span class="p">):</span>
+<span class="linenos"> 6</span>    <span class="n">passwordUsuario</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Ingrese la contraseña de Sistema: "</span><span class="p">)</span>
+<span class="linenos"> 7</span>    <span class="n">contadorIntentos</span> <span class="o">=</span> <span class="n">contadorIntentos</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="linenos"> 8</span>
+<span class="linenos"> 9</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Contraseña correcta despues de </span><span class="si">{</span><span class="n">contadorIntentos</span><span class="si">}</span><span class="s2"> intentos"</span><span class="p">)</span>
+<span class="linenos">10</span>
+</pre></div>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿De que trata el código?</p></li>
+<li><p>¿Que pasa en la consola si nunca se ingresa la contraseña de sistema?</p></li>
+<li><p>¿Que pasa en la consola si al momento de crear la contraseña de sistema, no se escribe nada?</p></li>
+</ul>
+</div>
+</li>
+<li><p>MODIFIQUE el código <strong>G1124A02-password.py</strong> de tal forma que cumpla las siguientes características:</p>
+<ul class="simple">
+<li><p>El usuario solo tiene 10 intentos para escribir la contraseña correcta.</p></li>
+<li><p>El usuario debe saber cuantos intentos le quedan para escribir la contraseña correcta.</p></li>
+<li><p>Cada vez que el usuario escriba una contraseña incorrecta, se resta un intento.</p></li>
+<li><p>Si los intentos del usuario llegaron a cero, entonces mostrar un mensaje que diga: “se acabaron los intentos”.</p></li>
+<li><p>Finalmente, si la contraseña es correcta, mostrar un mensaje que diga: “<strong>contraseña correcta después de {contar los intentos} intentos…</strong>”</p></li>
+<li><p>Por otra parte si la contraseña es incorrecta, entonces mostrar un mensaje que diga: “<strong>contraseña incorrecta</strong>”.</p></li>
+</ul>
+</li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a03-triangulo">
+<h2>A03: Triangulo<a class="headerlink" href="#a03-triangulo" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>CREE un programa de nombre: <strong>G1124A03-triangulo.py</strong> el cual dibuje por medio de asteriscos (*) la siguiente figura:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="o">*</span>
+<span class="linenos">2</span><span class="o">**</span>
+<span class="linenos">3</span><span class="o">***</span>
+<span class="linenos">4</span><span class="o">****</span>
+<span class="linenos">5</span><span class="o">*****</span>
+<span class="linenos">6</span><span class="o">******</span>
+<span class="linenos">7</span><span class="o">*******</span>
+</pre></div>
+</div>
+<ul>
+<li><p>El programa debe tener la siguientes características:</p>
+<ul>
+<li><p>El programa le debe preguntar al usuario el número límite de asteriscos.</p></li>
+<li><p>El número límite de asteriscos debe ser la base del triangulo.</p></li>
+<li><p>Establecer una variable inicial que contenga solo un asterisco (*). El nombre de esta variable puede ser: numeroAsteriscosInicial</p></li>
+<li><p>Por medio de una declaración while, escribir una condición que cumpla lo siguiente:</p>
+<ul>
+<li><blockquote>
+<div><p>Mientras el número de asteriscos inicial sea menor o igual que el numero de asteriscos límite, entonces imprimir en consola el numero de asteriscos</p>
+</div></blockquote>
+</li>
+</ul>
+</li>
+<li><p>Cada vez que que se ejecute la declaración while, sumarle una unidad al valor de la variable <strong>numeroAsteriscosInicial</strong></p></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a04-password-ii">
+<h2>A04: Password II<a class="headerlink" href="#a04-password-ii" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>CREE un archivo de nombre: <strong>G1124A04-usuarioPassword.py</strong>, luego escriba y ejecute el siguiente código (no olvide escribir los comentarios iniciales):</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="n">usuarioRegistrado</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Cree un nombre de usuario: "</span><span class="p">)</span>
+<span class="linenos"> 2</span><span class="n">passwordRegistrada</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Cree una password: "</span><span class="p">)</span>
+<span class="linenos"> 3</span>
+<span class="linenos"> 4</span><span class="nb">print</span><span class="p">(</span><span class="s2">"ENTRANDO AL SISTEMA &gt;&gt;&gt;"</span><span class="p">)</span>
+<span class="linenos"> 5</span>
+<span class="linenos"> 6</span><span class="k">while</span><span class="p">(</span><span class="kc">True</span><span class="p">):</span>
+<span class="linenos"> 7</span>    <span class="n">usuario</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Ingrese su usuario: "</span><span class="p">)</span>
+<span class="linenos"> 8</span>    <span class="k">if</span><span class="p">(</span><span class="n">usuarioRegistrado</span> <span class="o">!=</span> <span class="n">usuario</span><span class="p">):</span>
+<span class="linenos"> 9</span>        <span class="nb">print</span><span class="p">(</span><span class="s2">"usuario incorrecto"</span><span class="p">)</span>
+<span class="linenos">10</span>        <span class="k">continue</span>
+<span class="linenos">11</span>    <span class="k">else</span><span class="p">:</span>
+<span class="linenos">12</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Bienvenido </span><span class="si">{</span><span class="n">usuarioRegistrado</span><span class="si">}</span><span class="s2">!!!"</span><span class="p">)</span>
+<span class="linenos">13</span>        <span class="n">password</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Ingrese su password: "</span><span class="p">)</span>
+<span class="linenos">14</span>        <span class="k">if</span><span class="p">(</span><span class="n">passwordRegistrada</span> <span class="o">==</span> <span class="n">password</span><span class="p">):</span>
+<span class="linenos">15</span>            <span class="nb">print</span><span class="p">(</span><span class="s2">"BIENVENIDO"</span><span class="p">)</span>
+<span class="linenos">16</span>            <span class="k">break</span>
+<span class="linenos">17</span>        <span class="k">else</span><span class="p">:</span>
+<span class="linenos">18</span>            <span class="nb">print</span><span class="p">(</span><span class="s2">"password incorrecta"</span><span class="p">)</span>
+<span class="linenos">19</span>
+<span class="linenos">20</span><span class="nb">print</span><span class="p">(</span><span class="s2">"adios"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda la siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿De que trata el código?</p></li>
+<li><p>¿Qué pasa si al momento de ingresar un nombre de usuario (previamente registrado) no se ingresa el nombre del usuario correcto?</p></li>
+<li><p>¿Qué pasa si al momento de ingresar la password del usuario (previamente registrada) no se ingresa la password correcta?</p></li>
+<li><p>¿De que otra forma se puede interrumpir el bucle while?</p></li>
+</ul>
+</div>
+</li>
+<li><p>MODIFIQUE el código <strong>G1124A04-usuarioPassword.py</strong> de tal forma que cumpla las siguientes características:</p>
+<ul class="simple">
+<li><p>Agregue otra variable inicial de nombre: <strong>codigoBinarioRegistrado</strong>. En esta variable almacene un código binario de 4 bits.</p></li>
+<li><p>Cree otra condición que verifique que el código binario ingresado por el usuario coincide con el código binario registrado.</p></li>
+<li><p>Para darle la bienvenida al usuario, tienen que coincidir el nombre del usuario, la password y también el código binario.</p></li>
+</ul>
+</li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a05-password-iii">
+<h2>A05: Password III<a class="headerlink" href="#a05-password-iii" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic simple">
+<li><p>CREE un programa de nombre: <strong>G1124A05-password_tres.py</strong> que registre una contraseña inicial de sistema. Luego solicitarla nuevamente y si coincide, mostrar un mensaje que diga: BIENVENIDO. Igualmente mostrar el número de intentos antes de haber ingresado la contraseña correcta. El programa debe tener las siguientes características:</p>
+<ul class="simple">
+<li><p>Declarar inicialmente dos variables. Una para ingresar la contraseña de sistema y otra para establecer un contador en ceros.</p></li>
+<li><p>El ciclo while debe establecerse inicialmente en infinito.</p></li>
+<li><p>Cada vez que el usuario ingrese una contraseña incorrecta, entonces el contador debe sumar una unidad.</p></li>
+<li><p>Si la contraseña es correcta, romper el bucle while con una sentencia break. Mostrar el número de intentos antes escribir la contraseña correcta así como también un mensaje que diga: “BIENVENIDO”.</p></li>
+<li><p>Si la contraseña no es correcta, mostrar un mensaje que diga: contraseña incorrecta.</p></li>
+</ul>
+</li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a06-multiplicaciones">
+<h2>A06: Multiplicaciones<a class="headerlink" href="#a06-multiplicaciones" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-warning sd-bg-text-warning">Actividad práctica</span></p>
+<ol class="arabic">
+<li><p>CREE un archivo de nombre: <strong>G1124A06-tablasMultiplicar.py</strong>, luego escriba y ejecute el siguiente código (no olvide escribir los comentarios iniciales):</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="nb">print</span><span class="p">(</span><span class="s2">"tablas de multiplicar"</span><span class="p">)</span>
+<span class="linenos"> 2</span>
+<span class="linenos"> 3</span><span class="nb">print</span><span class="p">(</span><span class="s2">"TABLA DEL 1"</span><span class="p">)</span>
+<span class="linenos"> 4</span><span class="n">tabla</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="linenos"> 5</span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">11</span><span class="p">):</span>
+<span class="linenos"> 6</span>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">tabla</span><span class="si">}</span><span class="s2"> * </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="n">tabla</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">i</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="linenos"> 7</span>
+<span class="linenos"> 8</span><span class="nb">print</span><span class="p">(</span><span class="s2">"-----------------"</span><span class="p">)</span>
+<span class="linenos"> 9</span>
+<span class="linenos">10</span><span class="nb">print</span><span class="p">(</span><span class="s2">"TABLA DEL 2"</span><span class="p">)</span>
+<span class="linenos">11</span><span class="n">tabla</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="linenos">12</span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">11</span><span class="p">):</span>
+<span class="linenos">13</span>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">tabla</span><span class="si">}</span><span class="s2"> * </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="n">tabla</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">i</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿De que trata el código?</p></li>
+<li><p>¿Que pasa si en la función range(), se establece que los parámetros van de 1 a 10?</p></li>
+<li><p>¿Por qué la variable tabla cambia de valor?</p></li>
+</ul>
+</div>
+</li>
+<li><p>MODIFIQUE el archivo <strong>G1124A06-tablasMultiplicar.py</strong> de tal forma que muestre las tablas de multiplicar del 1 al 10.</p></li>
+<li><p>Guarde los cambios y cierre el IDE Thonny.</p></li>
+</ol>
+</section>
+<hr class="docutils" />
+<section id="a07-evaluacion">
+<span id="a07-evaluación"></span><h2>A07: Evaluación<a class="headerlink" href="#a07-evaluacion" title="Link to this heading">¶</a></h2>
+<p><span class="sd-sphinx-override sd-badge sd-bg-danger sd-bg-text-danger">Transferencia</span></p>
+<ol class="arabic">
+<li><p>Desarrolle los siguientes ejercicios:</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">EJERCICIO 01: Juego: Adivine el número</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ol class="arabic">
+<li><p>CREE un archivo de nombre: <strong>G1124A07-adivinarNumero.py</strong> y escriba el siguiente código (no olvide escribir los comentarios iniciales):</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+<span class="linenos"> 2</span>
+<span class="linenos"> 3</span><span class="n">numeroSecreto</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">20</span><span class="p">)</span>
+<span class="linenos"> 4</span>
+<span class="linenos"> 5</span><span class="nb">print</span><span class="p">(</span><span class="s2">"ADIVINE EN NUMERO ENTRE 1 y 20"</span><span class="p">)</span>
+<span class="linenos"> 6</span>
+<span class="linenos"> 7</span><span class="k">for</span> <span class="n">intentos</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">7</span><span class="p">):</span>
+<span class="linenos"> 8</span>    <span class="n">numeroUsuario</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"adivine el numero: "</span><span class="p">))</span>
+<span class="linenos"> 9</span>
+<span class="linenos">10</span>    <span class="k">if</span><span class="p">(</span><span class="n">numeroUsuario</span> <span class="o">&lt;</span> <span class="n">numeroSecreto</span><span class="p">):</span>
+<span class="linenos">11</span>        <span class="nb">print</span><span class="p">(</span><span class="s2">"el numero es mayor"</span><span class="p">)</span>
+<span class="linenos">12</span>    <span class="k">elif</span><span class="p">(</span><span class="n">numeroUsuario</span> <span class="o">&gt;</span> <span class="n">numeroSecreto</span><span class="p">):</span>
+<span class="linenos">13</span>        <span class="nb">print</span><span class="p">(</span><span class="s2">"el numero es menor"</span><span class="p">)</span>
+<span class="linenos">14</span>    <span class="k">else</span><span class="p">:</span>
+<span class="linenos">15</span>        <span class="k">break</span>
+<span class="linenos">16</span>
+<span class="linenos">17</span><span class="k">if</span><span class="p">(</span><span class="n">numeroUsuario</span> <span class="o">==</span> <span class="n">numeroSecreto</span><span class="p">):</span>
+<span class="linenos">18</span>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"MUY BIEN, adivino el número después de </span><span class="si">{</span><span class="n">intentos</span><span class="si">}</span><span class="s2"> intentos"</span><span class="p">)</span>
+<span class="linenos">19</span><span class="k">else</span><span class="p">:</span>
+<span class="linenos">20</span>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"GAME OVER, el numero era: </span><span class="si">{</span><span class="n">numeroSecreto</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="linenos">21</span>
+<span class="linenos">22</span><span class="nb">print</span><span class="p">(</span><span class="s2">"ADIOS..."</span><span class="p">)</span>
+</pre></div>
+</div>
+</li>
+<li><p>EJECUTE el código <strong>G1124A07-adivinarNumero.py</strong></p>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿De qué trata el código?</p></li>
+<li><p>¿Qué pasa si NO se adivina el número?</p></li>
+<li><p>¿Qué pasa si SI se adivina el número?</p></li>
+<li><p>¿Qué pasa si en vez de números, se inserta un carácter?</p></li>
+</ul>
+</div>
+</li>
+<li><p>DEPURE el código:</p>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Escriba cada línea de código junto con la explicación dicha línea. Por ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span> <span class="c1"># en esta línea de código se importa la librería random</span>
+</pre></div>
+</div>
+</div>
+</li>
+<li><p>CONVIERTA el código a DIAGRAMA DE FLUJO.</p></li>
+</ol>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">EJERCICIO 02: Juego: Piedra, Papel o Tijera</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ol class="arabic">
+<li><p>CREE un archivo de nombre: <strong>G1124A07-piedraPapelTijera.py</strong> y escriba el siguiente código (no olvide escribir los comentarios iniciales):</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span><span class="o">,</span><span class="w"> </span><span class="nn">sys</span>
+<span class="linenos"> 2</span>
+<span class="linenos"> 3</span><span class="nb">print</span><span class="p">(</span><span class="s2">"PIEDRA, PAPEL o TIJERA"</span><span class="p">)</span>
+<span class="linenos"> 4</span>
+<span class="linenos"> 5</span><span class="n">juegosGanados</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos"> 6</span><span class="n">juegosPerdidos</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos"> 7</span><span class="n">empates</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="linenos"> 8</span>
+<span class="linenos"> 9</span><span class="k">while</span><span class="p">(</span><span class="kc">True</span><span class="p">):</span>
+<span class="linenos">10</span>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"JUEGOS GANADOS: </span><span class="si">{</span><span class="n">juegosGanados</span><span class="si">}</span><span class="s2"> - JUEGOS PERDIDOS: </span><span class="si">{</span><span class="n">juegosPerdidos</span><span class="si">}</span><span class="s2"> - EMPATES: </span><span class="si">{</span><span class="n">empates</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="linenos">11</span>
+<span class="linenos">12</span>    <span class="k">while</span><span class="p">(</span><span class="kc">True</span><span class="p">):</span>
+<span class="linenos">13</span>        <span class="n">eleccionJugador</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Ingrese su movimiento: piedra, papel, tijera o (exit): "</span><span class="p">)</span>
+<span class="linenos">14</span>        <span class="k">if</span><span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s2">"exit"</span><span class="p">):</span>
+<span class="linenos">15</span>            <span class="nb">print</span><span class="p">(</span><span class="s2">"ADIOS..."</span><span class="p">)</span>
+<span class="linenos">16</span>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">()</span>
+<span class="linenos">17</span>        <span class="k">if</span><span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s2">"piedra"</span> <span class="ow">or</span> <span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s2">"papel"</span> <span class="ow">or</span> <span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s2">"tijera"</span><span class="p">):</span>
+<span class="linenos">18</span>            <span class="k">break</span>
+<span class="linenos">19</span>        <span class="nb">print</span><span class="p">(</span><span class="s2">"DATO INGRESADO INCORRECTO!!!"</span><span class="p">)</span>
+<span class="linenos">20</span>
+<span class="linenos">21</span>    <span class="k">if</span><span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s1">'piedra'</span><span class="p">):</span>
+<span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'PIEDRA versus...'</span><span class="p">)</span>
+<span class="linenos">23</span>    <span class="k">elif</span><span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s1">'papel'</span><span class="p">):</span>
+<span class="linenos">24</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'PAPER versus...'</span><span class="p">)</span>
+<span class="linenos">25</span>    <span class="k">elif</span> <span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s1">'tijera'</span><span class="p">):</span>
+<span class="linenos">26</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'TIJERA versus...'</span><span class="p">)</span>
+<span class="linenos">27</span>
+<span class="linenos">28</span>    <span class="n">numeroAleatorio</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span>
+<span class="linenos">29</span>    <span class="k">if</span><span class="p">(</span><span class="n">numeroAleatorio</span> <span class="o">==</span> <span class="mi">1</span><span class="p">):</span>
+<span class="linenos">30</span>        <span class="n">eleccionPC</span> <span class="o">=</span> <span class="s2">"piedra"</span>
+<span class="linenos">31</span>        <span class="nb">print</span><span class="p">(</span><span class="s2">"PIEDRA"</span><span class="p">)</span>
+<span class="linenos">32</span>    <span class="k">elif</span><span class="p">(</span><span class="n">numeroAleatorio</span> <span class="o">==</span> <span class="mi">2</span><span class="p">):</span>
+<span class="linenos">33</span>        <span class="n">eleccionPC</span> <span class="o">=</span> <span class="s2">"papel"</span>
+<span class="linenos">34</span>        <span class="nb">print</span><span class="p">(</span><span class="s2">"PAPEL"</span><span class="p">)</span>
+<span class="linenos">35</span>    <span class="k">elif</span><span class="p">(</span><span class="n">numeroAleatorio</span> <span class="o">==</span> <span class="mi">3</span><span class="p">):</span>
+<span class="linenos">36</span>        <span class="n">eleccionPC</span> <span class="o">=</span> <span class="s2">"tijera"</span>
+<span class="linenos">37</span>        <span class="nb">print</span><span class="p">(</span><span class="s2">"TIJERA"</span><span class="p">)</span>
+<span class="linenos">38</span>
+<span class="linenos">39</span>    <span class="k">if</span> <span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="n">eleccionPC</span><span class="p">):</span>
+<span class="linenos">40</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'Es un empate!'</span><span class="p">)</span>
+<span class="linenos">41</span>        <span class="n">empates</span> <span class="o">=</span> <span class="n">empates</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="linenos">42</span>    <span class="k">elif</span> <span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s1">'piedra'</span> <span class="ow">and</span> <span class="n">eleccionPC</span> <span class="o">==</span> <span class="s1">'tijera'</span><span class="p">):</span>
+<span class="linenos">43</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'Usted GANA!!!'</span><span class="p">)</span>
+<span class="linenos">44</span>        <span class="n">juegosGanados</span> <span class="o">=</span> <span class="n">juegosGanados</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="linenos">45</span>    <span class="k">elif</span> <span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s1">'papel'</span> <span class="ow">and</span> <span class="n">eleccionPC</span> <span class="o">==</span> <span class="s1">'piedra'</span><span class="p">):</span>
+<span class="linenos">46</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'Usted GANA!!!'</span><span class="p">)</span>
+<span class="linenos">47</span>        <span class="n">juegosGanados</span> <span class="o">=</span> <span class="n">juegosGanados</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="linenos">48</span>    <span class="k">elif</span> <span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s1">'tijera'</span> <span class="ow">and</span> <span class="n">eleccionPC</span> <span class="o">==</span> <span class="s1">'papel'</span><span class="p">):</span>
+<span class="linenos">49</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'Usted GANA!!!'</span><span class="p">)</span>
+<span class="linenos">50</span>        <span class="n">juegosGanados</span> <span class="o">=</span> <span class="n">juegosGanados</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="linenos">51</span>    <span class="k">elif</span> <span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s1">'piedra'</span> <span class="ow">and</span> <span class="n">eleccionPC</span> <span class="o">==</span> <span class="s1">'papel'</span><span class="p">):</span>
+<span class="linenos">52</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'Usted PIERDE!!!'</span><span class="p">)</span>
+<span class="linenos">53</span>        <span class="n">juegosPerdidos</span> <span class="o">=</span> <span class="n">juegosPerdidos</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="linenos">54</span>    <span class="k">elif</span> <span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s1">'papel'</span> <span class="ow">and</span> <span class="n">eleccionPC</span> <span class="o">==</span> <span class="s1">'tijera'</span><span class="p">):</span>
+<span class="linenos">55</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'Usted PIERDE!!!'</span><span class="p">)</span>
+<span class="linenos">56</span>        <span class="n">juegosPerdidos</span> <span class="o">=</span> <span class="n">juegosPerdidos</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="linenos">57</span>    <span class="k">elif</span> <span class="p">(</span><span class="n">eleccionJugador</span> <span class="o">==</span> <span class="s1">'tijera'</span> <span class="ow">and</span> <span class="n">eleccionPC</span> <span class="o">==</span> <span class="s1">'piedra'</span><span class="p">):</span>
+<span class="linenos">58</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'Usted PIERDE!!!'</span><span class="p">)</span>
+<span class="linenos">59</span>        <span class="n">juegosPerdidos</span> <span class="o">=</span> <span class="n">juegosPerdidos</span> <span class="o">+</span> <span class="mi">1</span>
+</pre></div>
+</div>
+</li>
+<li><p>EJECUTE el código <strong>G1124A07-piedraPapelTijera.py</strong></p>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Responda las siguientes preguntas:</p>
+<ul class="simple">
+<li><p>¿De que trata el código?</p></li>
+<li><p>¿Cuales son las únicas palabras que se pueden escribir en el programa?</p></li>
+<li><p>¿Qué pasa si se escribe una palabra diferente a piedra, papel, tijera o exit?</p></li>
+<li><p>¿Qué mide el programa?</p></li>
+</ul>
+</div>
+</li>
+<li><p>DEPURE el código:</p>
+<div class="note admonition">
+<p class="admonition-title">En su cuaderno…</p>
+<p>Escriba cada línea de código junto con la explicación dicha línea. Por ejemplo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span><span class="o">,</span><span class="w"> </span><span class="nn">sys</span> <span class="c1"># en esta línea de código se importan las librería random y sys</span>
+</pre></div>
+</div>
+</div>
+</li>
+<li><p>CONVIERTA el código a DIAGRAMA DE FLUJO.</p></li>
+</ol>
+</div>
+</details></li>
+</ol>
+</section>
 </section>
 
         </article>
@@ -366,17 +878,7 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
         
         <div class="related-pages">
           
-          <a class="prev-page" href="G1123.html">
-              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
-              <div class="page-info">
-                <div class="context">
-                  <span>Previous</span>
-                </div>
-                
-                <div class="title">Guía 1123: Control de flujo</div>
-                
-              </div>
-            </a>
+          
         </div>
         <div class="bottom-of-page">
           <div class="left-details">
@@ -409,7 +911,23 @@ Recursos (2)</label><div class="sd-tab-content docutils" id="sd-tab-item-3-conte
             <ul>
 <li><a class="reference internal" href="#">Guía 1124: Bucles</a><ul>
 <li><a class="reference internal" href="#mensaje-del-autor">Mensaje del autor</a></li>
-<li><a class="reference internal" href="#a00-introduccion-5">A00: Introducción (5%)</a></li>
+<li><a class="reference internal" href="#a00-introduccion">A00: Introducción</a></li>
+<li><a class="reference internal" href="#a01-que-son-los-bucles">A01: ¿Que son los bucles?</a><ul>
+<li><a class="reference internal" href="#bucle-while">Bucle while()</a><ul>
+<li><a class="reference internal" href="#break-y-continue">Break y continue</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#bucle-for">Bucle for</a></li>
+<li><a class="reference internal" href="#importando-modulos">Importando módulos</a></li>
+<li><a class="reference internal" href="#taller"><strong>Taller</strong></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#a02-password">A02: Password</a></li>
+<li><a class="reference internal" href="#a03-triangulo">A03: Triangulo</a></li>
+<li><a class="reference internal" href="#a04-password-ii">A04: Password II</a></li>
+<li><a class="reference internal" href="#a05-password-iii">A05: Password III</a></li>
+<li><a class="reference internal" href="#a06-multiplicaciones">A06: Multiplicaciones</a></li>
+<li><a class="reference internal" href="#a07-evaluacion">A07: Evaluación</a></li>
 </ul>
 </li>
 </ul>
