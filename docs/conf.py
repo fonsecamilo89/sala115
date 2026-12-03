@@ -47,6 +47,12 @@ text_add_secnumbers = False
 latex_use_latex_multicolumn = True
 latex_table_style = ['borderless', 'colorrows']
 
+latex_elements = {
+    'preamble': r'''
+        \usepackage[svgnames]{xcolor}
+    ''',
+}
+
 # -- Options for HTML output -------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
